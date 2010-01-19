@@ -1,0 +1,33 @@
+These are AcetoneISO's Features:
+
+- Mount automatically ISO, MDF, NRG, BIN, NRG without the need to insert admin password! Only single-track images are supported for the moment.
+- a native utility to blank your CD-RW, DVD-RW and DVD-RW discs
+- A nice display which shows current images mounted and possibility to click on it to quickly reopen mounted image
+- Convert 2 ISO all image types:
+  *.bin *.mdf *.nrg *.img *.daa *.dmg *.cdi *.b5i *.bwi *.pdi and much more
+- Extract images content to a folder:
+  *.bin *.mdf *.nrg *.img *.daa *.dmg *.cdi *.b5i *.bwi *.pdi and much more
+- Play a DVD Movie Image with Kaffeine / VLC / SMplayer with auto-cover download from Amazon
+- Generate an ISO from a Folder or CD/DVD
+- Check MD5 file of an image and/or generate it to a text file
+- Calculate ShaSums of images in 128, 256 and 384 bit
+- Encrypt / Decrypt an image
+- Split / Merge image in X megabyte
+- Compress with High Ratio an image in 7z format
+- Rip a PSX cd to *.bin to make it work with epsxe/psx emulators
+- Restore a lost CUE file of *.bin *.img
+- Convert Mac OS *.dmg to a mountable image
+- El-Torito support to create ISO bootable Cd
+- Mount an image in a specified folder from the user
+- Create a database of images to manage big collections
+- Extract the Boot Image file of a CD/DVD or ISO
+- Backup a CD-Audio to a *.bin image
+- Complete localization for English, Italian, French, Spanish, Polish and much more!
+- Quick and simple utility to Rip a DVD to Xvid AVI
+- Quick and simple utility to convert a generic video (avi, mpeg, mov, wmv, asf) to Xvid AVI
+- Quick and simple utility to convert a FLV video to AVI
+- Utility to download videos from Youtube and Metacafe!
+- Extract Audio from a video file
+- Extract a *.rar archive that has a password
+- Quick and simple utility to convert any video for Sony PSP Playstation Portable
+- Display History that shows all images you mount in time

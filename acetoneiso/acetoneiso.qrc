@@ -1,0 +1,117 @@
+<RCC>
+  <qresource prefix="/" >
+    <file>images/Acetino2.png</file>
+    <file>images/Startup Wizard.png</file>
+    <file>images/buttTG.png</file>
+    <file>images/configure.png</file>
+    <file>images/dvd_unmount.png</file>
+    <file>images/cdwriter_mount.png</file>
+    <file>images/cdrom_unmount.png</file>
+    <file>images/db_comit.png</file>
+    <file>images/default.png</file>
+    <file>images/aburner.png</file>
+    <file>images/aburnercue.png</file>
+    <file>images/aburnermdf.png</file>
+    <file>images/eraser.png</file>
+    <file>images/cdaudio.png</file>
+    <file>images/gdm.png</file>
+    <file>images/manual.png</file>
+    <file>images/gtk-cancel.png</file>
+    <file>images/kgpg.png</file>
+    <file>images/x-click-but04.gif</file>
+    <file>images/mac.gif</file>
+    <file>images/zoom2.png</file>
+    <file>images/splash.png</file>
+    <file>images/afolder.png</file>
+    <file>images/apsx.png</file>
+    <file>images/a7z.png</file>
+    <file>images/aoptions.png</file>
+    <file>images/amd5.png</file>
+    <file>images/afloppy.png</file>
+    <file>images/ataco.png</file>
+    <file>images/password.png</file>
+    <file>images/amerge.png</file>
+    <file>images/udf.png</file>
+    <file>images/xvid.png</file>
+    <file>images/aflv.png</file>
+    <file>images/utube.png</file>
+    <file>images/aplay.png</file>
+    <file>images/boot.png</file>
+    <file>images/anonimo.png</file>
+    <file>images/account.png</file>
+    <file>images/homefolder.png</file>
+    <file>images/pcfolder.png</file>
+    <file>images/metacafe.png</file>
+    <file>images/pornotube.png</file>
+    <file>images/psp.png</file>
+    <file>images/wma.png</file>
+    <file>images/wav.png</file>
+    <file>images/reload.png</file>
+    <file>images/extract.png</file>
+    <file>images/audio.png</file>
+    <file>images/file_manager.png</file>
+    <file>images/xvid2.png</file>
+
+<file>images/gnome.png</file>
+<file>images/kaffeine.png</file>
+<file>images/kde.png</file>
+<file>images/smplayer.png</file>
+<file>images/vlc.png</file>
+<file>images/thunar.png</file>
+<file>images/winrar.png</file>
+<file>images/autori.png</file>
+<file>images/contatti.png</file>
+<file>images/licenza.png</file>
+<file>images/history.png</file>
+<file>images/cpu.png</file>
+
+
+
+
+<file>images/erase_media.png</file>
+<file>images/burn_media.png</file>
+<file>images/format_media.png</file>
+<file>images/drive-optical.png</file>
+
+
+
+
+
+    <file>locale/acetoneiso_de.qm</file>
+    <file>locale/acetoneiso_es.qm</file>
+    <file>locale/acetoneiso_fr.qm</file>
+    <file>locale/acetoneiso_it.qm</file>
+    <file>locale/acetoneiso_pl.qm</file>
+    <file>locale/acetoneiso_hu.qm</file>
+    <file>locale/acetoneiso_ru.qm</file>
+    <file>locale/acetoneiso_ro.qm</file>
+    <file>locale/acetoneiso_zh.qm</file>
+    <file>locale/acetoneiso_cs.qm</file>
+    <file>locale/acetoneiso_ta.qm</file>
+
+
+    <file>manual/acetino2.png</file>
+    <file>manual/manual.html</file>
+    <file>manual/page2.html</file>
+    <file>manual/page3.html</file>
+    <file>manual/page4.html</file>
+    <file>manual/page5.html</file>
+    <file>images/dialog-ok-apply.png</file>
+    <file>images/dialog-ok.png</file>
+    <file>images/dialog-cancel.png</file>
+    <file>images/document-revert.png</file>
+    <file>images/edit-delete.png</file>
+    <file>images/application-exit.png</file>
+
+
+
+
+    <file>audio/success.ogg</file>
+    <file>audio/error.ogg</file>
+
+
+
+
+
+  </qresource>
+</RCC>

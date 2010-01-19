@@ -1,0 +1,27 @@
+Source: acetoneiso
+Section: otherosfs
+Priority: optional
+Maintainer: Nick Andrik <nick.andrik@gmail.com>
+Build-Depends: cdbs, debhelper (>= 5), quilt,
+  libqt4-dev,
+  libphonon-dev | libqt4-phonon-dev
+Standards-Version: 3.8.3
+Homepage: http://www.acetoneteam.org/
+
+Package: acetoneiso
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends},
+  fuseiso,
+  fuse-utils,
+  konqueror | nautilus | dolphin-kde4 | konqueror-kde4,
+  genisoimage,
+  cdrdao,
+  p7zip-full,
+  gnupg-agent,
+  gnupg2,
+  pinentry-qt4
+Suggests: mencoder
+Description: feature-rich application to mount and manage CD/DVD images
+ Thanks to powerful open source tools such as fuseiso, AcetoneISO2 will let
+ you mount typical proprietary images formats of the Windows world such as
+ ISO BIN NRG MDF IMG and do plenty of other things.

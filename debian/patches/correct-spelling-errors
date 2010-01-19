@@ -1,0 +1,2315 @@
+Correct some spelling errors in the upstream files
+
+Author: Nick Andrik <nick.andrik@gmail.com>
+--- acetoneiso_2.2.1.orig/CHANGELOG
++++ acetoneiso_2.2.1/CHANGELOG
+@@ -137,9 +137,9 @@
+ - added support for localitazion languages: english,italian,polish(jarek),spanish(david palacio)
+ - added Backup CD-Audio function
+ - removed burning functions | will be back in future?
+-- code has been cleaned and splitted into headers
++- code has been cleaned and split into headers
+ - service menu support for konqueror
+-- kde is no longer a dependencie
++- kde is no longer a dependency
+ - added a new "options" tab
+ - added option to let the user set an ID when creating an ISO from folder
+ - added option to set nautilus file manager as default
+@@ -278,7 +278,7 @@
+  Version 5.0 Ultimate 12/09/2006
+   - New GUI. It is now good looking,more functional.
+   - Split ISO totally rewritten. It is now possible to choose exactly in MegaByte the dimension
+-    of the splitted files. You can also choose the KiloByte measure
++    of the split files. You can also choose the KiloByte measure
+   - fixed bug in Burn Image with K3b. Now it correctly writes the image and lets the user choose to write
+     to a CD or DVD media
+   - added button to Blank a CD/DVD directly in K3b
+--- acetoneiso_2.2.1.orig/README
++++ acetoneiso_2.2.1/README
+@@ -56,7 +56,7 @@
+    chmod o+rw /dev/fuse
+    addgroup <your-user> fuse  (example: "addgroup johndoe fuse")
+ 
+-That's it! You Succesfully installed AcetoneISO!
++That's it! You Successfully installed AcetoneISO!
+ 
+ 
+ x) if you want to uninstall AcetoneISO,
+--- acetoneiso_2.2.1.orig/acetoneiso/locale/acetoneiso_cs.ts
++++ acetoneiso_2.2.1/acetoneiso/locale/acetoneiso_cs.ts
+@@ -561,15 +561,15 @@
+         <translation type="obsolete">AcetoneISO2::Ulo≈æit spojen√Ω Image</translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation>Proces zd√°rnƒõ dokonƒçen!</translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!</source>
++        <source>Operation successfully finished!</source>
+         <translation>Operace zd√°rnƒõ dokonƒçena!</translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!
++        <source>Operation successfully finished!
+ To mount the converted file, open a terminal and run as root:
+ modprobe hfsplus
+ mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
+@@ -579,7 +579,7 @@
+ mount -t hfsplus -o loop &lt;prevedeny_soubor.img&gt; /adresar_kam_pripojit</translation>
+     </message>
+     <message>
+-        <source>Image succesfully merged</source>
++        <source>Image successfully merged</source>
+         <translation>Image zd√°rnƒõ spojen</translation>
+     </message>
+     <message>
+@@ -611,11 +611,11 @@
+         <translation>zvolte image pro smazaz√°n√≠</translation>
+     </message>
+     <message>
+-        <source>Open Image to be splitted</source>
++        <source>Open Image to be split</source>
+         <translation>Otev≈ô√≠t Image pro rozdƒõlen√≠</translation>
+     </message>
+     <message>
+-        <source>AcetoneISO2::Select Folder where the image will be splitted</source>
++        <source>AcetoneISO2::Select Folder where the image will be split</source>
+         <translation type="obsolete">AcetoneISO::Zvolte kam rozdƒõlit Image</translation>
+     </message>
+     <message>
+@@ -723,7 +723,7 @@
+         <translation>Rozdƒõlit</translation>
+     </message>
+     <message>
+-        <source>Merge Splitted Image</source>
++        <source>Merge Split Image</source>
+         <translation>Spojit rozdƒõlen√Ω Image</translation>
+     </message>
+     <message>
+@@ -863,7 +863,7 @@
+         <translation>Ujistƒõte se ≈æe jste vlo≈æili DVD disk do mechaniky a stisknƒõte OK.</translation>
+     </message>
+     <message>
+-        <source>Encoding Pass 1 has succesfully finished.
++        <source>Encoding Pass 1 has successfully finished.
+ Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
+         <translation>K√≥dov√°n√≠ Pass 1 dokonƒçeno.
+ Pass 2 bude n√°slednƒõ dokonƒçeno. Vybete datov√Ω tok videa a pot√© kam ulo≈æit video.</translation>
+@@ -1448,7 +1448,7 @@
+         <translation>AcetoneISO::Ulo≈æit Md5 do txt souboru</translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!
++        <source>Operation successfully finished!
+ Find the file in </source>
+         <translation>Operace zd√°rnƒõ dokonƒçena!
+ Soubor naleznete v </translation>
+@@ -2079,7 +2079,7 @@
+         <translation>Tento disk nen√≠ CD-RW. Pros√≠m vlo≈æte CD-RW disk.</translation>
+     </message>
+     <message>
+-        <source>CD-RW succesfully found in device.</source>
++        <source>CD-RW successfully found in device.</source>
+         <translation>CD-RW nalezeno v jednotce.</translation>
+     </message>
+     <message>
+@@ -2089,7 +2089,7 @@
+ Jste si jisti?</translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation>Proces zd√°rnƒõ dokonƒçen!</translation>
+     </message>
+     <message>
+@@ -2190,7 +2190,7 @@
+         <translation type="obsolete">Tento disk nen√≠ CD-RW. Pros√≠m vlo≈æte CD-RW disk.</translation>
+     </message>
+     <message>
+-        <source>CD-RW succesfully found in device.</source>
++        <source>CD-RW successfully found in device.</source>
+         <translation type="obsolete">CD-RW nalezeno v jednotce.</translation>
+     </message>
+     <message>
+@@ -2200,7 +2200,7 @@
+ Jste si jist√Ω?</translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation>Proces zd√°rnƒõ dokonƒçen!</translation>
+     </message>
+     <message utf8="true">
+@@ -2286,7 +2286,7 @@
+         <translation>Vlo≈æili jste DVD+RW disk, bohu≈æel va≈°e CD/DVD jednotka nepodporuje z√°pis na DVD+RW disky.</translation>
+     </message>
+     <message>
+-        <source>succesfully found in device.</source>
++        <source>successfully found in device.</source>
+         <translation>nalezeno v jednotce.</translation>
+     </message>
+     <message utf8="true">
+--- acetoneiso_2.2.1.orig/acetoneiso/locale/acetoneiso_da.ts
++++ acetoneiso_2.2.1/acetoneiso/locale/acetoneiso_da.ts
+@@ -261,7 +261,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+@@ -425,7 +425,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!
++        <source>Operation successfully finished!
+ To mount the converted file, open a terminal and run as root:
+ modprobe hfsplus
+ mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
+@@ -658,12 +658,12 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!
++        <source>Operation successfully finished!
+ Find the file in </source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Image succesfully merged</source>
++        <source>Image successfully merged</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+@@ -714,7 +714,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Open Image to be splitted</source>
++        <source>Open Image to be split</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+@@ -823,7 +823,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Encoding Pass 1 has succesfully finished.
++        <source>Encoding Pass 1 has successfully finished.
+ Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
+         <translation type="unfinished"></translation>
+     </message>
+@@ -1020,7 +1020,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Merge Splitted Image</source>
++        <source>Merge Split Image</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+@@ -1452,7 +1452,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!</source>
++        <source>Operation successfully finished!</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+@@ -1575,7 +1575,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>CD-RW succesfully found in device.</source>
++        <source>CD-RW successfully found in device.</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+@@ -1584,7 +1584,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+@@ -1661,7 +1661,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message utf8="true">
+@@ -1726,7 +1726,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>succesfully found in device.</source>
++        <source>successfully found in device.</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message utf8="true">
+--- acetoneiso_2.2.1.orig/acetoneiso/locale/acetoneiso_de.ts
++++ acetoneiso_2.2.1/acetoneiso/locale/acetoneiso_de.ts
+@@ -596,15 +596,15 @@
+         <translation type="obsolete">AcetoneISO::zusammen gef√ºgtes Abbild speichern</translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation>Die Bearbeitung wurde erfolgreich abgeschlossen.</translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!</source>
++        <source>Operation successfully finished!</source>
+         <translation type="unfinished">Operation erfolgreich abgeschlossen!</translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!
++        <source>Operation successfully finished!
+ To mount the converted file, open a terminal and run as root:
+ modprobe hfsplus
+ mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
+@@ -614,7 +614,7 @@
+ mount -t mount -t hfsplus -o loop &lt;umgewandeltes-abbild.img&gt; /gew√ºnschter_Ordner</translation>
+     </message>
+     <message>
+-        <source>Image succesfully merged</source>
++        <source>Image successfully merged</source>
+         <translation>Das Abbild wurde erfolgreich zusammengef√ºgt.</translation>
+     </message>
+     <message>
+@@ -646,11 +646,11 @@
+         <translation>Bitte w√§hlen Sie ein Abbild zum L√∂schen aus.</translation>
+     </message>
+     <message>
+-        <source>Open Image to be splitted</source>
++        <source>Open Image to be split</source>
+         <translation>Abbild zum Teilen √∂ffnen</translation>
+     </message>
+     <message>
+-        <source>AcetoneISO2::Select Folder where the image will be splitted</source>
++        <source>AcetoneISO2::Select Folder where the image will be split</source>
+         <translation type="obsolete">AcetoneISO2::Ziel ordner f√ºr die Abbildzerteilung ausw√§hlen</translation>
+     </message>
+     <message>
+@@ -758,7 +758,7 @@
+         <translation>Teilen</translation>
+     </message>
+     <message>
+-        <source>Merge Splitted Image</source>
++        <source>Merge Split Image</source>
+         <translation>Geteiltes Abbild zusammenf√ºgen</translation>
+     </message>
+     <message>
+@@ -898,7 +898,7 @@
+         <translation>Bitte vergewissern Sie sich, dass sich die DVD im Laufwerk befindet und dr√ºcken Sie anschlie√üend auf ‚ÄûOK‚Äú.</translation>
+     </message>
+     <message>
+-        <source>Encoding Pass 1 has succesfully finished.
++        <source>Encoding Pass 1 has successfully finished.
+ Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
+         <translation>Der erste Teil der Verschl√ºsselung wurde erfolgreich abgeschlossen.
+ Die zweite Teil wird gerade abgearbeitet. Bitte geben Sie im n√§chsten Fenster die Bitrate sowie den Speicherort f√ºr das Video ein.</translation>
+@@ -1481,7 +1481,7 @@
+         <translation>AcetoneISO::MD5-Pr√ºfsumme (Textdatei) speichern</translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!
++        <source>Operation successfully finished!
+ Find the file in </source>
+         <translation>Die Bearbeitung wurde erfolgreich abgeschlossen.
+ Die Datei befindet sich in </translation>
+@@ -2070,7 +2070,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>CD-RW succesfully found in device.</source>
++        <source>CD-RW successfully found in device.</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+@@ -2079,7 +2079,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation type="unfinished">Die Bearbeitung wurde erfolgreich abgeschlossen.</translation>
+     </message>
+     <message>
+@@ -2156,7 +2156,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation type="unfinished">Die Bearbeitung wurde erfolgreich abgeschlossen.</translation>
+     </message>
+     <message utf8="true">
+@@ -2221,7 +2221,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>succesfully found in device.</source>
++        <source>successfully found in device.</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message utf8="true">
+--- acetoneiso_2.2.1.orig/acetoneiso/locale/acetoneiso_es.ts
++++ acetoneiso_2.2.1/acetoneiso/locale/acetoneiso_es.ts
+@@ -325,7 +325,7 @@
+         <translation type="obsolete">Dividir imagen</translation>
+     </message>
+     <message>
+-        <source>merge splitted image</source>
++        <source>merge split image</source>
+         <translation type="obsolete">Unir imagen dividida</translation>
+     </message>
+     <message>
+@@ -577,11 +577,11 @@
+         <translation type="obsolete">AcetoneISO2::Guardar imagen unida</translation>
+     </message>
+     <message>
+-        <source>Open Image to be splitted</source>
++        <source>Open Image to be split</source>
+         <translation type="unfinished">Abrir imagen para dividir</translation>
+     </message>
+     <message>
+-        <source>AcetoneISO2::Select Folder where the image will be splitted</source>
++        <source>AcetoneISO2::Select Folder where the image will be split</source>
+         <translation type="obsolete">AcetoneISO2::Seleccione la carpeta donde la imagen ser√° dividida</translation>
+     </message>
+     <message>
+@@ -759,7 +759,7 @@
+         <translation type="obsolete">No se encontr√≥ dvd+rwformat en /usr/bin</translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation type="unfinished">¬°Proceso terminado exitosamente!</translation>
+     </message>
+     <message>
+@@ -787,7 +787,7 @@
+         <translation type="obsolete">Imagen DMG desmontada</translation>
+     </message>
+     <message>
+-        <source>Image succesfully merged</source>
++        <source>Image successfully merged</source>
+         <translation type="unfinished">Imagen unida exitosamente</translation>
+     </message>
+     <message>
+@@ -841,7 +841,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!
++        <source>Operation successfully finished!
+ To mount the converted file, open a terminal and run as root:
+ modprobe hfsplus
+ mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
+@@ -892,7 +892,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Merge Splitted Image</source>
++        <source>Merge Split Image</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+@@ -969,7 +969,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Encoding Pass 1 has succesfully finished.
++        <source>Encoding Pass 1 has successfully finished.
+ Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
+         <translation type="unfinished"></translation>
+     </message>
+@@ -1467,7 +1467,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!
++        <source>Operation successfully finished!
+ Find the file in </source>
+         <translation type="unfinished"></translation>
+     </message>
+@@ -1875,7 +1875,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!</source>
++        <source>Operation successfully finished!</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+@@ -1998,7 +1998,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>CD-RW succesfully found in device.</source>
++        <source>CD-RW successfully found in device.</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+@@ -2007,7 +2007,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation type="unfinished">¬°Proceso terminado exitosamente!</translation>
+     </message>
+     <message>
+@@ -2084,7 +2084,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation type="unfinished">¬°Proceso terminado exitosamente!</translation>
+     </message>
+     <message utf8="true">
+@@ -2149,7 +2149,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>succesfully found in device.</source>
++        <source>successfully found in device.</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message utf8="true">
+--- acetoneiso_2.2.1.orig/acetoneiso/locale/acetoneiso_fr.ts
++++ acetoneiso_2.2.1/acetoneiso/locale/acetoneiso_fr.ts
+@@ -1581,15 +1581,15 @@
+         <translation type="obsolete">AcetoneISO2::Enregistrer image fusionn√©e</translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation>Traitement termin√© !</translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!</source>
++        <source>Operation successfully finished!</source>
+         <translation type="unfinished">Traitement termin√© !</translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!
++        <source>Operation successfully finished!
+ To mount the converted file, open a terminal and run as root:
+ modprobe hfsplus
+ mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
+@@ -1599,7 +1599,7 @@
+ mount -t hfsplus -o loop &lt;converted-image.img&gt; /dossier de votre choix</translation>
+     </message>
+     <message>
+-        <source>Image succesfully merged</source>
++        <source>Image successfully merged</source>
+         <translation>Image fusionn√©e avec succ√®s !</translation>
+     </message>
+     <message>
+@@ -1639,11 +1639,11 @@
+         <translation>S√©lectionner l&apos;image √† supprimer</translation>
+     </message>
+     <message>
+-        <source>Open Image to be splitted</source>
++        <source>Open Image to be split</source>
+         <translation>Ouvrir l&apos;image √† fractionner</translation>
+     </message>
+     <message>
+-        <source>AcetoneISO2::Select Folder where the image will be splitted</source>
++        <source>AcetoneISO2::Select Folder where the image will be split</source>
+         <translation type="obsolete">AcetoneISO2::S√©lectionner le dossier o√π l&apos;image sera fractionn√©e</translation>
+     </message>
+     <message>
+@@ -1769,7 +1769,7 @@
+         <translation>D√©couper</translation>
+     </message>
+     <message>
+-        <source>Merge Splitted Image</source>
++        <source>Merge Split Image</source>
+         <translation>Fusionner une image d√©coup√©e</translation>
+     </message>
+     <message>
+@@ -1858,7 +1858,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Encoding Pass 1 has succesfully finished.
++        <source>Encoding Pass 1 has successfully finished.
+ Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
+         <translation type="unfinished"></translation>
+     </message>
+@@ -2364,7 +2364,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!
++        <source>Operation successfully finished!
+ Find the file in </source>
+         <translation type="unfinished"></translation>
+     </message>
+@@ -2887,7 +2887,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>CD-RW succesfully found in device.</source>
++        <source>CD-RW successfully found in device.</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+@@ -2896,7 +2896,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation type="unfinished">Traitement termin√© !</translation>
+     </message>
+     <message>
+@@ -2973,7 +2973,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation type="unfinished">Traitement termin√© !</translation>
+     </message>
+     <message utf8="true">
+@@ -3038,7 +3038,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>succesfully found in device.</source>
++        <source>successfully found in device.</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message utf8="true">
+--- acetoneiso_2.2.1.orig/acetoneiso/locale/acetoneiso_hu.ts
++++ acetoneiso_2.2.1/acetoneiso/locale/acetoneiso_hu.ts
+@@ -325,7 +325,7 @@
+         <translation type="obsolete">k√©pf√°jl oszt√°sa</translation>
+     </message>
+     <message>
+-        <source>merge splitted image</source>
++        <source>merge split image</source>
+         <translation type="obsolete">osztott k√©pf√°jlok osszeolvaszt√°sa</translation>
+     </message>
+     <message>
+@@ -517,7 +517,7 @@
+         <translation type="obsolete">k√©pf√°jl feloszt√°sa X r√©szre</translation>
+     </message>
+     <message>
+-        <source>merge your splitted image</source>
++        <source>merge your split image</source>
+         <translation type="obsolete">felosztott k√©pf√°jlok √∂sszeolvaszt√°sa</translation>
+     </message>
+     <message>
+@@ -802,15 +802,15 @@
+         <translation type="obsolete">AcetoneISO2::√ñsszeolvasztott k√©p ment√©se</translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation>Folyamat sikeresen befejez≈ëd√∂tt!</translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!</source>
++        <source>Operation successfully finished!</source>
+         <translation type="unfinished">M≈±velet sikeresen befejez≈ëd√∂tt!</translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!
++        <source>Operation successfully finished!
+ To mount the converted file, open a terminal and run as root:
+ modprobe hfsplus
+ mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
+@@ -821,7 +821,7 @@
+ &lt;√°talak√≠tott-k√©pf√°jl.img&gt; /kiv√°lasztott_k√∂nyvt√°r</translation>
+     </message>
+     <message>
+-        <source>Image succesfully merged</source>
++        <source>Image successfully merged</source>
+         <translation>K√©pf√°jl sikeresen beolvasztva</translation>
+     </message>
+     <message>
+@@ -861,12 +861,12 @@
+         <translation>v√°laszd ki a t√∂r√∂lni k√≠v√°nt k√©pf√°jlt</translation>
+     </message>
+     <message>
+-        <source>Open Image to be splitted</source>
++        <source>Open Image to be split</source>
+         <translation>Nyisd meg a k√©pet darabolva 
+ </translation>
+     </message>
+     <message>
+-        <source>AcetoneISO2::Select Folder where the image will be splitted</source>
++        <source>AcetoneISO2::Select Folder where the image will be split</source>
+         <translation type="obsolete">AcetoneISO2::v√°laszd ki a k√∂nyvt√°rt, ahov√° darabolni szeretn√©d az k√©pf√°jlt</translation>
+     </message>
+     <message>
+@@ -988,7 +988,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Merge Splitted Image</source>
++        <source>Merge Split Image</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+@@ -1061,7 +1061,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Encoding Pass 1 has succesfully finished.
++        <source>Encoding Pass 1 has successfully finished.
+ Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
+         <translation type="unfinished"></translation>
+     </message>
+@@ -1559,7 +1559,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!
++        <source>Operation successfully finished!
+ Find the file in </source>
+         <translation type="unfinished"></translation>
+     </message>
+@@ -2086,7 +2086,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>CD-RW succesfully found in device.</source>
++        <source>CD-RW successfully found in device.</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+@@ -2095,7 +2095,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation type="unfinished">Folyamat sikeresen befejez≈ëd√∂tt!</translation>
+     </message>
+     <message>
+@@ -2172,7 +2172,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation type="unfinished">Folyamat sikeresen befejez≈ëd√∂tt!</translation>
+     </message>
+     <message utf8="true">
+@@ -2237,7 +2237,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>succesfully found in device.</source>
++        <source>successfully found in device.</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message utf8="true">
+--- acetoneiso_2.2.1.orig/acetoneiso/locale/acetoneiso_it.ts
++++ acetoneiso_2.2.1/acetoneiso/locale/acetoneiso_it.ts
+@@ -1503,7 +1503,7 @@
+         <translation type="unfinished">Dividi</translation>
+     </message>
+     <message>
+-        <source>Merge Splitted Image</source>
++        <source>Merge Split Image</source>
+         <translation type="unfinished">Unisci immagine divisa</translation>
+     </message>
+     <message>
+@@ -1742,11 +1742,11 @@
+         <translation type="obsolete">AcetoneISO2::Salva l&apos;immagine divisa</translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation type="unfinished">Processo terminato con successo!</translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!</source>
++        <source>Operation successfully finished!</source>
+         <translation type="unfinished">Processo terminato con successo!</translation>
+     </message>
+     <message>
+@@ -1762,7 +1762,7 @@
+ b)probabilmente l&apos;immagine √® di tipo multisettore. Anzich√® montarlo, prova a convertirlo sotto la voce &quot;Conversioni&quot;</translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!
++        <source>Operation successfully finished!
+ To mount the converted file, open a terminal and run as root:
+ modprobe hfsplus
+ mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
+@@ -1772,7 +1772,7 @@
+ mount -t hfsplus -o loop &lt;imamgine_convertita.img&gt; /la_cartell_che_vuoi</translation>
+     </message>
+     <message>
+-        <source>Image succesfully merged</source>
++        <source>Image successfully merged</source>
+         <translation type="unfinished">L&apos;immagine √® stata riunita con successo</translation>
+     </message>
+     <message>
+@@ -1812,11 +1812,11 @@
+         <translation type="unfinished">seleziona un&apos;immagine da cancellare</translation>
+     </message>
+     <message>
+-        <source>Open Image to be splitted</source>
++        <source>Open Image to be split</source>
+         <translation type="unfinished">Apri immmagine che deve essere divisa</translation>
+     </message>
+     <message>
+-        <source>AcetoneISO2::Select Folder where the image will be splitted</source>
++        <source>AcetoneISO2::Select Folder where the image will be split</source>
+         <translation type="obsolete">AcetoneISO2::Seleziona la cartella dove l&apos;immagine divisa verr√† salvata</translation>
+     </message>
+     <message>
+@@ -1947,7 +1947,7 @@
+         <translation type="unfinished">Assicurati che il disco DVD sia inserito nella periferica e dopo clicca OK.</translation>
+     </message>
+     <message>
+-        <source>Encoding Pass 1 has succesfully finished.
++        <source>Encoding Pass 1 has successfully finished.
+ Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
+         <translation type="unfinished">Il Pass 1 dell&apos;encoding √® terminato.
+ Il Pass 2 verr√† ora eseguito. Scegli il bitrate nel prossimo dialogo e dopo scegli dove salvare il video.</translation>
+@@ -2501,7 +2501,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!
++        <source>Operation successfully finished!
+ Find the file in </source>
+         <translation type="unfinished"></translation>
+     </message>
+@@ -3057,7 +3057,7 @@
+         <translation type="unfinished">Il disco non √® CD-RW. Inserisci un disco CD-RW.</translation>
+     </message>
+     <message>
+-        <source>CD-RW succesfully found in device.</source>
++        <source>CD-RW successfully found in device.</source>
+         <translation type="unfinished">CD-RW trovato con successo.</translation>
+     </message>
+     <message>
+@@ -3067,7 +3067,7 @@
+ Sei sicuro?</translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation type="unfinished">Processo terminato con successo!</translation>
+     </message>
+     <message>
+@@ -3168,7 +3168,7 @@
+         <translation type="obsolete">Il disco non √® CD-RW. Inserisci un disco CD-RW.</translation>
+     </message>
+     <message>
+-        <source>CD-RW succesfully found in device.</source>
++        <source>CD-RW successfully found in device.</source>
+         <translation type="obsolete">CD-RW trovato con successo.</translation>
+     </message>
+     <message>
+@@ -3178,7 +3178,7 @@
+ Sei sicuro?</translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation type="unfinished">Processo terminato con successo!</translation>
+     </message>
+     <message utf8="true">
+@@ -3264,7 +3264,7 @@
+         <translation type="unfinished">Sebbene tu abbia inserito un disco DVD+RW, la tua periferica CD/DVD non √® in grado di scrivere su dischi DVD+RW.</translation>
+     </message>
+     <message>
+-        <source>succesfully found in device.</source>
++        <source>successfully found in device.</source>
+         <translation type="unfinished">trovato con successo nella periferica.</translation>
+     </message>
+     <message utf8="true">
+--- acetoneiso_2.2.1.orig/acetoneiso/locale/acetoneiso_pl.ts
++++ acetoneiso_2.2.1/acetoneiso/locale/acetoneiso_pl.ts
+@@ -438,7 +438,7 @@
+         <translation type="obsolete">podziel obraz</translation>
+     </message>
+     <message>
+-        <source>merge splitted image</source>
++        <source>merge split image</source>
+         <translation type="obsolete">po≈ÇƒÖcz podzielony obraz</translation>
+     </message>
+     <message>
+@@ -690,11 +690,11 @@
+         <translation type="obsolete">AcetoneISO2::Zapisz po≈ÇƒÖczony obraz</translation>
+     </message>
+     <message>
+-        <source>Open Image to be splitted</source>
++        <source>Open Image to be split</source>
+         <translation>Otw√≥rz obraz do podzia≈Çu</translation>
+     </message>
+     <message>
+-        <source>AcetoneISO2::Select Folder where the image will be splitted</source>
++        <source>AcetoneISO2::Select Folder where the image will be split</source>
+         <translation type="obsolete">AcetoneISO2::Wybierz folder, w kt√≥rym obraz ma byƒá podzielony</translation>
+     </message>
+     <message>
+@@ -878,7 +878,7 @@
+         <translation type="obsolete">nie znaleziono formatu dvd+rw w /usr/bin</translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation>Proces zako≈Ñczono pomy≈õlnie!</translation>
+     </message>
+     <message>
+@@ -912,7 +912,7 @@
+         <translation type="obsolete">Odmontowano obraz DMG</translation>
+     </message>
+     <message>
+-        <source>Image succesfully merged</source>
++        <source>Image successfully merged</source>
+         <translation>Obraz po≈ÇƒÖczony pomy≈õlnie</translation>
+     </message>
+     <message>
+@@ -982,7 +982,7 @@
+         <translation type="obsolete">podziel obraz na X czƒô≈õci</translation>
+     </message>
+     <message>
+-        <source>merge your splitted image</source>
++        <source>merge your split image</source>
+         <translation type="obsolete">po≈ÇƒÖcz podzielony obraz</translation>
+     </message>
+     <message>
+@@ -1134,7 +1134,7 @@
+         <translation type="obsolete">podrƒôcznik znajdziesz tutaj: http://www.acetoneteam.org/faq.html</translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!</source>
++        <source>Operation successfully finished!</source>
+         <translation type="unfinished">Operacja zako≈Ñczona sukcesem!</translation>
+     </message>
+     <message>
+@@ -1150,7 +1150,7 @@
+ b) mo≈ºe obraz jest wielosektorowy? Spr√≥buj go przekonwertowaƒá.</translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!
++        <source>Operation successfully finished!
+ To mount the converted file, open a terminal and run as root:
+ modprobe hfsplus
+ mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
+@@ -1257,7 +1257,7 @@
+         <translation>Podzia≈Ç</translation>
+     </message>
+     <message>
+-        <source>Merge Splitted Image</source>
++        <source>Merge Split Image</source>
+         <translation>Po≈ÇƒÖcz podzielony obraz</translation>
+     </message>
+     <message>
+@@ -1396,7 +1396,7 @@
+         <translation>Upewnij siƒô, ≈ºe dysk DVD jest w napƒôdzie i naci≈õnij OK.</translation>
+     </message>
+     <message>
+-        <source>Encoding Pass 1 has succesfully finished.
++        <source>Encoding Pass 1 has successfully finished.
+ Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
+         <translation>Kodowanie jednoprzebiegowe zako≈Ñczone.
+ Drugi przebieg zaraz zostanie wykonany. W nastƒôpnym dialogu wybierz bitrate i miejsce zapisania pliku.</translation>
+@@ -2023,7 +2023,7 @@
+         <translation>AcetoneISO2::Zapisz plik tekstowy Md5</translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!
++        <source>Operation successfully finished!
+ Find the file in </source>
+         <translation>Operacja zako≈Ñczona sukcesem!
+ Plik znajdziesz w</translation>
+@@ -2695,7 +2695,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>CD-RW succesfully found in device.</source>
++        <source>CD-RW successfully found in device.</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+@@ -2704,7 +2704,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation type="unfinished">Proces zako≈Ñczono pomy≈õlnie!</translation>
+     </message>
+     <message>
+@@ -2781,7 +2781,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation type="unfinished">Proces zako≈Ñczono pomy≈õlnie!</translation>
+     </message>
+     <message utf8="true">
+@@ -2846,7 +2846,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>succesfully found in device.</source>
++        <source>successfully found in device.</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message utf8="true">
+--- acetoneiso_2.2.1.orig/acetoneiso/locale/acetoneiso_ro.ts
++++ acetoneiso_2.2.1/acetoneiso/locale/acetoneiso_ro.ts
+@@ -591,7 +591,7 @@
+         <translation>Scindare</translation>
+     </message>
+     <message>
+-        <source>Merge Splitted Image</source>
++        <source>Merge Split Image</source>
+         <translation>imbina imaginile scindate</translation>
+     </message>
+     <message>
+@@ -849,11 +849,11 @@
+         <translation type="obsolete">AcetoneISO2:veaza imaginile imbinate</translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation>Proces incheiat cu succes!</translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!</source>
++        <source>Operation successfully finished!</source>
+         <translation type="unfinished">Operatie incheiata cu succes !</translation>
+     </message>
+     <message>
+@@ -869,7 +869,7 @@
+ b)probabil imaginea e una multisector. Incercati in meniul &quot;Convert&quot; din interfata principala.</translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!
++        <source>Operation successfully finished!
+ To mount the converted file, open a terminal and run as root:
+ modprobe hfsplus
+ mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
+@@ -879,7 +879,7 @@
+ mount -t hfsplus -o loop &lt;imaginea_convertita.img&gt; /dosarul_in_care_doriti_sa_montai_imaginea</translation>
+     </message>
+     <message>
+-        <source>Image succesfully merged</source>
++        <source>Image successfully merged</source>
+         <translation>Imaginile au fost imbinate cu succes</translation>
+     </message>
+     <message>
+@@ -919,11 +919,11 @@
+         <translation>selectati o imagine pentru a fi stearsa</translation>
+     </message>
+     <message>
+-        <source>Open Image to be splitted</source>
++        <source>Open Image to be split</source>
+         <translation>Deschideti imaginea ce urmeaza a fi divizata</translation>
+     </message>
+     <message>
+-        <source>AcetoneISO2::Select Folder where the image will be splitted</source>
++        <source>AcetoneISO2::Select Folder where the image will be split</source>
+         <translation type="obsolete">AcetoneISO2::Selectati dosarul in care imaginea va fi divizata</translation>
+     </message>
+     <message>
+@@ -1008,7 +1008,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Encoding Pass 1 has succesfully finished.
++        <source>Encoding Pass 1 has successfully finished.
+ Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
+         <translation type="unfinished"></translation>
+     </message>
+@@ -1514,7 +1514,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!
++        <source>Operation successfully finished!
+ Find the file in </source>
+         <translation type="unfinished"></translation>
+     </message>
+@@ -2037,7 +2037,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>CD-RW succesfully found in device.</source>
++        <source>CD-RW successfully found in device.</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+@@ -2046,7 +2046,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation type="unfinished">Proces incheiat cu succes!</translation>
+     </message>
+     <message>
+@@ -2123,7 +2123,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation type="unfinished">Proces incheiat cu succes!</translation>
+     </message>
+     <message utf8="true">
+@@ -2188,7 +2188,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>succesfully found in device.</source>
++        <source>successfully found in device.</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message utf8="true">
+--- acetoneiso_2.2.1.orig/acetoneiso/locale/acetoneiso_ru.ts
++++ acetoneiso_2.2.1/acetoneiso/locale/acetoneiso_ru.ts
+@@ -911,15 +911,15 @@
+         <translation type="obsolete">AcetoneISO2::–°–æ—Ö—Ä–∞–Ω–∏—Ç—å –æ–±—ä–µ–¥–∏–Ω–µ–Ω—ã–π –æ–±—Ä–∞–∑</translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation>–ü—Ä–æ—Ü–µ—Å—Å —É–¥–∞—á–Ω–æ –∑–∞–≤–µ—Ä—à–µ–Ω!</translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!</source>
++        <source>Operation successfully finished!</source>
+         <translation type="unfinished">–û–ø–µ—Ä–∞—Ü–∏—è —É—Å–ø–µ—à–Ω–æ –∑–∞–≤–µ—Ä—à–µ–Ω–∞!</translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!
++        <source>Operation successfully finished!
+ To mount the converted file, open a terminal and run as root:
+ modprobe hfsplus
+ mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
+@@ -929,7 +929,7 @@
+ mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</translation>
+     </message>
+     <message>
+-        <source>Image succesfully merged</source>
++        <source>Image successfully merged</source>
+         <translation>–û–±—Ä–∞–∑ —É—Å–ø–µ—à–Ω–æ –æ–±—ä–µ–¥–∏–Ω–µ–Ω</translation>
+     </message>
+     <message>
+@@ -969,11 +969,11 @@
+         <translation>–í—ã–±–µ—Ä–∏—Ç–µ –æ–±—Ä–∞–∑ –¥–ª—è —É–¥–∞–ª–µ–Ω–∏—è</translation>
+     </message>
+     <message>
+-        <source>Open Image to be splitted</source>
++        <source>Open Image to be split</source>
+         <translation>–û—Ç–∫—Ä—ã—Ç—å –æ–±—Ä–∞–∑ –¥–ª—è —Ä–∞–∑–¥–µ–ª–µ–Ω–∏—è</translation>
+     </message>
+     <message>
+-        <source>AcetoneISO2::Select Folder where the image will be splitted</source>
++        <source>AcetoneISO2::Select Folder where the image will be split</source>
+         <translation type="obsolete">AcetoneISO2::–í—ã–±–µ—Ä–∏—Ç–µ –ø–∞–ø–∫—É –∫—É–¥–∞ –±—É–¥–µ—Ç —Ä–∞–∑–¥–µ–ª–µ–Ω –æ–±—Ä–∞–∑</translation>
+     </message>
+     <message>
+@@ -1099,7 +1099,7 @@
+         <translation>–†–∞–∑–¥–µ–ª–∏—Ç—å</translation>
+     </message>
+     <message>
+-        <source>Merge Splitted Image</source>
++        <source>Merge Split Image</source>
+         <translation>–û–±—ä–µ–¥–∏–Ω–∏—Ç—å —Ä–∞–∑–¥–µ–ª–µ–Ω–Ω—ã–π –æ–±—Ä–∞–∑</translation>
+     </message>
+     <message>
+@@ -1188,7 +1188,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Encoding Pass 1 has succesfully finished.
++        <source>Encoding Pass 1 has successfully finished.
+ Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
+         <translation type="unfinished"></translation>
+     </message>
+@@ -1694,7 +1694,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!
++        <source>Operation successfully finished!
+ Find the file in </source>
+         <translation type="unfinished"></translation>
+     </message>
+@@ -2217,7 +2217,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>CD-RW succesfully found in device.</source>
++        <source>CD-RW successfully found in device.</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+@@ -2226,7 +2226,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation type="unfinished">–ü—Ä–æ—Ü–µ—Å—Å —É–¥–∞—á–Ω–æ –∑–∞–≤–µ—Ä—à–µ–Ω!</translation>
+     </message>
+     <message>
+@@ -2303,7 +2303,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation type="unfinished">–ü—Ä–æ—Ü–µ—Å—Å —É–¥–∞—á–Ω–æ –∑–∞–≤–µ—Ä—à–µ–Ω!</translation>
+     </message>
+     <message utf8="true">
+@@ -2368,7 +2368,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>succesfully found in device.</source>
++        <source>successfully found in device.</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message utf8="true">
+--- acetoneiso_2.2.1.orig/acetoneiso/locale/acetoneiso_ta.ts
++++ acetoneiso_2.2.1/acetoneiso/locale/acetoneiso_ta.ts
+@@ -288,7 +288,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+@@ -761,12 +761,12 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!
++        <source>Operation successfully finished!
+ Find the file in </source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Image succesfully merged</source>
++        <source>Image successfully merged</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+@@ -784,7 +784,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!
++        <source>Operation successfully finished!
+ To mount the converted file, open a terminal and run as root:
+ modprobe hfsplus
+ mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
+@@ -861,7 +861,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Open Image to be splitted</source>
++        <source>Open Image to be split</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+@@ -970,7 +970,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Encoding Pass 1 has succesfully finished.
++        <source>Encoding Pass 1 has successfully finished.
+ Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
+         <translation type="unfinished"></translation>
+     </message>
+@@ -1256,7 +1256,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Merge Splitted Image</source>
++        <source>Merge Split Image</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+@@ -1448,7 +1448,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!</source>
++        <source>Operation successfully finished!</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+@@ -1571,7 +1571,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>CD-RW succesfully found in device.</source>
++        <source>CD-RW successfully found in device.</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+@@ -1580,7 +1580,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+@@ -1657,7 +1657,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message utf8="true">
+@@ -1722,7 +1722,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>succesfully found in device.</source>
++        <source>successfully found in device.</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message utf8="true">
+--- acetoneiso_2.2.1.orig/acetoneiso/locale/acetoneiso_zh.ts
++++ acetoneiso_2.2.1/acetoneiso/locale/acetoneiso_zh.ts
+@@ -265,7 +265,7 @@
+         <translation>WAV (*.wav)</translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation>Êìç‰ΩúÊàêÂäüÂÆåÊàê!</translation>
+     </message>
+     <message>
+@@ -445,7 +445,7 @@
+         <translation>Poweriso Â∑≤Áªè‰∏ãËΩΩÂπ∂Ëß£Âéã!</translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!
++        <source>Operation successfully finished!
+ To mount the converted file, open a terminal and run as root:
+ modprobe hfsplus
+ mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
+@@ -746,13 +746,13 @@
+ ËØ∑Â∞ùËØï‰ΩøÁî®ËΩ¨Êç¢‰∏ÄËà¨ËßÜÈ¢ëÂà∞ Xvid AVI ÂäüËÉΩÊù•ËΩ¨Êç¢ FLV ËßÜÈ¢ë</translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!
++        <source>Operation successfully finished!
+ Find the file in </source>
+         <translation>Êìç‰ΩúÊàêÂäüÂÆåÊàê!
+ ÊâæÂà∞Êñá‰ª∂Âú®</translation>
+     </message>
+     <message>
+-        <source>Image succesfully merged</source>
++        <source>Image successfully merged</source>
+         <translation>ÈïúÂÉèÊàêÂäüÂêàÂπ∂</translation>
+     </message>
+     <message>
+@@ -818,7 +818,7 @@
+         <translation>AcetoneISO::‰øùÂ≠ò BIN Êñá‰ª∂</translation>
+     </message>
+     <message>
+-        <source>Open Image to be splitted</source>
++        <source>Open Image to be split</source>
+         <translation>ÊâìÂºÄË¶ÅÂàÜÂâ≤ÁöÑÈïúÂÉè</translation>
+     </message>
+     <message>
+@@ -961,7 +961,7 @@
+         <translation>ËØ∑Á°ÆÂÆö DVD ÁõòÂ∑≤ÁªèÊèíÂÖ•ËÆæÂ§áÁÑ∂ÂêéÁÇπÂáªÁ°ÆÂÆö.</translation>
+     </message>
+     <message>
+-        <source>Encoding Pass 1 has succesfully finished.
++        <source>Encoding Pass 1 has successfully finished.
+ Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
+         <translation>ÁºñÁ†Å Pass 1 Â∑≤ÁªèÊàêÂäüÁªìÊùü.
+ Pass 2 Áé∞Âú®Âç≥Â∞ÜÂÆåÊàê.ËØ∑Âú®‰∏ã‰∏Ä‰∏™ÂØπËØùÊ°Ü‰∏≠ÈÄâÊã©ÊØîÁâπÁéáÔºåÁÑ∂ÂêéÈÄâÊã©‰øùÂ≠òËßÜÈ¢ëÁöÑ‰ΩçÁΩÆ.</translation>
+@@ -1159,7 +1159,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Merge Splitted Image</source>
++        <source>Merge Split Image</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+@@ -1587,7 +1587,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Operation succesfully finished!</source>
++        <source>Operation successfully finished!</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+@@ -1710,7 +1710,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>CD-RW succesfully found in device.</source>
++        <source>CD-RW successfully found in device.</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+@@ -1719,7 +1719,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation type="unfinished">Êìç‰ΩúÊàêÂäüÂÆåÊàê!</translation>
+     </message>
+     <message>
+@@ -1796,7 +1796,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>Process Succesfully Finished!</source>
++        <source>Process Successfully Finished!</source>
+         <translation type="unfinished">Êìç‰ΩúÊàêÂäüÂÆåÊàê!</translation>
+     </message>
+     <message utf8="true">
+@@ -1861,7 +1861,7 @@
+         <translation type="unfinished"></translation>
+     </message>
+     <message>
+-        <source>succesfully found in device.</source>
++        <source>successfully found in device.</source>
+         <translation type="unfinished"></translation>
+     </message>
+     <message utf8="true">
+--- acetoneiso_2.2.1.orig/acetoneiso/manual/page2.html
++++ acetoneiso_2.2.1/acetoneiso/manual/page2.html
+@@ -1,3 +1,3 @@
+ <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+ <html><head><meta content="text/html; charset=ISO-8859-1" http-equiv="content-type"><title>convert</title></head>
+-<body><br><a href="manual.html"><span style="text-decoration: underline;">Main Features</span><br></a>Utilities<br><a href="page3.html">Convertions</a><br><a href="page4.html">Boot</a><br><a href="page5.html">Video!</a><br><br><br><span style="font-weight: bold; text-decoration: underline;">Mount in a specified folder feature:</span><br><br>- instead of mounting in <span style="font-style: italic;">$home/virtual-drives/n</span>, it will ask you where to mount.<br><br>note: you can't mount in a root folder. for example to mount in "<span style="font-style: italic;">/mnt</span>" you must start AcetoneISO2 as root user.<br><br><br><span style="font-weight: bold; text-decoration: underline;">MD5 feature:</span><br><br>- select an image, it will output in a dialog the md5 of the file. you can also save it to a text file using "<span style="font-style: italic;">generate to file</span>" button.<br><br><br><span style="font-weight: bold; text-decoration: underline;">Split feature:</span><br><br>- usefull to split an image in multiple binary parts<br>- select the image, it will ask you where(the folder) to save the splitted files.<br>- it will ask you the split number in megabytes<br><br>note: while merging, please keep pressed "<span style="font-style: italic;">ctrl</span>" key to select multiple files in the dialog.<br><br><br><span style="font-weight: bold; text-decoration: underline;">Encrypt feature:</span><br><br>- select the image to encrypt.<br>- it will ask you a passphrase. insert a long one for making decryption harder.<br>- the file encrypted will be saved to your home folder<br><br><br><span style="font-weight: bold; text-decoration: underline;">Compress feature:</span><br><br>- select the image to be compressed. <br>- the compression format is 7z.<br>- it will ask you to choose between <span style="font-style: italic;">normal</span> or <span style="font-style: italic;">ultra</span> compression.<br><br>note: compressing is time and cpu consuming. choosing <span style="font-style: italic;">ultra </span>compression will require a lot of time.<br><br><br><span style="font-weight: bold; text-decoration: underline;">Generate CUE for BIN/IMG images feature:</span><br><br>- select the BIN or IMG.<br>- it will generate a CUE file sheet <br>- the CUE will be saved inside the folder that holds the image selected.<br><br><br><span style="font-weight: bold; text-decoration: underline;">Extract a RAR password protected feature:</span><br><br>- be sure to have installed unrar (the non-free version in /usr/bin/)<br>- select *.rar file and choose where to extract it<br>- a dialog will prompt you for inserting the password<br><br><br><br>next page: <a href="page3.html">Convertions</a><br><br>back to: <a href="manual.html">Main Features</a><br></body></html>
+\ No newline at end of file
++<body><br><a href="manual.html"><span style="text-decoration: underline;">Main Features</span><br></a>Utilities<br><a href="page3.html">Convertions</a><br><a href="page4.html">Boot</a><br><a href="page5.html">Video!</a><br><br><br><span style="font-weight: bold; text-decoration: underline;">Mount in a specified folder feature:</span><br><br>- instead of mounting in <span style="font-style: italic;">$home/virtual-drives/n</span>, it will ask you where to mount.<br><br>note: you can't mount in a root folder. for example to mount in "<span style="font-style: italic;">/mnt</span>" you must start AcetoneISO2 as root user.<br><br><br><span style="font-weight: bold; text-decoration: underline;">MD5 feature:</span><br><br>- select an image, it will output in a dialog the md5 of the file. you can also save it to a text file using "<span style="font-style: italic;">generate to file</span>" button.<br><br><br><span style="font-weight: bold; text-decoration: underline;">Split feature:</span><br><br>- useful to split an image in multiple binary parts<br>- select the image, it will ask you where(the folder) to save the split files.<br>- it will ask you the split number in megabytes<br><br>note: while merging, please keep pressed "<span style="font-style: italic;">ctrl</span>" key to select multiple files in the dialog.<br><br><br><span style="font-weight: bold; text-decoration: underline;">Encrypt feature:</span><br><br>- select the image to encrypt.<br>- it will ask you a passphrase. insert a long one for making decryption harder.<br>- the file encrypted will be saved to your home folder<br><br><br><span style="font-weight: bold; text-decoration: underline;">Compress feature:</span><br><br>- select the image to be compressed. <br>- the compression format is 7z.<br>- it will ask you to choose between <span style="font-style: italic;">normal</span> or <span style="font-style: italic;">ultra</span> compression.<br><br>note: compressing is time and cpu consuming. choosing <span style="font-style: italic;">ultra </span>compression will require a lot of time.<br><br><br><span style="font-weight: bold; text-decoration: underline;">Generate CUE for BIN/IMG images feature:</span><br><br>- select the BIN or IMG.<br>- it will generate a CUE file sheet <br>- the CUE will be saved inside the folder that holds the image selected.<br><br><br><span style="font-weight: bold; text-decoration: underline;">Extract a RAR password protected feature:</span><br><br>- be sure to have installed unrar (the non-free version in /usr/bin/)<br>- select *.rar file and choose where to extract it<br>- a dialog will prompt you for inserting the password<br><br><br><br>next page: <a href="page3.html">Convertions</a><br><br>back to: <a href="manual.html">Main Features</a><br></body></html>
+\ No newline at end of file
+--- acetoneiso_2.2.1.orig/acetoneiso/sources/audiotools.h
++++ acetoneiso_2.2.1/acetoneiso/sources/audiotools.h
+@@ -166,7 +166,7 @@
+ 	    QMainWindow::showNormal();
+ 	int valore_uscita = AUdio.exitCode();
+ 	if( valore_uscita == 0 )
+-	QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
++	QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
+ 	else
+ 	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) + tr("\nPlease see the log file in   ") + QDir::home().path() + ("/.acetoneiso/acetoneiso.log"));
+ 	}
+@@ -176,7 +176,7 @@
+ 	    QMainWindow::showNormal();
+ 	int valore_uscita = RIpaudio.exitCode();
+ 	if( valore_uscita == 0 )
+-	QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
++	QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
+ 	else
+ 	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
+ 	}
+--- acetoneiso_2.2.1.orig/acetoneiso/sources/connections.h
++++ acetoneiso_2.2.1/acetoneiso/sources/connections.h
+@@ -43,7 +43,7 @@
+     connect( actionDecrypt, SIGNAL( triggered() ), this, SLOT( decrypt() ) );
+     connect( actionEncrypt, SIGNAL( triggered() ), this, SLOT( encrypt() ) );
+     connect( pushButton_IsoFromFolder_3, SIGNAL( triggered() ), this, SLOT( isocd() ) );
+-    connect( actionMerge_Splitted_Image, SIGNAL( triggered() ), this, SLOT( merge() ) );
++    connect( actionMerge_Split_Image, SIGNAL( triggered() ), this, SLOT( merge() ) );
+     connect( actionSplit, SIGNAL( triggered() ), this, SLOT( split() ) );
+     connect( actionExtract, SIGNAL( triggered() ), this, SLOT( uncompress() ) );
+     connect( actionPlay, SIGNAL( triggered() ), this, SLOT( play() ) );
+--- acetoneiso_2.2.1.orig/acetoneiso/sources/erase_cd.cpp
++++ acetoneiso_2.2.1/acetoneiso/sources/erase_cd.cpp
+@@ -205,7 +205,7 @@
+ return;
+ }
+ 
+-label_info->setText(tr("CD-RW succesfully found in device."));
++label_info->setText(tr("CD-RW successfully found in device."));
+ start->setEnabled(true);
+ 
+ 
+@@ -285,7 +285,7 @@
+   if (playcheckbox->isChecked()) {
+     play_success();
+   }
+-  QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
++  QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
+ }
+ else {
+   if (playcheckbox->isChecked()) {
+--- acetoneiso_2.2.1.orig/acetoneiso/sources/erase_dvd.cpp
++++ acetoneiso_2.2.1/acetoneiso/sources/erase_dvd.cpp
+@@ -222,7 +222,7 @@
+ }
+ 
+ 
+-label_info->setText(discotipo + " " + tr("succesfully found in device."));
++label_info->setText(discotipo + " " + tr("successfully found in device."));
+ start->setEnabled(true);
+ 
+ }
+@@ -332,7 +332,7 @@
+   if (playcheckbox->isChecked()) {
+     play_success();
+   }
+-  QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
++  QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
+   textBrowser->clear();
+ }
+ else {
+--- acetoneiso_2.2.1.orig/acetoneiso/sources/formatcd.h
++++ acetoneiso_2.2.1/acetoneiso/sources/formatcd.h
+@@ -115,7 +115,7 @@
+ 	{
+ 	int valore_uscita = BIso.exitCode();
+ 	if(valore_uscita == 0)
+-	QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
++	QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
+ 	else
+ 	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) + tr("\nPlease see the log file in   ") + QDir::home().path() + ("/.acetoneiso/acetoneiso.log") );
+ 	}
+--- acetoneiso_2.2.1.orig/acetoneiso/sources/messages.h
++++ acetoneiso_2.2.1/acetoneiso/sources/messages.h
+@@ -18,7 +18,7 @@
+ 	    restore_all_button_processes(); //riabilita tutti i bottoni disattivati
+ 	int valore_uscita = MKisofs->exitCode();
+ 	if(valore_uscita == 0) {
+-	QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
++	QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
+ 	}
+ 	else {
+ 	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
+@@ -33,7 +33,7 @@
+ 	restore_all_button_processes(); //riabilita tutti i bottoni disattivati
+ 	int valore_uscita = DD.exitCode();
+ 	if(valore_uscita == 0)
+-	QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
++	QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
+ 	else
+ 	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
+ 	}
+@@ -44,7 +44,7 @@
+ 	  restore_all_button_processes(); //riabilita tutti i bottoni disattivati
+ 	int valore_uscita = FLv->exitCode();
+ 	if(valore_uscita == 0) {
+-	QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
++	QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
+ 	}
+ 	else {
+ 	QMessageBox::critical(this, "AcetoneISO",tr("An error has occured.\nPlease try converting the FLV video with Convert generic video to Xvid AVI feature") );
+@@ -59,7 +59,7 @@
+ 	  restore_all_button_processes(); //riabilita tutti i bottoni disattivati
+ 	int valore_uscita = VIdgen->exitCode();
+ 	if(valore_uscita == 0) {
+-	QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
++	QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
+ 	}
+ 	else {
+ 	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
+@@ -77,7 +77,7 @@
+ 	    pushButton_6->setEnabled(true);
+ 	int valore_uscita = PZip.exitCode();
+ 	if( valore_uscita == 0 )
+-	QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
++	QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
+ 	else
+ 	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
+ 	}
+@@ -90,7 +90,7 @@
+ 	    pushButton_6->setEnabled(true);
+ 	int valore_uscita = PZipuncompress.exitCode();
+ 	if( valore_uscita == 0 )
+-	QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
++	QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
+ 	else
+ 	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
+ 	}
+@@ -102,7 +102,7 @@
+ 	    restore_all_button_processes(); //riabilita tutti i bottoni disattivati
+ 	int valore_uscita = CUe.exitCode();
+ 	if( valore_uscita == 0 )
+-	QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
++	QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
+ 	else
+ 	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
+ 	}
+@@ -115,7 +115,7 @@
+ 	     pushButton_6->setEnabled(true);
+ 	int valore_uscita = SPlit.exitCode();
+ 	if( valore_uscita == 0 )
+-	QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
++	QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
+ 	else
+ 	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
+ 	}
+@@ -127,7 +127,7 @@
+ 	    restore_all_button_processes(); //riabilita tutti i bottoni disattivati
+ 	int valore_uscita = GPg.exitCode();
+ 	if(valore_uscita == 0)
+-	QMessageBox::information(this, "AcetoneISO",tr("Operation succesfully finished!\nFind the file in ") + QDir::home().path());
++	QMessageBox::information(this, "AcetoneISO",tr("Operation successfully finished!\nFind the file in ") + QDir::home().path());
+ 	else
+ 	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
+ 	}
+@@ -142,7 +142,7 @@
+ 	 restore_all_button_processes(); //riabilita tutti i bottoni disattivati
+ 	int valore_uscita = CAt.exitCode();
+ 	if(valore_uscita == 0)
+-	QMessageBox::information(this, "AcetoneISO",tr("Image succesfully merged"));
++	QMessageBox::information(this, "AcetoneISO",tr("Image successfully merged"));
+ 	else
+ 	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
+ 	}
+@@ -188,7 +188,7 @@
+ 	  restore_all_button_processes(); //riabilita tutti i bottoni disattivati
+ 	int valore_uscita = extractaudiofromvideo->exitCode();
+ 	if( valore_uscita == 0 ) {
+-	QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
++	QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
+ 	}
+ 	else {
+ 	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
+@@ -204,7 +204,7 @@
+   restore_all_button_processes(); //riabilita tutti i bottoni disattivati
+ int valore_uscita = UTube->exitCode();
+ if(valore_uscita == 0) {
+-   QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
++   QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
+ }
+    else {
+    QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita)  );
+@@ -219,7 +219,7 @@
+   restore_all_button_processes(); //riabilita tutti i bottoni disattivati
+ int valore_uscita = POweriso->exitCode();
+ if( valore_uscita == 0 ) {
+-   QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
++   QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
+ }
+ else {
+    QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita)  );
+@@ -233,7 +233,7 @@
+   restore_all_button_processes(); //riabilita tutti i bottoni disattivati
+ int valore_uscita = MAcimg->exitCode();
+ if(valore_uscita == 0) {
+-   QMessageBox::information(this, "AcetoneISO",tr("Operation succesfully finished!\n"
++   QMessageBox::information(this, "AcetoneISO",tr("Operation successfully finished!\n"
+ 						"To mount the converted file, open a terminal and run as root:\n"
+ 						"modprobe hfsplus\n"
+ 						"mount -t hfsplus -o loop <converted-image.img> /folder_you_want"));
+@@ -250,7 +250,7 @@
+ 	  restore_all_button_processes(); //riabilita tutti i bottoni disattivati
+ 	int valore_uscita = BAckaudio->exitCode();
+ 	if( valore_uscita == 0 ) {
+-	QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
++	QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
+ 	}
+ 	else {
+ 	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) + tr("\nDid you insert correct CD/DVD device?") );
+@@ -264,7 +264,7 @@
+ 	restore_all_button_processes(); //riabilita tutti i bottoni disattivati
+ 	int valore_uscita = PSxrip->exitCode(); 
+ 	if(valore_uscita == 0) {
+-	QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
++	QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
+ 	}
+ 	else {
+ 	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) +  tr("\nDid you insert correct CD/DVD device?") );
+@@ -279,7 +279,7 @@
+ 	    pushButton_6->setEnabled(true);
+ 	int valore_uscita = RAR->exitCode();
+ 	if(valore_uscita == 0)
+-	QMessageBox::information(this, "AcetoneISO",tr("Operation succesfully finished!"));
++	QMessageBox::information(this, "AcetoneISO",tr("Operation successfully finished!"));
+ 	else
+ 	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
+ 	}
+--- acetoneiso_2.2.1.orig/acetoneiso/sources/split.h
++++ acetoneiso_2.2.1/acetoneiso/sources/split.h
+@@ -21,7 +21,7 @@
+ split.setFileName("7z");
+ 
+  QDir Home = QDir::home();
+- QString fileName = QFileDialog::getOpenFileName(this,tr("Open Image to be splitted"),Home.path() , tr("Image Files (*.iso *.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d *.dmg *.gpg)"));
++ QString fileName = QFileDialog::getOpenFileName(this,tr("Open Image to be split"),Home.path() , tr("Image Files (*.iso *.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d *.dmg *.gpg)"));
+  if ( fileName.isNull() ) {
+     return;
+   }
+--- acetoneiso_2.2.1.orig/acetoneiso/sources/vidgen.h
++++ acetoneiso_2.2.1/acetoneiso/sources/vidgen.h
+@@ -143,7 +143,7 @@
+ 	pushButton_6->setEnabled(true);
+ int valore_uscita = RIp->exitCode();
+ if(valore_uscita == 0) {
+-   QMessageBox::information(this, "AcetoneISO",tr("Encoding Pass 1 has succesfully finished.\nPass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video."));
++   QMessageBox::information(this, "AcetoneISO",tr("Encoding Pass 1 has successfully finished.\nPass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video."));
+    bool ok;
+    int i = QInputDialog::getInteger(this, tr("AcetoneISO::Bitrate"),tr("Please insert Bitrate. Higher bitrate means more quality but will generate a bigger file."), 896, 384, 4096, 128, &ok);
+    if (!ok) {
+@@ -184,7 +184,7 @@
+ 	pushButton_6->setEnabled(true);
+ int valore_uscita = RIp2->exitCode();
+ if(valore_uscita == 0)
+-   QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
++   QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
+ else
+    QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
+ }
+--- acetoneiso_2.2.1.orig/acetoneiso/ui/acetoneiso.ui
++++ acetoneiso_2.2.1/acetoneiso/ui/acetoneiso.ui
+@@ -767,7 +767,7 @@
+        <normaloff>:/images/xvid.png</normaloff>:/images/xvid.png</iconset>
+      </property>
+      <addaction name="actionSplit"/>
+-     <addaction name="actionMerge_Splitted_Image"/>
++     <addaction name="actionMerge_Split_Image"/>
+     </widget>
+     <widget class="QMenu" name="menuCompress_Image_2">
+      <property name="title">
+@@ -1205,7 +1205,7 @@
+      <normaloff>:/images/amerge.png</normaloff>:/images/amerge.png</iconset>
+    </property>
+    <property name="text">
+-    <string>Merge Splitted Image</string>
++    <string>Merge Split Image</string>
+    </property>
+   </action>
+   <action name="pushButton_Encrypt_2">
+@@ -1614,13 +1614,13 @@
+     <string>Split</string>
+    </property>
+   </action>
+-  <action name="actionMerge_Splitted_Image">
++  <action name="actionMerge_Split_Image">
+    <property name="icon">
+     <iconset resource="../acetoneiso.qrc">
+      <normaloff>:/images/amerge.png</normaloff>:/images/amerge.png</iconset>
+    </property>
+    <property name="text">
+-    <string>Merge Splitted Image</string>
++    <string>Merge Split Image</string>
+    </property>
+   </action>
+   <action name="actionSplit">
+--- acetoneiso_2.2.1.orig/acetoneiso/locale/acetoneiso_cs.qm
++++ acetoneiso_2.2.1/acetoneiso/locale/acetoneiso_cs.qm
+@@ -340,7 +340,7 @@
+ Right click for Context Menu.   
+ acetoneiso   t D v o j k l i k   p r o   pY i p o j e n Ì .   P r a v È   t l a Ì t k o   p r o   k o n t e x t o v È   m e n u       3Double click to mount. Right click for context menu   
+ acetoneiso   ÷ K Û d o v · n Ì   P a s s   1   d o k o n e n o . 
+- P a s s   2   b u d e   n · s l e d n   d o k o n e n o .   V y b e t e   d a t o v ˝   t o k   v i d e a   a   p o t È   k a m   u l o~ i t   v i d e o .       òEncoding Pass 1 has succesfully finished.
++ P a s s   2   b u d e   n · s l e d n   d o k o n e n o .   V y b e t e   d a t o v ˝   t o k   v i d e a   a   p o t È   k a m   u l o~ i t   v i d e o .       òEncoding Pass 1 has successfully finished.
+ Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.   
+ acetoneiso    K Û d o v a t       Encrypt   
+ acetoneiso    K Û d o v a t   I m a g e       Encrypt Image   
+@@ -393,7 +393,7 @@
+ acetoneiso   & I m a g e   F i l e s   ( * . i s o )       Image Files (*.iso)   
+ acetoneiso   " I n f o r m a c e   o   i m a g e       
+ Image Info   
+-acetoneiso   & I m a g e   z d · r n   s p o j e n       Image succesfully merged   
++acetoneiso   & I m a g e   z d · r n   s p o j e n       Image successfully merged   
+ acetoneiso    I m a g e s   ( * . 7 z )       Images (*.7z)   
+ acetoneiso    I m a g e s   ( * . b i n )       Images (*.bin)   
+ acetoneiso    I m a g e s   ( * . i s o )       Images (*.iso)   
+@@ -416,7 +416,7 @@
+ acetoneiso    M a n u · l       Manual   
+ acetoneiso    R u n Ì   o d p o j e n Ì       Manual Umount   
+ acetoneiso    M d 5   ( * . m d 5 )       Md5 (*.md5)   
+-acetoneiso   , S p o j i t   r o z d l e n ˝   I m a g e       Merge Splitted Image   
++acetoneiso   , S p o j i t   r o z d l e n ˝   I m a g e       Merge Split Image   
+ acetoneiso   . M e t a C a f e   S t · h n o u t   V i d e o       MetaCafe Download Video   
+ acetoneiso    M e t o d a   1       Method 1   
+ acetoneiso    M e t o d a   2       Method 2   
+@@ -438,16 +438,16 @@
+ acetoneiso   , O t e vY Ì t   z a b a l e n ˝   I m a g e       Open Compressed Image   
+ acetoneiso    O t e vY Ì t   I m a g e       
+ Open Image   
+-acetoneiso   6 O t e vY Ì t   I m a g e   p r o   r o z d l e n Ì       Open Image to be splitted   
++acetoneiso   6 O t e vY Ì t   I m a g e   p r o   r o z d l e n Ì       Open Image to be split   
+ acetoneiso   < O t e vY Ì t   z a h e s l o v a n ˝   R A R   s o u b o r       Open RAR password protected   
+-acetoneiso   2 O p e r a c e   z d · r n   d o k o n e n a !       Operation succesfully finished!   
++acetoneiso   2 O p e r a c e   z d · r n   d o k o n e n a !       Operation successfully finished!   
+ acetoneiso   Z O p e r a c e   z d · r n   d o k o n e n a ! 
+- S o u b o r   n a l e z n e t e   v         1Operation succesfully finished!
++ S o u b o r   n a l e z n e t e   v         1Operation successfully finished!
+ Find the file in    
+ acetoneiso  \ O p e r a c e   z d · r n   d o k o n e n a ! 
+  P r o   pY i p o j e n Ì   pY e v e d e n È h o   s o u b o r u ,   s p u se t e   t e r m i n · l   p o d   r o o t : 
+  m o d p r o b e   h f s p l u s 
+- m o u n t   - t   h f s p l u s   - o   l o o p   < p r e v e d e n y _ s o u b o r . i m g >   / a d r e s a r _ k a m _ p r i p o j i t       ÆOperation succesfully finished!
++ m o u n t   - t   h f s p l u s   - o   l o o p   < p r e v e d e n y _ s o u b o r . i m g >   / a d r e s a r _ k a m _ p r i p o j i t       ÆOperation successfully finished!
+ To mount the converted file, open a terminal and run as root:
+ modprobe hfsplus
+ mount -t hfsplus -o loop <converted-image.img> /folder_you_want   
+@@ -486,7 +486,7 @@
+ acetoneiso   0 P o r n o T u b e   S t · h n o u t   V i d e o       PornoTube Download Video   
+ acetoneiso   6 P o w e r i s o   s t a~ e n   a   r o z b a l e n !       "Poweriso downloaded and extracted!   
+ acetoneiso    P ro b h   p r o c e s u :       Process Progress:   
+-acetoneiso   . P r o c e s   z d · r n   d o k o n e n !       Process Succesfully Finished!   
++acetoneiso   . P r o c e s   z d · r n   d o k o n e n !       Process Successfully Finished!   
+ acetoneiso    U k o n i t       Quit   
+ acetoneiso   8 R A R   F i l e   ( * . r a r   * . r e v   * . r 0 0 )       RAR File (*.rar *.rev *.r00)   
+ acetoneiso   d D o s a~ e n o   m a x i m a   p o v o l e n ˝ c h   j e d n o t e k   p r o   pY i p o j e n Ì .       (Reached maximum allowed drives to mount.   
+@@ -639,11 +639,11 @@
+ acetoneiso    O d p o j i t       unmount   
+ acetoneiso    O d p o j i t       unmount    
+ acetoneiso   , v aa e   u~ i v a t e l s k È   j m È n o       your username   
+-acetoneiso   " S m a z a t     c e l ˝   d i s k       Blank  the entire disk   erasecd   4 C D - R W   n a l e z e n o   v   j e d n o t c e .       "CD-RW succesfully found in device.   erasecd    J e d n o t k a :       Device:   erasecd   @ V y s u n o u t   d i s k   p o   d o k o n e n Ì   p r · c e       #Eject the disk after doing the work   erasecd    V y m a z a t   C D       Erase CD   erasecd   $ V l o~ t e   C D - R W   d i s k .       Insert a CD-RW disc.   erasecd   N R y c h l È   s m a z · n Ì   d i s k u   ( P M A ,   T O C ,   p r e g a p )       2Minimally blank the entire disk (PMA, TOC, pregap)   erasecd   4 C D / D V D   j e d n o t k a   n e n a l e z e n a       No CD/DVD device found   erasecd   ‹ N e n a l e z e n a   C D / D V D   j e d n o t k a ,   k t e r ·   u m o~H u j e   z · p i s   n a   C D - R W   d i s k y . 
++acetoneiso   " S m a z a t     c e l ˝   d i s k       Blank  the entire disk   erasecd   4 C D - R W   n a l e z e n o   v   j e d n o t c e .       "CD-RW successfully found in device.   erasecd    J e d n o t k a :       Device:   erasecd   @ V y s u n o u t   d i s k   p o   d o k o n e n Ì   p r · c e       #Eject the disk after doing the work   erasecd    V y m a z a t   C D       Erase CD   erasecd   $ V l o~ t e   C D - R W   d i s k .       Insert a CD-RW disc.   erasecd   N R y c h l È   s m a z · n Ì   d i s k u   ( P M A ,   T O C ,   p r e g a p )       2Minimally blank the entire disk (PMA, TOC, pregap)   erasecd   4 C D / D V D   j e d n o t k a   n e n a l e z e n a       No CD/DVD device found   erasecd   ‹ N e n a l e z e n a   C D / D V D   j e d n o t k a ,   k t e r ·   u m o~H u j e   z · p i s   n a   C D - R W   d i s k y . 
+  P o k u d   s i   m y s l Ì t e ,  ~ e   j e   t o   b u g ,   n a h l aa t e   j e j .       fNo CD/DVD device found capable of writing to CD-RW discs.
+ If you think this is a bug please report it.   erasecd   í C D / D V D   j e d n o t k a   n e n a l e z e n a . 
+  P o k u d   s i   m y s l Ì t e ,  ~ e   j e   t o   b u g ,   n a h l aa t e   j e j .       DNo CD/DVD device found.
+-If you think this is a bug please report it.   erasecd   N PY i   u k o n e n Ì   pY e h r · t   z v u k o v È   u p o z o r n n Ì       Play sound notice at end   erasecd   . P r o c e s   z d · r n   d o k o n e n !       Process Succesfully Finished!   erasecd    P ro b h :       	Progress:   erasecd   @ T o h l e   s m a~ e   k o m p l e t n   v aa e   C D - R W       /Selecting this will completely blank your CD-RW   erasecd   
++If you think this is a bug please report it.   erasecd   N PY i   u k o n e n Ì   pY e h r · t   z v u k o v È   u p o z o r n n Ì       Play sound notice at end   erasecd   . P r o c e s   z d · r n   d o k o n e n !       Process Successfully Finished!   erasecd    P ro b h :       	Progress:   erasecd   @ T o h l e   s m a~ e   k o m p l e t n   v aa e   C D - R W       /Selecting this will completely blank your CD-RW   erasecd   
+  Z a Ì t       Start   erasecd   8 Z a Ì t   s   m a z · n Ì m   v aa e h o   d i s k u       Start blanking your disc   erasecd   $ C D - R W   j e   m a z · n o . . .       The CD-RW is getting blanked...   erasecd   ` T e n t o   d i s k   n e n Ì   C D - R W .   P r o s Ì m   v l o~ t e   C D - R W   d i s k .       3The disc isn't a CD-RW. Please insert a CD-RW disc.   erasecd   Ñ T o t o   o k n o   u k a z u j e   va e c h n y   C D - R W   j e d n o t k y   n a l e z e n È   v e   v aa e m   s y s t È m u       LThis combobox shows all the cdrom CD-RW capable devices found in your system   erasecdˇˇˇˇ       7This display shows the progress of the blanking process   erasecd   R T o h l e   v y s u n e   v ·a   d i s k   p o   d o k o n e n Ì   m a z · n Ì       5This will eject your disc when the blank process ends   erasecd   d T o h l e   n e s m a~ e   s o u b o r y ,   a l e   p o u z e   P M A ,   T O C   a   p r e g a p       ;This will not delete files but only PMA, TOC and the pregap   erasecd   Z R o z h o d l i   j s t e   s e   s m a z a t   C D - R W . 
+  J s t e   s i   j i s t i ?       -You decided to blank the CD-RW.
+ Are you sure?   erasecd    
+@@ -652,7 +652,7 @@
+  P o k u d   s i   m y s l Ì t e ,  ~ e   j e   t o   b u g ,   n a h l aa t e   j e j .       gNo CD/DVD device found capable of writing to DVD-RW discs.
+ If you think this is a bug please report it.   erasedvd   í C D / D V D   j e d n o t k a   n e n a l e z e n a . 
+  P o k u d   s i   m y s l Ì t e ,  ~ e   j e   t o   b u g ,   n a h l aa t e   j e j .       DNo CD/DVD device found.
+-If you think this is a bug please report it.   erasedvd   N PY i   u k o n e n Ì   pY e h r · t   z v u k o v È   u p o z o r n n Ì       Play sound notice at end   erasedvd   " P r o s Ì m   v l o~ t e   D V D       Please insert a DVD   erasedvd   . P r o c e s   z d · r n   d o k o n e n !       Process Succesfully Finished!   erasedvd    P ro b h :       	Progress:   erasedvd    R y c h l È   s m a z · n Ì       Quick Blank   erasedvd   ˆ T o t o   s m a~ e   k o m p l e t n   v aa e   D V D ± R W .   T o t o   n e n Ì   d o p o r u e n o   a   p o k u d   t o   p o u~ i j e t e   n k o l i k r · t ,   mo~ e   d o j Ì t   k   p oa k o z e n Ì   v aa e h o   m È d i a       }Selecting this will completely blank your DVD¬±RW. This is not recommended and may damage your media on if used several times   erasedvd   
++If you think this is a bug please report it.   erasedvd   N PY i   u k o n e n Ì   pY e h r · t   z v u k o v È   u p o z o r n n Ì       Play sound notice at end   erasedvd   " P r o s Ì m   v l o~ t e   D V D       Please insert a DVD   erasedvd   . P r o c e s   z d · r n   d o k o n e n !       Process Successfully Finished!   erasedvd    P ro b h :       	Progress:   erasedvd    R y c h l È   s m a z · n Ì       Quick Blank   erasedvd   ˆ T o t o   s m a~ e   k o m p l e t n   v aa e   D V D ± R W .   T o t o   n e n Ì   d o p o r u e n o   a   p o k u d   t o   p o u~ i j e t e   n k o l i k r · t ,   mo~ e   d o j Ì t   k   p oa k o z e n Ì   v aa e h o   m È d i a       }Selecting this will completely blank your DVD¬±RW. This is not recommended and may damage your media on if used several times   erasedvd   
+  Z a Ì t       Start   erasedvd   6 Z a Ì t   s   m a z · n Ì m   v aa e h o   d i s k       Start blanking your disc   erasedvd            The   erasedvd   & T e n t o   d i s k   n e n Ì   D V D       The disc isn't a DVD   erasedvd   Ü T o t o   o k n o   u k a z u j e   va e c h n y   D V D ± R W   j e d n o t k y   n a l e z e n È   v e   v aa e m   s y s t È m u       HThis combobox shows all the DVD¬±RW capable devices found in your system   erasedvd   Z T e n t o   d i s p l e j   z o b r a z u j e   p ro b h   p r o c e s u   m a z · n Ì       7This display shows the progress of the blanking process   erasedvd   R T o h l e   v y s u n e   v ·a   d i s k   p o   d o k o n e n Ì   m a z · n Ì       5This will eject your disc when the blank process ends   erasedvd   . R o z h o d l i   j s t e   s e   s m a z a t       You decided to blank the   erasedvd   ≤ V l o~ i l i   j s t e   D V D + R W   d i s k ,   b o h u~ e l   v aa e   C D / D V D   j e d n o t k a   n e p o d p o r u j e   z · p i s   n a   D V D + R W   d i s k y .       _You inserted a DVD+RW disc, however your CD/DVD device is uncapable of writing to DVD+RW discs.   erasedvd   
+  d i s k .       disc.   erasedvd  í j e   j i~   n a f o r m · t o v a n È . 
+  N e n Ì   n u t n o   f o r m · t o v a t ,   p r o t o~ e   mo~ e t e   j e d n o d ua e   m È d i u m   pY e p s a t . 
+@@ -660,7 +660,7 @@
+  PY e p i s o v · n Ì         Ïis already formatted.
+ There is no need to format it because you can simply overwrite the media.
+ If you really want to blank it, choose Blank the Entire disc in the below window but we highly discourage you from doing so.
+-Overwriting the   erasedvd    j e   m a z · z · n o . . .       is getting blanked...   erasedvd   L j e   n e j j e d n o d uaa Ì   a   n e j b e z p e n ja Ì   v c .       'is the simplest and safest thing to do.   erasedvd   ( n a l e z e n o   v   j e d n o t c e .       succesfully found in device.   erasedvd   $ A c e t o n e I S O : : M a n u · l       AcetoneISO::Manual   manual    O K       OK   manualˇˇˇˇ      @<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd">
++Overwriting the   erasedvd    j e   m a z · z · n o . . .       is getting blanked...   erasedvd   L j e   n e j j e d n o d uaa Ì   a   n e j b e z p e n ja Ì   v c .       'is the simplest and safest thing to do.   erasedvd   ( n a l e z e n o   v   j e d n o t c e .       successfully found in device.   erasedvd   $ A c e t o n e I S O : : M a n u · l       AcetoneISO::Manual   manual    O K       OK   manualˇˇˇˇ      @<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd">
+ <html><head><meta name="qrichtext" content="1" /><style type="text/css">
+ p, li { white-space: pre-wrap; }
+ </style></head><body style=" font-family:'DejaVu Sans'; font-size:9pt; font-weight:400; font-style:normal;">
+--- acetoneiso_2.2.1.orig/acetoneiso/locale/acetoneiso_de.qm
++++ acetoneiso_2.2.1/acetoneiso/locale/acetoneiso_de.qm
+@@ -144,7 +144,7 @@
+ acetoneiso    S p e n d e n       Donate   
+ acetoneiso   ÿ M i t   e i n e m   D o p p e l k l i c k   w i r d   d a s   A b b i l d   e i n g e h ‰ n g t .   M i t   d e r   r e c h t e n   M a u s t a s t e   w i r d   d a s   K o n t e x t m e n ¸   a u f g e r u f e n .       3Double click to mount. Right click for context menu   
+ acetoneiso  å D e r   e r s t e   T e i l   d e r   V e r s c h l ¸ s s e l u n g   w u r d e   e r f o l g r e i c h   a b g e s c h l o s s e n . 
+- D i e   z w e i t e   T e i l   w i r d   g e r a d e   a b g e a r b e i t e t .   B i t t e   g e b e n   S i e   i m   n ‰ c h s t e n   F e n s t e r   d i e   B i t r a t e   s o w i e   d e n   S p e i c h e r o r t   f ¸ r   d a s   V i d e o   e i n .       òEncoding Pass 1 has succesfully finished.
++ D i e   z w e i t e   T e i l   w i r d   g e r a d e   a b g e a r b e i t e t .   B i t t e   g e b e n   S i e   i m   n ‰ c h s t e n   F e n s t e r   d i e   B i t r a t e   s o w i e   d e n   S p e i c h e r o r t   f ¸ r   d a s   V i d e o   e i n .       òEncoding Pass 1 has successfully finished.
+ Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.   
+ acetoneiso    V e r s c h l ¸ s s e l n       Encrypt   
+ acetoneiso   ( A b b i l d   v e r s c h l ¸ s s e l n       Encrypt Image   
+@@ -186,7 +186,7 @@
+ acetoneiso     A b b i l d e r   ( * . i s o )       Image Files (*.iso)   
+ acetoneiso   ( A b b i l d - I n f o r m a t i o n e n       
+ Image Info   
+-acetoneiso   X D a s   A b b i l d   w u r d e   e r f o l g r e i c h   z u s a m m e n g e f ¸ g t .       Image succesfully merged   
++acetoneiso   X D a s   A b b i l d   w u r d e   e r f o l g r e i c h   z u s a m m e n g e f ¸ g t .       Image successfully merged   
+ acetoneiso    A b b i l d e r   ( * . 7 z )       Images (*.7z)   
+ acetoneiso     A b b i l d e r   ( * . b i n )       Images (*.bin)   
+ acetoneiso     A b b i l d e r   ( * . i s o )       Images (*.iso)   
+@@ -208,7 +208,7 @@
+ acetoneiso    H a n d b u c h       Manual   
+ acetoneiso   " M a n u e l l   a u s h ‰ n g e n       Manual Umount   
+ acetoneiso    M D 5   ( * . m d 5 )       Md5 (*.md5)   
+-acetoneiso   < G e t e i l t e s   A b b i l d   z u s a m m e n f ¸ g e n       Merge Splitted Image   
++acetoneiso   < G e t e i l t e s   A b b i l d   z u s a m m e n f ¸ g e n       Merge Split Image   
+ acetoneiso   8 M e t a C a f e - V i d e o   h e r u n t e r l a d e n       MetaCafe Download Video   
+ acetoneiso    M e t h o d e   1       Method 1   
+ acetoneiso    M e t h o d e   2       Method 2   
+@@ -229,16 +229,16 @@
+ acetoneiso   6 K o m p r i m i e r t e s   A b b i l d   ˆ f f n e n       Open Compressed Image   
+ acetoneiso    A b b i l d   ˆ f f n e n       
+ Open Image   
+-acetoneiso   0 A b b i l d   z u m   T e i l e n   ˆ f f n e n       Open Image to be splitted   
++acetoneiso   0 A b b i l d   z u m   T e i l e n   ˆ f f n e n       Open Image to be split   
+ acetoneiso   < R A R   ( p a s s w o r t g e s c h ¸ t z t )   ˆ f f n e n       Open RAR password protected   
+-acetoneiso   H O p e r a t i o n   e r f o l g r e i c h   a b g e s c h l o s s e n !       Operation succesfully finished!   
++acetoneiso   H O p e r a t i o n   e r f o l g r e i c h   a b g e s c h l o s s e n !       Operation successfully finished!   
+ acetoneiso   ò D i e   B e a r b e i t u n g   w u r d e   e r f o l g r e i c h   a b g e s c h l o s s e n . 
+- D i e   D a t e i   b e f i n d e t   s i c h   i n         1Operation succesfully finished!
++ D i e   D a t e i   b e f i n d e t   s i c h   i n         1Operation successfully finished!
+ Find the file in    
+ acetoneiso  Ó D i e   B e a r b e i t u n g   w u r d e   e r f o l g r e i c h   a b g e s c h l o s s e n . 
+  U m   d a s   u m g e w a n d e l t e   A b b i l d   e i n z u h ‰ n g e n ,   ˆ f f n e n   S i e   e i n   T e r m i n a l   u n d   f ¸ h r e n   f o l g e n d e s   a l s    r o o t    a u s : 
+  m o d p r o b e   h f s p l u s 
+- m o u n t   - t   m o u n t   - t   h f s p l u s   - o   l o o p   < u m g e w a n d e l t e s - a b b i l d . i m g >   / g e w ¸ n s c h t e r _ O r d n e r       ÆOperation succesfully finished!
++ m o u n t   - t   m o u n t   - t   h f s p l u s   - o   l o o p   < u m g e w a n d e l t e s - a b b i l d . i m g >   / g e w ¸ n s c h t e r _ O r d n e r       ÆOperation successfully finished!
+ To mount the converted file, open a terminal and run as root:
+ modprobe hfsplus
+ mount -t hfsplus -o loop <converted-image.img> /folder_you_want   
+@@ -277,7 +277,7 @@
+ /media/cdrom or /media/cdrom0 or /media/cdrom1 and follow this symbolism.   
+ acetoneiso   : P o r n o T u b e - V i d e o   h e r u n t e r l a d e n       PornoTube Download Video   
+ acetoneiso   \  p o w e r i s o    w u r d e   h e r u n t e r g e l a d e n   u n d   e n t p a c k t .       "Poweriso downloaded and extracted!   
+-acetoneiso   ` D i e   B e a r b e i t u n g   w u r d e   e r f o l g r e i c h   a b g e s c h l o s s e n .       Process Succesfully Finished!   
++acetoneiso   ` D i e   B e a r b e i t u n g   w u r d e   e r f o l g r e i c h   a b g e s c h l o s s e n .       Process Successfully Finished!   
+ acetoneiso   : R A R - D a t e i   ( * . r a r   * . r e v   * . r 0 0 )       RAR File (*.rar *.rev *.r00)   
+ acetoneiso   T E c h t z e i t - A k t u a l i s i e r u n g e n   a u s   d e m   I n t e r n e t       Real time updates from the net   
+ acetoneiso   2 A u d i o - C D   i n   M P 3   u m w a n d e l n       Rip CD Audio 2 MP3   
+@@ -375,4 +375,4 @@
+ acetoneiso    A u s h ‰ n g e n       umount   
+ acetoneiso    A u s h ‰ n g e n       unmount   
+ acetoneiso     I h r   B e n u t z e r n a m e       your username   
+-acetoneiso   ` D i e   B e a r b e i t u n g   w u r d e   e r f o l g r e i c h   a b g e s c h l o s s e n .       Process Succesfully Finished!   erasecd   ` D i e   B e a r b e i t u n g   w u r d e   e r f o l g r e i c h   a b g e s c h l o s s e n .       Process Succesfully Finished!   erasedvd   ( A c e t o n e I S O : : H a n d b u c h       AcetoneISO::Manual   manual    O K       OK   manual    A n w e n d e n       Apply   options    A b b r e c h e n       Cancel   options    D a t e n b a n k       Database   options     V o r e i n s t e l l u n g e n       Defaults   options    D a t e i m a n a g e r       File manager   options    I s o   a u s   O r d n e r       Iso from folder   options    K a f f e i n e       Kaffeine   options    K D E       Kde   options    M e d i e n s p i e l e r       Media player   options    N a u t i l u s       Nautilus   options    O K       OK   options   j D i e   E i n s t e l l u n g e n   a u f   d i e   S t a n d a r d w e r t e   z u r ¸ c k s e t z e n .        Reset options to default values.   options    S M P l a y e r       SMPlayer   options   , S t a n d a r d - E i n s t e l l u n g e n       Standard Settings   options   @ B e n u t z e r d e f i n i e r t e   E i n s t e l l u n g e n       User Settings   options    V L C       Vlc   options   z D e r   S t a n d a r d - D a t e i m a n a g e r   v o n   G n o m e   ( N a u t i l u s )   w i r d   v e r w e n d e t       !it will use Nautilus file manager   options   ` D e r   S t a n d a r d - D a t e i m a n a g e r   v o n   K D E   w i r d   v e r w e n d e t       &it will use kde's default file manager   options   Ñ E r m ˆ g l i c h t   d a s   H i n z u f ¸ g e n   e i n e r   I d e n t i f i k a t i o n s n u m m e r   ( I D )   z u m   I S O       !will let you add an ID to the ISO   options   L A c e t o n e I S O : : D a t e n b a n k - O r d n e r   a u s w ‰ h l e n       "AcetoneISO::Select Database Folder   optionsDiag   , A c t o n e I S O : : B e a r b e i t u n g       AcetoneISO::Progress   progress   Ä B i t t e   h a b e n   S i e   f ¸ r   d i e   B e a r b e i t u n g   e i n e n   A u g e n b l i c k   g e d u l d   . . .         Please wait... work in progress   progressà   
+\ No newline at end of file
++acetoneiso   ` D i e   B e a r b e i t u n g   w u r d e   e r f o l g r e i c h   a b g e s c h l o s s e n .       Process Successfully Finished!   erasecd   ` D i e   B e a r b e i t u n g   w u r d e   e r f o l g r e i c h   a b g e s c h l o s s e n .       Process Successfully Finished!   erasedvd   ( A c e t o n e I S O : : H a n d b u c h       AcetoneISO::Manual   manual    O K       OK   manual    A n w e n d e n       Apply   options    A b b r e c h e n       Cancel   options    D a t e n b a n k       Database   options     V o r e i n s t e l l u n g e n       Defaults   options    D a t e i m a n a g e r       File manager   options    I s o   a u s   O r d n e r       Iso from folder   options    K a f f e i n e       Kaffeine   options    K D E       Kde   options    M e d i e n s p i e l e r       Media player   options    N a u t i l u s       Nautilus   options    O K       OK   options   j D i e   E i n s t e l l u n g e n   a u f   d i e   S t a n d a r d w e r t e   z u r ¸ c k s e t z e n .        Reset options to default values.   options    S M P l a y e r       SMPlayer   options   , S t a n d a r d - E i n s t e l l u n g e n       Standard Settings   options   @ B e n u t z e r d e f i n i e r t e   E i n s t e l l u n g e n       User Settings   options    V L C       Vlc   options   z D e r   S t a n d a r d - D a t e i m a n a g e r   v o n   G n o m e   ( N a u t i l u s )   w i r d   v e r w e n d e t       !it will use Nautilus file manager   options   ` D e r   S t a n d a r d - D a t e i m a n a g e r   v o n   K D E   w i r d   v e r w e n d e t       &it will use kde's default file manager   options   Ñ E r m ˆ g l i c h t   d a s   H i n z u f ¸ g e n   e i n e r   I d e n t i f i k a t i o n s n u m m e r   ( I D )   z u m   I S O       !will let you add an ID to the ISO   options   L A c e t o n e I S O : : D a t e n b a n k - O r d n e r   a u s w ‰ h l e n       "AcetoneISO::Select Database Folder   optionsDiag   , A c t o n e I S O : : B e a r b e i t u n g       AcetoneISO::Progress   progress   Ä B i t t e   h a b e n   S i e   f ¸ r   d i e   B e a r b e i t u n g   e i n e n   A u g e n b l i c k   g e d u l d   . . .         Please wait... work in progress   progressà   
+\ No newline at end of file
+--- acetoneiso_2.2.1.orig/acetoneiso/locale/acetoneiso_es.qm
++++ acetoneiso_2.2.1/acetoneiso/locale/acetoneiso_es.qm
+@@ -27,7 +27,7 @@
+ acetoneiso   , A r c h i v o   i m a g e n   ( * . i s o )       Image Files (*.iso)   
+ acetoneiso   * I n f o r m a c i Û n   d e   i m a g e n       
+ Image Info   
+-acetoneiso   2 I m a g e n   u n i d a   e x i t o s a m e n t e       Image succesfully merged   
++acetoneiso   2 I m a g e n   u n i d a   e x i t o s a m e n t e       Image successfully merged   
+ acetoneiso    I m · g e n e s   ( * . 7 z )       Images (*.7z)   
+ acetoneiso     I m · g e n e s   ( * . b i n )       Images (*.bin)   
+ acetoneiso     I m · g e n e s   ( * . i s o )       Images (*.iso)   
+@@ -36,9 +36,9 @@
+ acetoneiso   . A b r i r   i m a g e n   c o m p r i m i d a       Open Compressed Image   
+ acetoneiso    A b r i r   i m a g e n       
+ Open Image   
+-acetoneiso   2 A b r i r   i m a g e n   p a r a   d i v i d i r       Open Image to be splitted   
++acetoneiso   2 A b r i r   i m a g e n   p a r a   d i v i d i r       Open Image to be split   
+ acetoneiso   P ° P o w e r i s o   h a   s i d o   d e s c a r g a d o   y   e x t r a i d o !       "Poweriso downloaded and extracted!   
+-acetoneiso   @ ° P r o c e s o   t e r m i n a d o   e x i t o s a m e n t e !       Process Succesfully Finished!   
++acetoneiso   @ ° P r o c e s o   t e r m i n a d o   e x i t o s a m e n t e !       Process Successfully Finished!   
+ acetoneiso   N S e l e c c i o n e   l a   p e l Ì c u l a   D V D   a   r e p r o d u c i r       Select DVD-Movie to Play   
+ acetoneiso   V S e l e c c i o n e   d o n d e   e x t r a e r   l a   i m a g e n   d e   B o o t :       (Select from where to extract Boot Image:   
+ acetoneiso   * E s c o j e r   b a s e   d e   d a t o s       Set Database   
+@@ -54,4 +54,4 @@
+ acetoneiso   B S e l e c c i o n e   u n a   i m a g e n   p a r a   b o r r a r       select an image to delete   
+ acetoneiso    D e s m o n t a r       umount   
+ acetoneiso    D e s m o n t a r       unmount   
+-acetoneiso   @ ° P r o c e s o   t e r m i n a d o   e x i t o s a m e n t e !       Process Succesfully Finished!   erasecd   @ ° P r o c e s o   t e r m i n a d o   e x i t o s a m e n t e !       Process Succesfully Finished!   erasedvd    K a f f e i n e       Kaffeine   options    V L C       Vlc   options
+\ No newline at end of file
++acetoneiso   @ ° P r o c e s o   t e r m i n a d o   e x i t o s a m e n t e !       Process Successfully Finished!   erasecd   @ ° P r o c e s o   t e r m i n a d o   e x i t o s a m e n t e !       Process Successfully Finished!   erasedvd    K a f f e i n e       Kaffeine   options    V L C       Vlc   options
+\ No newline at end of file
+--- acetoneiso_2.2.1.orig/acetoneiso/locale/acetoneiso_fr.qm
++++ acetoneiso_2.2.1/acetoneiso/locale/acetoneiso_fr.qm
+@@ -41,7 +41,7 @@
+ acetoneiso   . F i c h i e r s   i m a g e s   ( * . i s o )       Image Files (*.iso)   
+ acetoneiso    I m a g e   I n f o       
+ Image Info   
+-acetoneiso   : I m a g e   f u s i o n n È e   a v e c   s u c c Ë s   !       Image succesfully merged   
++acetoneiso   : I m a g e   f u s i o n n È e   a v e c   s u c c Ë s   !       Image successfully merged   
+ acetoneiso    I m a g e s   ( * . 7 z )       Images (*.7z)   
+ acetoneiso    I m a g e s   ( * . b i n )       Images (*.bin)   
+ acetoneiso    I m a g e s   ( * . i s o )       Images (*.iso)   
+@@ -51,25 +51,25 @@
+ acetoneiso    M a n u e l       Manual   
+ acetoneiso     D È m o n t a g e   m a n u e l       Manual Umount   
+ acetoneiso    M d 5   ( * . m d 5 )       Md5 (*.md5)   
+-acetoneiso   8 F u s i o n n e r   u n e   i m a g e   d È c o u p È e       Merge Splitted Image   
++acetoneiso   8 F u s i o n n e r   u n e   i m a g e   d È c o u p È e       Merge Split Image   
+ acetoneiso    M o n t e r       Mount   
+ acetoneiso   > M o n t e r   d a n s   l e   d o s s i e r   s p È c i f i È       Mount in a specified folder   
+ acetoneiso   2 O u v r i r   l ' i m a g e   c o m p r e s s È e       Open Compressed Image   
+ acetoneiso     O u v r i r   u n e   i m a g e       
+ Open Image   
+-acetoneiso   8 O u v r i r   l ' i m a g e   ‡   f r a c t i o n n e r       Open Image to be splitted   
+-acetoneiso   ( T r a i t e m e n t   t e r m i n È   !       Operation succesfully finished!   
++acetoneiso   8 O u v r i r   l ' i m a g e   ‡   f r a c t i o n n e r       Open Image to be split   
++acetoneiso   ( T r a i t e m e n t   t e r m i n È   !       Operation successfully finished!   
+ acetoneiso  h T r a i t e m e n t   t e r m i n È   !   
+  P o u r   m o n t e r   l e   f i c h i e r   c o n v e r t i ,   o u v r i r   u n   t e r m i n a l   e n   t a n t   q u e   r o o t   : 
+  m o d p r o b e   h f s p l u s 
+- m o u n t   - t   h f s p l u s   - o   l o o p   < c o n v e r t e d - i m a g e . i m g >   / d o s s i e r   d e   v o t r e   c h o i x       ÆOperation succesfully finished!
++ m o u n t   - t   h f s p l u s   - o   l o o p   < c o n v e r t e d - i m a g e . i m g >   / d o s s i e r   d e   v o t r e   c h o i x       ÆOperation successfully finished!
+ To mount the converted file, open a terminal and run as root:
+ modprobe hfsplus
+ mount -t hfsplus -o loop <converted-image.img> /folder_you_want   
+ acetoneiso    O p t i o n s       Options   
+ acetoneiso   B V e u i l l e z   i n s È r e r   u n   I D   p o u r   l ' I S O       Please insert an ID for the ISO   
+ acetoneiso   F P o w e r i s o   t È l È c h a r g È   e t   d È c o m p a c t È   !       "Poweriso downloaded and extracted!   
+-acetoneiso   ( T r a i t e m e n t   t e r m i n È   !       Process Succesfully Finished!   
++acetoneiso   ( T r a i t e m e n t   t e r m i n È   !       Process Successfully Finished!   
+ acetoneiso   \ R i p p e r   u n   j e u x   P S X 1   p o u r   l ' È m u l a t e u r   e p s x e / p s x       'Rip a PSX1 game for epsxe/psx emulators   
+ acetoneiso   > S È l e c t i o n n e r   u n   f i l m   D V D   ‡   l i r e       Select DVD-Movie to Play   
+ acetoneiso   l S È l e c t i o n n e r   l ' e n d r o i t   o ˘   l ' i m a g e   B o o t   s e r a   e x t r a i t e   :       (Select from where to extract Boot Image:   
+@@ -90,4 +90,4 @@
+ acetoneiso   å S È l e c t i o n n e r   u n e   i m a g e   ‡   d È m o n t e r   d a n s   l a   f e n Í t r e   d e s   d i s q u e s   v i r t u e l s       :select an image to unmount from the virtual-drives display   
+ acetoneiso    D È m o n t e r       umount   
+ acetoneiso    D È m o n t e r       unmount   
+-acetoneiso   ( T r a i t e m e n t   t e r m i n È   !       Process Succesfully Finished!   erasecd   ( T r a i t e m e n t   t e r m i n È   !       Process Succesfully Finished!   erasedvd   . G e s t i o n n a i r e   d e   f i c h i e r       File manager   options   2 I S O   ‡   p a r t i r   d ' u n   d o s s i e r       Iso from folder   options    K a f f e i n e       Kaffeine   options    K D E       Kde   options     L e c t e u r   d e   m È d i a       Media player   options    N a u t i l u s       Nautilus   options    S M P l a y e r       SMPlayer   options   ( P a r a m Ë t r e s   s t a n d a r d s       Standard Settings   options   , P a r a m Ë t r e s   u t i l i s a t e u r       User Settings   options    V l c       Vlc   options   Z U t i l i s e r a   l e   g e s t i o n n a i r e   d e   f i c h i e r   N a u t i l u s       !it will use Nautilus file manager   options   l U t i l i s e r a   d e   g e s t i o n n a i r e   d e   f i c h i e r   p a r   d È f a u t   d e   K D E       &it will use kde's default file manager   options   Z v o u s   p e r m e t t r a   d ' a j o u t e r   u n   I D   a u   f i c h i e r   I S O       !will let you add an ID to the ISO   options   < P a t i e n t e z ,   t r a v a i l   e n   c o u r s . . .       Please wait... work in progress   progress
+\ No newline at end of file
++acetoneiso   ( T r a i t e m e n t   t e r m i n È   !       Process Successfully Finished!   erasecd   ( T r a i t e m e n t   t e r m i n È   !       Process Successfully Finished!   erasedvd   . G e s t i o n n a i r e   d e   f i c h i e r       File manager   options   2 I S O   ‡   p a r t i r   d ' u n   d o s s i e r       Iso from folder   options    K a f f e i n e       Kaffeine   options    K D E       Kde   options     L e c t e u r   d e   m È d i a       Media player   options    N a u t i l u s       Nautilus   options    S M P l a y e r       SMPlayer   options   ( P a r a m Ë t r e s   s t a n d a r d s       Standard Settings   options   , P a r a m Ë t r e s   u t i l i s a t e u r       User Settings   options    V l c       Vlc   options   Z U t i l i s e r a   l e   g e s t i o n n a i r e   d e   f i c h i e r   N a u t i l u s       !it will use Nautilus file manager   options   l U t i l i s e r a   d e   g e s t i o n n a i r e   d e   f i c h i e r   p a r   d È f a u t   d e   K D E       &it will use kde's default file manager   options   Z v o u s   p e r m e t t r a   d ' a j o u t e r   u n   I D   a u   f i c h i e r   I S O       !will let you add an ID to the ISO   options   < P a t i e n t e z ,   t r a v a i l   e n   c o u r s . . .       Please wait... work in progress   progress
+\ No newline at end of file
+--- acetoneiso_2.2.1.orig/acetoneiso/locale/acetoneiso_hu.qm
++++ acetoneiso_2.2.1/acetoneiso/locale/acetoneiso_hu.qm
+@@ -31,7 +31,7 @@
+ acetoneiso   " K È p f · j l o k   ( * . i s o )       Image Files (*.iso)   
+ acetoneiso    F · j l i n f o r m · c i Û k       
+ Image Info   
+-acetoneiso   : K È p f · j l   s i k e r e s e n   b e o l v a s z t v a       Image succesfully merged   
++acetoneiso   : K È p f · j l   s i k e r e s e n   b e o l v a s z t v a       Image successfully merged   
+ acetoneiso     K È p f · j l o k   ( * . 7 z )       Images (*.7z)   
+ acetoneiso   " K È p f · j l o k   ( * . b i n )       Images (*.bin)   
+ acetoneiso   " K È p f · j l o k   ( * . i s o )       Images (*.iso)   
+@@ -44,20 +44,20 @@
+ acetoneiso   $ K È p f · j l   m e g n y i t · s a       
+ Open Image   
+ acetoneiso   : N y i s d   m e g   a   k È p e t   d a r a b o l v a   
+-       Open Image to be splitted   
+-acetoneiso   > Mq v e l e t   s i k e r e s e n   b e f e j e zQ d ˆ t t !       Operation succesfully finished!   
++       Open Image to be split   
++acetoneiso   > Mq v e l e t   s i k e r e s e n   b e f e j e zQ d ˆ t t !       Operation successfully finished!   
+ acetoneiso  ¶ Mq v e l e t   s i k e r e s e n   b e f e j e zQ d ˆ t t !   
+  A z   · t a l a k Ì t o t t   f · j l   f e l c s a t o l · s · h o z   n y i s s   m e g   e g y   t e r m i n · l t ,   m a j d   f u t t a s d   r o o t - k È n t :   
+  m o d p r o b e   h f s p l u s   
+  m o u n t   - t   h f s p l u s   - o   l o o p   
+- < · t a l a k Ì t o t t - k È p f · j l . i m g >   / k i v · l a s z t o t t _ k ˆ n y v t · r       ÆOperation succesfully finished!
++ < · t a l a k Ì t o t t - k È p f · j l . i m g >   / k i v · l a s z t o t t _ k ˆ n y v t · r       ÆOperation successfully finished!
+ To mount the converted file, open a terminal and run as root:
+ modprobe hfsplus
+ mount -t hfsplus -o loop <converted-image.img> /folder_you_want   
+ acetoneiso   V K È r l e k   i l l e s z t d   b e   a z   I S O   a z o n o s Ì t Û j · t . . .   
+        Please insert an ID for the ISO   
+ acetoneiso   D P o w e r i s o   l e t ˆ l t v e   È s   k i c s o m a g o l v a !       "Poweriso downloaded and extracted!   
+-acetoneiso   @ F o l y a m a t   s i k e r e s e n   b e f e j e zQ d ˆ t t !       Process Succesfully Finished!   
++acetoneiso   @ F o l y a m a t   s i k e r e s e n   b e f e j e zQ d ˆ t t !       Process Successfully Finished!   
+ acetoneiso   R A   l e j t · s z a n i   k Ì v · n t   D V D   f i l m   k i v · l a s z t · s a       Select DVD-Movie to Play   
+ acetoneiso   l V · l a s z d   k i   h o n n a n   l e g y e n   k i b o n t v a   a   r e n d s z e r i n d Ì t Û k È p :       (Select from where to extract Boot Image:   
+ acetoneiso   ( A d a t b · z i s   b e · l l Ì t · s a       Set Database   
+@@ -74,4 +74,4 @@
+ acetoneiso   R v · l a s z d   k i   a   l e v · l a s z t a n i   k Ì v · n t   k È p f · j l t       :select an image to unmount from the virtual-drives display   
+ acetoneiso    l e v · l a s z t · s       umount   
+ acetoneiso    l e v · l a s z t · s       unmount   
+-acetoneiso   @ F o l y a m a t   s i k e r e s e n   b e f e j e zQ d ˆ t t !       Process Succesfully Finished!   erasecd   @ F o l y a m a t   s i k e r e s e n   b e f e j e zQ d ˆ t t !       Process Succesfully Finished!   erasedvd    K a f f e i n e       Kaffeine   options    K d e       Kde   options    N a u t i l u s       Nautilus   options    S M P l a y e r       SMPlayer   options   , S z a b v · n y o s   b e · l l Ì t · s o k       Standard Settings   options   0 F e l h a s z n · l Û i   b e · l l Ì t · s o k       User Settings   options    V l c       Vlc   options   < N a u t i l u s   f · j l k e z e lQ   h a s z n · l a t a       !it will use Nautilus file manager   options   f a   K D E   a l a p È r t e l m e z e t t   f · j l k e z e lQ j È t   f o g j a   h a s z n · l n i       &it will use kde's default file manager   options   T l e h e tQ s È g e d   v a n   a z o n o s Ì t Û t   a d n i   a z   I S O - h o z       !will let you add an ID to the ISO   options
+\ No newline at end of file
++acetoneiso   @ F o l y a m a t   s i k e r e s e n   b e f e j e zQ d ˆ t t !       Process Successfully Finished!   erasecd   @ F o l y a m a t   s i k e r e s e n   b e f e j e zQ d ˆ t t !       Process Successfully Finished!   erasedvd    K a f f e i n e       Kaffeine   options    K d e       Kde   options    N a u t i l u s       Nautilus   options    S M P l a y e r       SMPlayer   options   , S z a b v · n y o s   b e · l l Ì t · s o k       Standard Settings   options   0 F e l h a s z n · l Û i   b e · l l Ì t · s o k       User Settings   options    V l c       Vlc   options   < N a u t i l u s   f · j l k e z e lQ   h a s z n · l a t a       !it will use Nautilus file manager   options   f a   K D E   a l a p È r t e l m e z e t t   f · j l k e z e lQ j È t   f o g j a   h a s z n · l n i       &it will use kde's default file manager   options   T l e h e tQ s È g e d   v a n   a z o n o s Ì t Û t   a d n i   a z   I S O - h o z       !will let you add an ID to the ISO   options
+\ No newline at end of file
+--- acetoneiso_2.2.1.orig/acetoneiso/locale/acetoneiso_it.qm
++++ acetoneiso_2.2.1/acetoneiso/locale/acetoneiso_it.qm
+@@ -1325,7 +1325,7 @@
+ Right click for Context Menu.   
+ acetoneiso   Ä D o p p i o   c l i c k   p e r   m o n t a r e .   C l i c k   d e s t r o   p e r   m a g g i o r i   f u n z i o n a l i t ‡       3Double click to mount. Right click for context menu   
+ acetoneiso   I l   P a s s   1   d e l l ' e n c o d i n g   Ë   t e r m i n a t o . 
+- I l   P a s s   2   v e r r ‡   o r a   e s e g u i t o .   S c e g l i   i l   b i t r a t e   n e l   p r o s s i m o   d i a l o g o   e   d o p o   s c e g l i   d o v e   s a l v a r e   i l   v i d e o .       òEncoding Pass 1 has succesfully finished.
++ I l   P a s s   2   v e r r ‡   o r a   e s e g u i t o .   S c e g l i   i l   b i t r a t e   n e l   p r o s s i m o   d i a l o g o   e   d o p o   s c e g l i   d o v e   s a l v a r e   i l   v i d e o .       òEncoding Pass 1 has successfully finished.
+ Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.   
+ acetoneiso    C r i t t a       Encrypt   
+ acetoneiso    C r i t t a   I m m a g i n e       Encrypt Image   
+@@ -1357,7 +1357,7 @@
+ acetoneiso    C r o n o l o g i a :       History:   
+ acetoneiso   * I n f o r m a z i o n e   I m m a g i n e       
+ Image Info   
+-acetoneiso   N L ' i m m a g i n e   Ë   s t a t a   r i u n i t a   c o n   s u c c e s s o       Image succesfully merged   
++acetoneiso   N L ' i m m a g i n e   Ë   s t a t a   r i u n i t a   c o n   s u c c e s s o       Image successfully merged   
+ acetoneiso  $ I n s e r i s c i   l ' U R L   v i d e o   d i   Y o u T u b e : 
+  N o t a :   I   s e r v e r   Y o u t u b e   s o n o   s p e s s o   m o l t o   l e n t i ,   g r a n d i   v i d e o   p o s s o n o   r i c h i e d e r e   m o l t o   t e m p o   p e r   l o   s c a r i c a m e n t o !       qInsert YouTube's URL:
+ Note: YouTube's server is often very slow, big files can require a lot of time to download!   
+@@ -1373,7 +1373,7 @@
+ acetoneiso   2 F a i   u n a   p i c c o l a   d o n a z i o n e       Make a small donation   
+ acetoneiso    M a n u a l e       Manual   
+ acetoneiso   $ S m o n t a g g i o   M a n u a l e       Manual Umount   
+-acetoneiso   , U n i s c i   i m m a g i n e   d i v i s a       Merge Splitted Image   
++acetoneiso   , U n i s c i   i m m a g i n e   d i v i s a       Merge Split Image   
+ acetoneiso   , M e t a C a f e   S c a r i c a   V i d e o       MetaCafe Download Video   
+ acetoneiso    M e t o d o   1       Method 1   
+ acetoneiso    M e t o d o   2       Method 2   
+@@ -1395,12 +1395,12 @@
+ acetoneiso   . A p r i   i m m a g i n e   c o m p r e s s a       Open Compressed Image   
+ acetoneiso    A p r i   i m m a g i n e       
+ Open Image   
+-acetoneiso   J A p r i   i m m m a g i n e   c h e   d e v e   e s s e r e   d i v i s a       Open Image to be splitted   
+-acetoneiso   @ P r o c e s s o   t e r m i n a t o   c o n   s u c c e s s o !       Operation succesfully finished!   
++acetoneiso   J A p r i   i m m m a g i n e   c h e   d e v e   e s s e r e   d i v i s a       Open Image to be split   
++acetoneiso   @ P r o c e s s o   t e r m i n a t o   c o n   s u c c e s s o !       Operation successfully finished!   
+ acetoneiso  § P r o c e s s o   t e r m i n a t o   c o n   s u c c e s s o ! 
+  P e r   m o n t a r e   l ' i m m a g i n e   c o n v e r t i t a ,   a p r i   u n   t e r m i n a l e ,   l o g g a t i   c o m e   u t e n t e   r o o t   e   s c r i v i : 
+  m o d p r o b e   h f s p l u s 
+- m o u n t   - t   h f s p l u s   - o   l o o p   < i m a m g i n e _ c o n v e r t i t a . i m g >   / l a _ c a r t e l l _ c h e _ v u o i       ÆOperation succesfully finished!
++ m o u n t   - t   h f s p l u s   - o   l o o p   < i m a m g i n e _ c o n v e r t i t a . i m g >   / l a _ c a r t e l l _ c h e _ v u o i       ÆOperation successfully finished!
+ To mount the converted file, open a terminal and run as root:
+ modprobe hfsplus
+ mount -t hfsplus -o loop <converted-image.img> /folder_you_want   
+@@ -1430,7 +1430,7 @@
+ /media/cdrom or /media/cdrom0 or /media/cdrom1 and follow this symbolism.   
+ acetoneiso   P P o w e r i s o   Ë   s t a t o   s c a r i c a t o   e   i n s t a l l a t o !       "Poweriso downloaded and extracted!   
+ acetoneiso   . P r o g r e s s o   d e l   p r o c e s s o :       Process Progress:   
+-acetoneiso   @ P r o c e s s o   t e r m i n a t o   c o n   s u c c e s s o !       Process Succesfully Finished!   
++acetoneiso   @ P r o c e s s o   t e r m i n a t o   c o n   s u c c e s s o !       Process Successfully Finished!   
+ acetoneiso    E s c i       Quit   
+ acetoneiso   Z H a i   r a g g i u n t o   i l   l i m i t e   d i   i m m a g i n i   m o n t a b i l i       (Reached maximum allowed drives to mount.   
+ acetoneiso    A g g i o r n a       Refresh   
+@@ -1513,11 +1513,11 @@
+ acetoneiso    s m o n t a       unmount   
+ acetoneiso    s m o n t a         unmount    
+ acetoneiso    i l   t u o   u s e r n a m e       your username   
+-acetoneiso   . C a n c e l l a   l ' i n t e r o   d i s c o       Blank  the entire disk   erasecd   6 C D - R W   t r o v a t o   c o n   s u c c e s s o .       "CD-RW succesfully found in device.   erasecd    P e r i f e r i c a :       Device:   erasecd   6 E s p e l l i   i l   d i s c o   a l   t e r m i n e       #Eject the disk after doing the work   erasecd    F o r m a t t a   C D - R W       Erase CD   erasecd   2 I n s e r i s c i   u n   d i s c o   C D - R W .       Insert a CD-RW disc.   erasecd   N C a n c e l l a z i o n e   r a p i d a   ( P M A ,   T O C ,   p r e g a p )       2Minimally blank the entire disk (PMA, TOC, pregap)   erasecd   B N e s s u n a   p e r i f e r i c a   C D / D V D   t r o v a t a       No CD/DVD device found   erasecd   N o n   Ë   s t a t a   t r o v a t a   u n a   p e r i f e r i c a   i n   g r a d o   d i   s c r i v e r e   s u   d i s c h i   C D - R W . 
++acetoneiso   . C a n c e l l a   l ' i n t e r o   d i s c o       Blank  the entire disk   erasecd   6 C D - R W   t r o v a t o   c o n   s u c c e s s o .       "CD-RW successfully found in device.   erasecd    P e r i f e r i c a :       Device:   erasecd   6 E s p e l l i   i l   d i s c o   a l   t e r m i n e       #Eject the disk after doing the work   erasecd    F o r m a t t a   C D - R W       Erase CD   erasecd   2 I n s e r i s c i   u n   d i s c o   C D - R W .       Insert a CD-RW disc.   erasecd   N C a n c e l l a z i o n e   r a p i d a   ( P M A ,   T O C ,   p r e g a p )       2Minimally blank the entire disk (PMA, TOC, pregap)   erasecd   B N e s s u n a   p e r i f e r i c a   C D / D V D   t r o v a t a       No CD/DVD device found   erasecd   N o n   Ë   s t a t a   t r o v a t a   u n a   p e r i f e r i c a   i n   g r a d o   d i   s c r i v e r e   s u   d i s c h i   C D - R W . 
+  S e   p e n s i   c h e   q u e s t o   s i a   u n   b u g   t i   p r e g h i a m o   d i   r e n d e r c e l o   n o t o .       fNo CD/DVD device found capable of writing to CD-RW discs.
+ If you think this is a bug please report it.   erasecd   ‘ N o n   Ë   s t a t o   t r o v a t o   a l c u n a   p e r i f e r i c a   C D / D V D . 
+  S e   p e n s i   c h e   q u e s t o   s i a   u n   b u g   t i   p r e g h i a m o   d i   i n f o r m a r c e l o .       DNo CD/DVD device found.
+-If you think this is a bug please report it.   erasecd   2 S u o n a   n o t i f i c a   a l   t e r m i n e       Play sound notice at end   erasecd   @ P r o c e s s o   t e r m i n a t o   c o n   s u c c e s s o !       Process Succesfully Finished!   erasecd    P r o g r e s s o :       	Progress:   erasecd   í S e l e z i o n a n d o   q u e s t o   c o m p o r t e r ‡   u n a   c a n c e l l a z i o n e   c o m p l e t a   d e l   d i s c o   C D - R W       /Selecting this will completely blank your CD-RW   erasecd   
++If you think this is a bug please report it.   erasecd   2 S u o n a   n o t i f i c a   a l   t e r m i n e       Play sound notice at end   erasecd   @ P r o c e s s o   t e r m i n a t o   c o n   s u c c e s s o !       Process Successfully Finished!   erasecd    P r o g r e s s o :       	Progress:   erasecd   í S e l e z i o n a n d o   q u e s t o   c o m p o r t e r ‡   u n a   c a n c e l l a z i o n e   c o m p l e t a   d e l   d i s c o   C D - R W       /Selecting this will completely blank your CD-RW   erasecd   
+  A v v i a       Start   erasecd   @ A v v i a   l a   f o r m a t t a z i o n e   d e l   d i s c o       Start blanking your disc   erasecd   < I l   C D - R W   s i   s t a   f o r m a t t a n d o . . .       The CD-RW is getting blanked...   erasecd   ^ I l   d i s c o   n o n   Ë   C D - R W .   I n s e r i s c i   u n   d i s c o   C D - R W .       3The disc isn't a CD-RW. Please insert a CD-RW disc.   erasecd   û Q u e s t a   c o m b o b o x   c o n t i e n e   t u t t e   l e   p e r i f e r i c h e   a b i l i t a t e   a l   s u p p o r t o   c d r o m   C D - R W       LThis combobox shows all the cdrom CD-RW capable devices found in your system   erasecd   à Q u e s t o   d i s p l a y   v i s u a l i z z a   i l   p r o g r e s s o   d e l   p r o c e s s o   d i   f o r m a t t a z i o n e       7This display shows the progress of the blanking process   erasecd   † Q u e s t o   e s p e l l e r ‡   i l   d i s c o   u n a   v o l t a   c h e   i l   p r o c e s s o   d i   f o r m a t t a z i o n e   Ë   t e r m i n a t o       5This will eject your disc when the blank process ends   erasecd   Ü Q u e s t o   n o n   c a n c e l l e r ‡   t u t t i   i   f i l e   m a   s o l o   i l   P M A ,   T O C   e d   i l   p r e g a p       ;This will not delete files but only PMA, TOC and the pregap   erasecd   \ H a i   d e c i s o   d i   f o r m a t t a r e   i l   C D - R W . 
+  S e i   s i c u r o ?       -You decided to blank the CD-RW.
+ Are you sure?   erasecd    
+@@ -1526,7 +1526,7 @@
+  S e   p e n s i   c h e   q u e s t o   s i a   u n   b u g   t i   p r e g h i a m o   d i   r e n d e r c e l o   n o t o .       gNo CD/DVD device found capable of writing to DVD-RW discs.
+ If you think this is a bug please report it.   erasedvd   ‘ N o n   Ë   s t a t o   t r o v a t o   a l c u n a   p e r i f e r i c a   C D / D V D . 
+  S e   p e n s i   c h e   q u e s t o   s i a   u n   b u g   t i   p r e g h i a m o   d i   i n f o r m a r c e l o .       DNo CD/DVD device found.
+-If you think this is a bug please report it.   erasedvd   2 S u o n a   n o t i f i c a   a l   t e r m i n e       Play sound notice at end   erasedvd   6 P e r   f a v o r e   i n s e r i s c i   u n   D V D       Please insert a DVD   erasedvd   @ P r o c e s s o   t e r m i n a t o   c o n   s u c c e s s o !       Process Succesfully Finished!   erasedvd    P r o g r e s s o :       	Progress:   erasedvd   ( C a n c e l l a z i o n e   R a p i d a       Quick Blank   erasedvd  H Q u e s t o   c a n c e l l e r ‡   c o m p l e t a m e n t e   i   f i l e   s u l   t u o   D V D ± R W . 
++If you think this is a bug please report it.   erasedvd   2 S u o n a   n o t i f i c a   a l   t e r m i n e       Play sound notice at end   erasedvd   6 P e r   f a v o r e   i n s e r i s c i   u n   D V D       Please insert a DVD   erasedvd   @ P r o c e s s o   t e r m i n a t o   c o n   s u c c e s s o !       Process Successfully Finished!   erasedvd    P r o g r e s s o :       	Progress:   erasedvd   ( C a n c e l l a z i o n e   R a p i d a       Quick Blank   erasedvd  H Q u e s t o   c a n c e l l e r ‡   c o m p l e t a m e n t e   i   f i l e   s u l   t u o   D V D ± R W . 
+  …   a l t a m e n t e   s c o n s i g l i a t o   d i   u s a r e   q u e s t a   f u n z i o n a l i t ‡   p e r c h Ë   a   l u n g o   a n d a r e   p o t r e b b e   d a n n e g g i a r e   i l   s u p p o r t o .       }Selecting this will completely blank your DVD¬±RW. This is not recommended and may damage your media on if used several times   erasedvd   
+  A v v i a       Start   erasedvd   @ A v v i a   l a   f o r m a t t a z i o n e   d e l   d i s c o       Start blanking your disc   erasedvd    I l       The   erasedvd   * I l   d i s c o   n o n   Ë   u n   D V D       The disc isn't a DVD   erasedvd   î Q u e s t a   c o m b o b o x   c o n t i e n e   t u t t e   l e   p e r i f e r i c h e   a b i l i t a t e   a l   s u p p o r t o   D V D ± R W       HThis combobox shows all the DVD¬±RW capable devices found in your system   erasedvd   à Q u e s t o   d i s p l a y   v i s u a l i z z a   i l   p r o g r e s s o   d e l   p r o c e s s o   d i   f o r m a t t a z i o n e       7This display shows the progress of the blanking process   erasedvd   † Q u e s t o   e s p e l l e r ‡   i l   d i s c o   u n a   v o l t a   c h e   i l   p r o c e s s o   d i   f o r m a t t a z i o n e   Ë   t e r m i n a t o       5This will eject your disc when the blank process ends   erasedvd   6 H a i   d e c i s o   d i   f o r m a t t a r e   i l       You decided to blank the   erasedvd   ‡ S e b b e n e   t u   a b b i a   i n s e r i t o   u n   d i s c o   D V D + R W ,   l a   t u a   p e r i f e r i c a   C D / D V D   n o n   Ë   i n   g r a d o   d i   s c r i v e r e   s u   d i s c h i   D V D + R W .       _You inserted a DVD+RW disc, however your CD/DVD device is uncapable of writing to DVD+RW discs.   erasedvd    d i s c o .       disc.   erasedvd   Ë   g i a   f o r m a t t a t o . 
+  N o n   c ' Ë   a l c u n   b i s o g n o   d i   f o r m a t t a r l o   p e r c h Ë   p u o i   s e m p l i c e m e n t e   s o v r a s c r i v e r e   i l   s u p p o r t o . 
+@@ -1534,7 +1534,7 @@
+  S o v r a s c r i v e r e   i l       Ïis already formatted.
+ There is no need to format it because you can simply overwrite the media.
+ If you really want to blank it, choose Blank the Entire disc in the below window but we highly discourage you from doing so.
+-Overwriting the   erasedvd   * s i   s t a   c a n c e l l a n d o . . .       is getting blanked...   erasedvd   P Ë   l a   c o s a   p i ˘   s e m p l i c e   e   s i c u r a   d a   f a r e .       'is the simplest and safest thing to do.   erasedvd   L t r o v a t o   c o n   s u c c e s s o   n e l l a   p e r i f e r i c a .       succesfully found in device.   erasedvd  ñ < ! D O C T Y P E   H T M L   P U B L I C   " - / / W 3 C / / D T D   H T M L   4 . 0 / / E N "   " h t t p : / / w w w . w 3 . o r g / T R / R E C - h t m l 4 0 / s t r i c t . d t d " > 
++Overwriting the   erasedvd   * s i   s t a   c a n c e l l a n d o . . .       is getting blanked...   erasedvd   P Ë   l a   c o s a   p i ˘   s e m p l i c e   e   s i c u r a   d a   f a r e .       'is the simplest and safest thing to do.   erasedvd   L t r o v a t o   c o n   s u c c e s s o   n e l l a   p e r i f e r i c a .       successfully found in device.   erasedvd  ñ < ! D O C T Y P E   H T M L   P U B L I C   " - / / W 3 C / / D T D   H T M L   4 . 0 / / E N "   " h t t p : / / w w w . w 3 . o r g / T R / R E C - h t m l 4 0 / s t r i c t . d t d " > 
+  < h t m l > < h e a d > < m e t a   n a m e = " q r i c h t e x t "   c o n t e n t = " 1 "   / > < s t y l e   t y p e = " t e x t / c s s " > 
+  p ,   l i   {   w h i t e - s p a c e :   p r e - w r a p ;   } 
+  < / s t y l e > < / h e a d > < b o d y   s t y l e = "   f o n t - f a m i l y : ' D e j a V u   S a n s ' ;   f o n t - s i z e : 9 p t ;   f o n t - w e i g h t : 4 0 0 ;   f o n t - s t y l e : n o r m a l ; " > 
+--- acetoneiso_2.2.1.orig/acetoneiso/locale/acetoneiso_pl.qm
++++ acetoneiso_2.2.1/acetoneiso/locale/acetoneiso_pl.qm
+@@ -120,7 +120,7 @@
+ Remember: if you are running a 64-bit OS, you need ia32-libs package installed and maybe others.   
+ acetoneiso    W s p o m Û|   d o t a c j       Donate   
+ acetoneiso   K o d o w a n i e   j e d n o p r z e b i e g o w e   z a k oD c z o n e . 
+- D r u g i   p r z e b i e g   z a r a z   z o s t a n i e   w y k o n a n y .   W   n a s t p n y m   d i a l o g u   w y b i e r z   b i t r a t e   i   m i e j s c e   z a p i s a n i a   p l i k u .       òEncoding Pass 1 has succesfully finished.
++ D r u g i   p r z e b i e g   z a r a z   z o s t a n i e   w y k o n a n y .   W   n a s t p n y m   d i a l o g u   w y b i e r z   b i t r a t e   i   m i e j s c e   z a p i s a n i a   p l i k u .       òEncoding Pass 1 has successfully finished.
+ Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.   
+ acetoneiso    S z y f r u j       Encrypt   
+ acetoneiso    S z y f r u j   o b r a z       Encrypt Image   
+@@ -149,7 +149,7 @@
+ acetoneiso   ( P l i k i   o b r a z u   ( * . i s o )       Image Files (*.iso)   
+ acetoneiso   ( I n f o r m a c j a   o   o b r a z i e       
+ Image Info   
+-acetoneiso   2 O b r a z   p oB c z o n y   p o m y[ l n i e       Image succesfully merged   
++acetoneiso   2 O b r a z   p oB c z o n y   p o m y[ l n i e       Image successfully merged   
+ acetoneiso    O b r a z y   ( * . 7 z )       Images (*.7z)   
+ acetoneiso    O b r a z y   ( * . b i n )       Images (*.bin)   
+ acetoneiso    O b r a z y   ( * . i s o )       Images (*.iso)   
+@@ -172,7 +172,7 @@
+ acetoneiso    P o d r c z n i k       Manual   
+ acetoneiso   " R c z n e   m o n t o w a n i e       Manual Umount   
+ acetoneiso    M d 5   ( * . m d 5 )       Md5 (*.md5)   
+-acetoneiso   . P oB c z   p o d z i e l o n y   o b r a z       Merge Splitted Image   
++acetoneiso   . P oB c z   p o d z i e l o n y   o b r a z       Merge Split Image   
+ acetoneiso   , P o b i e r z   w i d e o   M e t a C a f e       MetaCafe Download Video   
+ acetoneiso    M e t o d a   1       Method 1   
+ acetoneiso    M e t o d a   2       Method 2   
+@@ -186,16 +186,16 @@
+ acetoneiso   4 O t w Û r z   s k o m p r e s o w a n y   o b r a z       Open Compressed Image   
+ acetoneiso    O t w Û r z   o b r a z       
+ Open Image   
+-acetoneiso   0 O t w Û r z   o b r a z   d o   p o d z i aB u       Open Image to be splitted   
++acetoneiso   0 O t w Û r z   o b r a z   d o   p o d z i aB u       Open Image to be split   
+ acetoneiso   H O t w Û r z   a r c h i w u m   R A R   c h r o n i o n e   h a sB e m       Open RAR password protected   
+-acetoneiso   : O p e r a c j a   z a k oD c z o n a   s u k c e s e m !       Operation succesfully finished!   
++acetoneiso   : O p e r a c j a   z a k oD c z o n a   s u k c e s e m !       Operation successfully finished!   
+ acetoneiso   ^ O p e r a c j a   z a k oD c z o n a   s u k c e s e m ! 
+- P l i k   z n a j d z i e s z   w       1Operation succesfully finished!
++ P l i k   z n a j d z i e s z   w       1Operation successfully finished!
+ Find the file in    
+ acetoneiso  t O p e r a c j a   z a k oD c z o n a   p o m y[ l n i e ! 
+  A b y   z a m o n t o w a   p r z e k o n w e r t o w a n y   p l i k   o t w Û r z   t e r m i n a l   i   u r u c h o m   j a k o   r o o t : 
+  m o d p r o b e   h f s p l u s 
+- m o n t u j   - t   h f s p l u s   - o   l o o p   < c o n v e r t e d - i m a g e . i m g >   / f o l d e r _ y o u _ w a n t       ÆOperation succesfully finished!
++ m o n t u j   - t   h f s p l u s   - o   l o o p   < c o n v e r t e d - i m a g e . i m g >   / f o l d e r _ y o u _ w a n t       ÆOperation successfully finished!
+ To mount the converted file, open a terminal and run as root:
+ modprobe hfsplus
+ mount -t hfsplus -o loop <converted-image.img> /folder_you_want   
+@@ -224,7 +224,7 @@
+ /media/cdrom or /media/cdrom0 or /media/cdrom1 and follow this symbolism.   
+ acetoneiso   . P o b i e r z   w i d e o   P o r n o T u b e       PornoTube Download Video   
+ acetoneiso   > P o b r a n o   i   r o z p a k o w a n o   P o w e r i s o !       "Poweriso downloaded and extracted!   
+-acetoneiso   8 P r o c e s   z a k oD c z o n o   p o m y[ l n i e !       Process Succesfully Finished!   
++acetoneiso   8 P r o c e s   z a k oD c z o n o   p o m y[ l n i e !       Process Successfully Finished!   
+ acetoneiso   8 P l i k   R A R   ( * . r a r   * . r e v   * . r 0 0 )       RAR File (*.rar *.rev *.r00)   
+ acetoneiso   , R i p p u j   C D   a u d i o   d o   M P 3       Rip CD Audio 2 MP3   
+ acetoneiso   , R i p p u j   D V D   d o   X v i d   A V I       Rip DVD 2 Xvid AVI   
+@@ -298,4 +298,4 @@
+ acetoneiso    o d m o n t u j       umount   
+ acetoneiso    o d m o n t u j       unmount   
+ acetoneiso   " n a z w a   u| y t k o w n i k a       your username   
+-acetoneiso   8 P r o c e s   z a k oD c z o n o   p o m y[ l n i e !       Process Succesfully Finished!   erasecd   8 P r o c e s   z a k oD c z o n o   p o m y[ l n i e !       Process Succesfully Finished!   erasedvd   F A c e t o n e I S O 2 : : P o d r c z n i k   u| y t k o w n i k a       AcetoneISO::Manual   manual    M e n a d| e r   p l i k Û w       File manager   options    I s o   z   f o l d e r u       Iso from folder   options    K a f f e i n e       Kaffeine   options    K d e       Kde   options   " O d t w a r z a c z   m e d i Û w       Media player   options    N a u t i l u s       Nautilus   options    S M P l a y e r       SMPlayer   options   , U s t a w i e n i a   s t a n d a r d o w e       Standard Settings   options   , U s t a w i e n i a   u| y t k o w n i k a       User Settings   options    V l c       Vlc   options   @ b d z i e   u| y w a   m e n a d| e r a   N a u t i l u s       !it will use Nautilus file manager   options   6 b d z i e   u| y w a   m e n a d| e r a   K d e       &it will use kde's default file manager   options   , p o z w Û l   d o d a   I D   d o   I S O       !will let you add an ID to the ISO   options   V A c e t o n e I S O 2 : : W y b i e r z   f o l d e r   d l a   b a z y   d a n y c h       "AcetoneISO::Select Database Folder   optionsDiag   & A c e t o n e I S O 2 : : P o s t p       AcetoneISO::Progress   progress   0 P r o s z   c z e k a . . .   p r a c u j       Please wait... work in progress   progress
+\ No newline at end of file
++acetoneiso   8 P r o c e s   z a k oD c z o n o   p o m y[ l n i e !       Process Successfully Finished!   erasecd   8 P r o c e s   z a k oD c z o n o   p o m y[ l n i e !       Process Successfully Finished!   erasedvd   F A c e t o n e I S O 2 : : P o d r c z n i k   u| y t k o w n i k a       AcetoneISO::Manual   manual    M e n a d| e r   p l i k Û w       File manager   options    I s o   z   f o l d e r u       Iso from folder   options    K a f f e i n e       Kaffeine   options    K d e       Kde   options   " O d t w a r z a c z   m e d i Û w       Media player   options    N a u t i l u s       Nautilus   options    S M P l a y e r       SMPlayer   options   , U s t a w i e n i a   s t a n d a r d o w e       Standard Settings   options   , U s t a w i e n i a   u| y t k o w n i k a       User Settings   options    V l c       Vlc   options   @ b d z i e   u| y w a   m e n a d| e r a   N a u t i l u s       !it will use Nautilus file manager   options   6 b d z i e   u| y w a   m e n a d| e r a   K d e       &it will use kde's default file manager   options   , p o z w Û l   d o d a   I D   d o   I S O       !will let you add an ID to the ISO   options   V A c e t o n e I S O 2 : : W y b i e r z   f o l d e r   d l a   b a z y   d a n y c h       "AcetoneISO::Select Database Folder   optionsDiag   & A c e t o n e I S O 2 : : P o s t p       AcetoneISO::Progress   progress   0 P r o s z   c z e k a . . .   p r a c u j       Please wait... work in progress   progress
+\ No newline at end of file
+--- acetoneiso_2.2.1.orig/acetoneiso/locale/acetoneiso_ro.qm
++++ acetoneiso_2.2.1/acetoneiso/locale/acetoneiso_ro.qm
+@@ -42,7 +42,7 @@
+ acetoneiso   * F i s i e r   i m a g i n e ( * . i s o )       Image Files (*.iso)   
+ acetoneiso   2 I n f o r m a t i i   d e s p r e   i m a g i n e       
+ Image Info   
+-acetoneiso   H I m a g i n i l e   a u   f o s t   i m b i n a t e   c u   s u c c e s       Image succesfully merged   
++acetoneiso   H I m a g i n i l e   a u   f o s t   i m b i n a t e   c u   s u c c e s       Image successfully merged   
+ acetoneiso    I m a g i n i ( * . 7 z )       Images (*.7z)   
+ acetoneiso    I m a g i n i ( * . b i n )       Images (*.bin)   
+ acetoneiso    I m a g i n i ( * . i s o )       Images (*.iso)   
+@@ -52,25 +52,25 @@
+ acetoneiso    M a n u a l       Manual   
+ acetoneiso   " D e m o n t a r e   m a n u a l a       Manual Umount   
+ acetoneisoˇˇˇˇ       Md5 (*.md5)   
+-acetoneiso   2 i m b i n a   i m a g i n i l e   s c i n d a t e       Merge Splitted Image   
++acetoneiso   2 i m b i n a   i m a g i n i l e   s c i n d a t e       Merge Split Image   
+ acetoneiso    M o n t e a z a       Mount   
+ acetoneiso   < M o n t a r e a   i n   d o s a r u l   s p e c i f i c a t       Mount in a specified folder   
+ acetoneiso   8 D e s c h i d e   i m a g i n e a   c o m p r i m a t a       Open Compressed Image   
+ acetoneiso   " D e s c h i d e   i m a g i n e a       
+ Open Image   
+-acetoneiso   X D e s c h i d e t i   i m a g i n e a   c e   u r m e a z a   a   f i   d i v i z a t a       Open Image to be splitted   
+-acetoneiso   < O p e r a t i e   i n c h e i a t a   c u   s u c c e s   !       Operation succesfully finished!   
++acetoneiso   X D e s c h i d e t i   i m a g i n e a   c e   u r m e a z a   a   f i   d i v i z a t a       Open Image to be split   
++acetoneiso   < O p e r a t i e   i n c h e i a t a   c u   s u c c e s   !       Operation successfully finished!   
+ acetoneiso  ∂ O p e r a t i e   t e r m i n a t a   c u   s u c c e s ! 
+  P e n t r u   a   m o n t a   f i s i e r u l   c o n v e r t i t   d e s c h i d e t i   u n   t r e m i j n a l   s i   l o g a t i v a   c a   r o o t : 
+  m o d p r o b e   h f s p l u s 
+- m o u n t   - t   h f s p l u s   - o   l o o p   < i m a g i n e a _ c o n v e r t i t a . i m g >   / d o s a r u l _ i n _ c a r e _ d o r i t i _ s a _ m o n t a i _ i m a g i n e a       ÆOperation succesfully finished!
++ m o u n t   - t   h f s p l u s   - o   l o o p   < i m a g i n e a _ c o n v e r t i t a . i m g >   / d o s a r u l _ i n _ c a r e _ d o r i t i _ s a _ m o n t a i _ i m a g i n e a       ÆOperation successfully finished!
+ To mount the converted file, open a terminal and run as root:
+ modprobe hfsplus
+ mount -t hfsplus -o loop <converted-image.img> /folder_you_want   
+ acetoneiso    O p t i u n i       Options   
+ acetoneiso   8 I n t r o d u c e t i   u n   I D   p e n t r u   I S O       Please insert an ID for the ISO   
+ acetoneiso   H P o w e r i s o   a   f o s t   d e s c a r c a t   s i   e x t r a s !       "Poweriso downloaded and extracted!   
+-acetoneiso   4 P r o c e s   i n c h e i a t   c u   s u c c e s !       Process Succesfully Finished!   
++acetoneiso   4 P r o c e s   i n c h e i a t   c u   s u c c e s !       Process Successfully Finished!   
+ acetoneiso   j C o n v e r t e s t e   u n   j o c   P S X 1   p e n t r u   e m u l a t o a r e l e   e p s x e / p s x       'Rip a PSX1 game for epsxe/psx emulators   
+ acetoneiso   D S e l e c t e a z a   D V D - M o v i e   p e n t r u   r u l a r e       Select DVD-Movie to Play   
+ acetoneiso   v S e l e c t e a z a   l o c a t i a   d i n   c a r e   v a   f i   e x t r a s a   i m a g i n e a   d e   b o o t :       (Select from where to extract Boot Image:   
+@@ -92,4 +92,4 @@
+ acetoneiso   R s e l e c t a t i   o   i m a g i n e   p e n t r u   a   f i   d e m o n t a t a       :select an image to unmount from the virtual-drives display   
+ acetoneiso    d e m o n t a r e       umount   
+ acetoneiso    d e m o n t e a z a       unmount   
+-acetoneiso   4 P r o c e s   i n c h e i a t   c u   s u c c e s !       Process Succesfully Finished!   erasecd   4 P r o c e s   i n c h e i a t   c u   s u c c e s !       Process Succesfully Finished!   erasedvd    M a n a g e r   f i s i e r e       File manager   options    I s o   d i n   d o s a r       Iso from folder   optionsˇˇˇˇ       Kaffeine   optionsˇˇˇˇ       Kde   optionsˇˇˇˇ       Media player   optionsˇˇˇˇ       Nautilus   optionsˇˇˇˇ       SMPlayer   options    S e t a r i   s t a n d a r d       Standard Settings   options   . S e t a r i l e   u t i l i z a t o r u l u i       User Settings   optionsˇˇˇˇ       Vlc   options   V v a   f i   f o l o s i t   m a n a g e r u l   d e   f i s i e r e   N a u t i l u s       !it will use Nautilus file manager   options   f v a   f i   f o l o s i t   m a n a g e r u l   d e   f i s i e r e   i m p l i c i t   d i n   K D E       &it will use kde's default file manager   options   P p e r m i t e   a d a u g a r e a   u n u i   I D   l a   i m a g i n e   I S O       !will let you add an ID to the ISO   options   P V a   r o g   a s t e p t a t i   . . . .   p r o g r a m u l   l u c r e a z a       Please wait... work in progress   progress
+\ No newline at end of file
++acetoneiso   4 P r o c e s   i n c h e i a t   c u   s u c c e s !       Process Successfully Finished!   erasecd   4 P r o c e s   i n c h e i a t   c u   s u c c e s !       Process Successfully Finished!   erasedvd    M a n a g e r   f i s i e r e       File manager   options    I s o   d i n   d o s a r       Iso from folder   optionsˇˇˇˇ       Kaffeine   optionsˇˇˇˇ       Kde   optionsˇˇˇˇ       Media player   optionsˇˇˇˇ       Nautilus   optionsˇˇˇˇ       SMPlayer   options    S e t a r i   s t a n d a r d       Standard Settings   options   . S e t a r i l e   u t i l i z a t o r u l u i       User Settings   optionsˇˇˇˇ       Vlc   options   V v a   f i   f o l o s i t   m a n a g e r u l   d e   f i s i e r e   N a u t i l u s       !it will use Nautilus file manager   options   f v a   f i   f o l o s i t   m a n a g e r u l   d e   f i s i e r e   i m p l i c i t   d i n   K D E       &it will use kde's default file manager   options   P p e r m i t e   a d a u g a r e a   u n u i   I D   l a   i m a g i n e   I S O       !will let you add an ID to the ISO   options   P V a   r o g   a s t e p t a t i   . . . .   p r o g r a m u l   l u c r e a z a       Please wait... work in progress   progress
+\ No newline at end of file
+--- acetoneiso_2.2.1.orig/acetoneiso/locale/acetoneiso_ru.qm
++++ acetoneiso_2.2.1/acetoneiso/locale/acetoneiso_ru.qm
+@@ -43,7 +43,7 @@
+ acetoneiso   *$09;K  >1@07>2   ( * . i s o )       Image Files (*.iso)   
+ acetoneiso   &=D>@<0F8O  >  >1@075       
+ Image Info   
+-acetoneiso   .1@07  CA?5H=>  >1J548=5=       Image succesfully merged   
++acetoneiso   .1@07  CA?5H=>  >1J548=5=       Image successfully merged   
+ acetoneiso   1@07K   ( * . 7 z )       Images (*.7z)   
+ acetoneiso   1@07K   ( * . b i n )       Images (*.bin)   
+ acetoneiso   1@07K   ( * . i s o )       Images (*.iso)   
+@@ -53,25 +53,25 @@
+ acetoneiso    C:>2>4AB2>       Manual   
+ acetoneiso   , CG=>5  @07<>=B8@>20=85       Manual Umount   
+ acetoneiso    M d 5   ( * . m d 5 )       Md5 (*.md5)   
+-acetoneiso   81J548=8BL  @0745;5==K9  >1@07       Merge Splitted Image   
++acetoneiso   81J548=8BL  @0745;5==K9  >1@07       Merge Split Image   
+ acetoneiso   >=B8@>20BL       Mount   
+ acetoneiso   <!<>=B8@>20BL  2  C:070==CN  ?0?:C       Mount in a specified folder   
+ acetoneiso   (B:@KBL  A60BK9  >1@07       Open Compressed Image   
+ acetoneiso   B:@KBL  >1@07       
+ Open Image   
+-acetoneiso   8B:@KBL  >1@07  4;O  @0745;5=8O       Open Image to be splitted   
+-acetoneiso   6?5@0F8O  CA?5H=>  7025@H5=0 !       Operation succesfully finished!   
++acetoneiso   8B:@KBL  >1@07  4;O  @0745;5=8O       Open Image to be split   
++acetoneiso   6?5@0F8O  CA?5H=>  7025@H5=0 !       Operation successfully finished!   
+ acetoneiso  j?5@0F8O  CA?5H=>  7025@H5=0 ! 
+ >=B8@>20BL  ?@5>1@07>20==K9  D09; ,  >B:@KBL  B5@<8=0;  8  70?CAB8BL  :0:   r o o t : 
+  m o d p r o b e   h f s p l u s 
+- m o u n t   - t   h f s p l u s   - o   l o o p   < c o n v e r t e d - i m a g e . i m g >   / f o l d e r _ y o u _ w a n t       ÆOperation succesfully finished!
++ m o u n t   - t   h f s p l u s   - o   l o o p   < c o n v e r t e d - i m a g e . i m g >   / f o l d e r _ y o u _ w a n t       ÆOperation successfully finished!
+ To mount the converted file, open a terminal and run as root:
+ modprobe hfsplus
+ mount -t hfsplus -o loop <converted-image.img> /folder_you_want   
+ acetoneiso   0AB@>9:8       Options   
+ acetoneiso   :>60;C9AB0  22548B5   I D  4;O   I S O       Please insert an ID for the ISO   
+ acetoneiso   > P o w e r i s o  703@C65=  8  @0A?0:>20= !       "Poweriso downloaded and extracted!   
+-acetoneiso   0@>F5AA  C40G=>  7025@H5= !       Process Succesfully Finished!   
++acetoneiso   0@>F5AA  C40G=>  7025@H5= !       Process Successfully Finished!   
+ acetoneiso   T!>740BL  83@C   P S X 1  4;O  M<C;OB>@>2   e p s x e / p s x       'Rip a PSX1 game for epsxe/psx emulators   
+ acetoneiso   FK15@8B5   D V D - M o v i e  4;O  ?@>83@K20=8O       Select DVD-Movie to Play   
+ acetoneiso   \K15@8B5  >B:C40  @0A?>:>20BL  703@C7>G=K9  >1@07 :       (Select from where to extract Boot Image:   
+@@ -94,4 +94,4 @@
+ acetoneiso   ÑK15@8B5  >1@07 ,  GB>1K  @07<>=B8@>20BL  >B  48A?;5O  28@BC0;L=KE  48A:>2       :select an image to unmount from the virtual-drives display   
+ acetoneiso    07<>=B8@>20BL       umount   
+ acetoneiso    07<>=B8@>20BL       unmount   
+-acetoneiso   0@>F5AA  C40G=>  7025@H5= !       Process Succesfully Finished!   erasecd   0@>F5AA  C40G=>  7025@H5= !       Process Succesfully Finished!   erasedvd   "$09;>2K9  <5=5465@       File manager   options    I s o  87  ?0?:8       Iso from folder   options    K a f f e i n e       Kaffeine   options    K d e       Kde   options   5480  ?;55@       Media player   options    N a u t i l u s       Nautilus   options    S M P l a y e r       SMPlayer   options   (!B0=40@B=K5  =0AB@>:8       Standard Settings   options   4>;L7>20B5;LA:85  =0AB@>9:8       User Settings   options    V l c       Vlc   options   `>=  1C45B  8A?>;L7>20BL   N a u t i l u s  D09;>2K9  <5=5465@       !it will use Nautilus file manager   options   ~>=  1C45B  8A?>;L7>20BL  <5=5465@  CAB0=>2;5==K9  ?>  C<>;G0=8N  2   k d e       &it will use kde's default file manager   options   82K  <>65B5  4>1028BL   I D  =0   I S O       !will let you add an ID to the ISO   options   :48B5 . . .  >?5@0F8O  2K?>;=O5BAO       Please wait... work in progress   progress
+\ No newline at end of file
++acetoneiso   0@>F5AA  C40G=>  7025@H5= !       Process Successfully Finished!   erasecd   0@>F5AA  C40G=>  7025@H5= !       Process Successfully Finished!   erasedvd   "$09;>2K9  <5=5465@       File manager   options    I s o  87  ?0?:8       Iso from folder   options    K a f f e i n e       Kaffeine   options    K d e       Kde   options   5480  ?;55@       Media player   options    N a u t i l u s       Nautilus   options    S M P l a y e r       SMPlayer   options   (!B0=40@B=K5  =0AB@>:8       Standard Settings   options   4>;L7>20B5;LA:85  =0AB@>9:8       User Settings   options    V l c       Vlc   options   `>=  1C45B  8A?>;L7>20BL   N a u t i l u s  D09;>2K9  <5=5465@       !it will use Nautilus file manager   options   ~>=  1C45B  8A?>;L7>20BL  <5=5465@  CAB0=>2;5==K9  ?>  C<>;G0=8N  2   k d e       &it will use kde's default file manager   options   82K  <>65B5  4>1028BL   I D  =0   I S O       !will let you add an ID to the ISO   options   :48B5 . . .  >?5@0F8O  2K?>;=O5BAO       Please wait... work in progress   progress
+\ No newline at end of file
+--- acetoneiso_2.2.1.orig/acetoneiso/locale/acetoneiso_zh.qm
++++ acetoneiso_2.2.1/acetoneiso/locale/acetoneiso_zh.qm
+@@ -91,7 +91,7 @@
+ If you click yes you accept PowerISO's Freeware(proprietary but gratis) License.
+ Remember: if you are running a 64-bit OS, you need ia32-libs package installed and maybe others.   
+ acetoneiso   vx   P a s s   1  ]Ú~œbRü~”g_ . 
+- P a s s   2  s∞W(Ss\[åb .ã˜W(NN N*[˘ã›hFN-ê	bÈk‘rysáˇq6Tê	bÈO›[Xâ∆òëvÑOMn .       òEncoding Pass 1 has succesfully finished.
++ P a s s   2  s∞W(Ss\[åb .ã˜W(NN N*[˘ã›hFN-ê	bÈk‘rysáˇq6Tê	bÈO›[Xâ∆òëvÑOMn .       òEncoding Pass 1 has successfully finished.
+ Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.   
+ acetoneiso   R†[∆ï\Pœ   (   * . g p g )       Encrypted Image ( *.gpg)   
+ acetoneiso   ïãÔ ,e‡l’cè}ï\Pœ . 
+@@ -117,7 +117,7 @@
+ acetoneiso  ï\PœeáNˆ   ( * . i s o   * . d a a   * . b i n   * . m d f   * . a s h d i s c   * . b w i   * . b 5 i   * . l c d   * . i m g   * . c d i   * . c i f   * . p 0 1   * . p d i   * . n r g   * . n c d   * . p x i   * . g i   * . f c d   * . v c d   * . c 2 d   * . g p g )       éImage Files (*.iso *.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d *.gpg)   
+ acetoneiso  ï\PœeáNˆ   ( * . i s o   * . d a a   * . b i n   * . m d f   * . a s h d i s c   * . b w i   * . b 5 i   * . l c d   * . i m g   * . c d i   * . c i f   * . p 0 1   * . p d i   * . n r g   * . n c d   * . p x i   * . g i   * . f c d   * . v c d   * . c 2 d )       àImage Files (*.iso *.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d)   
+ acetoneiso   ï\PœeáNˆ   ( * . i s o )       Image Files (*.iso)   
+-acetoneiso   ï\PœbRüT^v       Image succesfully merged   
++acetoneiso   ï\PœbRüT^v       Image successfully merged   
+ acetoneiso   ï\Pœ   ( * . 7 z )       Images (*.7z)   
+ acetoneiso   ï\Pœ   ( * . b i n )       Images (*.bin)   
+ acetoneiso   ï\Pœ   ( * . i s o )       Images (*.iso)   
+@@ -150,15 +150,15 @@
+ acetoneiso   bS_ Sã)ï\Pœ       Open Compressed Image   
+ acetoneiso   bS_ ï\Pœ       
+ Open Image   
+-acetoneiso   bS_ âÅRRrvÑï\Pœ       Open Image to be splitted   
++acetoneiso   bS_ âÅRRrvÑï\Pœ       Open Image to be split   
+ acetoneiso   bS_ [∆xO›b§vÑ   R A R       Open RAR password protected   
+ acetoneiso   dÕO\bRü[åb ! 
+-b~R0eáNˆW(       1Operation succesfully finished!
++b~R0eáNˆW(       1Operation successfully finished!
+ Find the file in    
+ acetoneiso   ƒdÕO\bRü[åb ! 
+ âÅcè}èlcbvÑeáNˆ ,bS_ N N*~»zÔ^vNÂ   r o o t  u(b7è–àL : 
+  m o d p r o b e   h f s p l u s 
+- m o u n t   - t   h f s p l u s   - o   l o o p   <èlcbvÑï\PœT >   /`®`ÛâÅcè}vÑeáNˆY9       ÆOperation succesfully finished!
++ m o u n t   - t   h f s p l u s   - o   l o o p   <èlcbvÑï\PœT >   /`®`ÛâÅcè}vÑeáNˆY9       ÆOperation successfully finished!
+ To mount the converted file, open a terminal and run as root:
+ modprobe hfsplus
+ mount -t hfsplus -o loop <converted-image.img> /folder_you_want   
+@@ -191,7 +191,7 @@
+ Typical mount points are:
+ /media/cdrom or /media/cdrom0 or /media/cdrom1 and follow this symbolism.   
+ acetoneiso   " P o w e r i s o  ]Ú~œNè}^vâ„Sã !       "Poweriso downloaded and extracted!   
+-acetoneiso   dÕO\bRü[åb !       Process Succesfully Finished!   
++acetoneiso   dÕO\bRü[åb !       Process Successfully Finished!   
+ acetoneiso   4 R A R  eáNˆ   ( * . r a r   * . r e v   * . r 0 0 )       RAR File (*.rar *.rev *.r00)   
+ acetoneiso   ê	bÈâÅd≠e>vÑ D V Du5_q       Select DVD-Movie to Play   
+ acetoneiso   ê	bÈ   F L V  â∆òë       Select FLV Video   
+@@ -257,4 +257,4 @@
+ acetoneiso   DâÅcPk>ã˜RM_Ä : h t t p : / / w w w . a c e t o n e t e a m . o r g /       .to donate go here: http://www.acetoneteam.org/   
+ acetoneiso   
+ `®vÑu(b7T       your username   
+-acetoneiso   dÕO\bRü[åb !       Process Succesfully Finished!   erasecd   dÕO\bRü[åb !       Process Succesfully Finished!   erasedvd   ( A c e t o n e I S O : :ê	bÈepcn^ìeáNˆY9       "AcetoneISO::Select Database Folder   optionsDiag
+\ No newline at end of file
++acetoneiso   dÕO\bRü[åb !       Process Successfully Finished!   erasecd   dÕO\bRü[åb !       Process Successfully Finished!   erasedvd   ( A c e t o n e I S O : :ê	bÈepcn^ìeáNˆY9       "AcetoneISO::Select Database Folder   optionsDiag
+\ No newline at end of file

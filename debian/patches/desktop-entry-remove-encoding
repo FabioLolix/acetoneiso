@@ -1,0 +1,12 @@
+Remove the Encoding entry from the .desktop file as for the new opendesktop guidelines
+
+Author: Nick Andrik <nick.andrik@gmail.com>
+--- acetoneiso_2.2.1.orig/acetoneiso/menu/AcetoneISO.desktop
++++ acetoneiso_2.2.1/acetoneiso/menu/AcetoneISO.desktop
+@@ -1,6 +1,5 @@
+ [Desktop Entry]
+ Categories=Qt;KDE;Application;AudioVideo;DiscBurning;
+-Encoding=UTF-8
+ Exec=acetoneiso
+ Icon=/usr/share/pixmaps/Acetino2.png
+ MimeType=application/x-iso
