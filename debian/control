@@ -1,9 +1,10 @@
 Source: acetoneiso
 Section: otherosfs
 Priority: optional
-Maintainer: Nick Andrik <nick.andrik@gmail.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+XSBC-Original-Maintainer: Nick Andrik <nick.andrik@gmail.com>
 Build-Depends: cdbs, debhelper (>= 5), quilt,
-  libqt4-dev,
+  libqt4-dev, libqt4-webkit-dev,
   libphonon-dev | libqt4-phonon-dev
 Standards-Version: 3.8.3
 Homepage: http://www.acetoneteam.org/
