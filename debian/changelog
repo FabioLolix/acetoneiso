@@ -1,3 +1,9 @@
+acetoneiso (2.2.1-1ubuntu1) maverick; urgency=low
+
+  * Add build-dep on libqt4-webkit-dev.
+
+ -- Felix Geyer <debfx-pkg@fobos.de>  Sun, 23 May 2010 16:35:32 +0200
+
 acetoneiso (2.2.1-1) unstable; urgency=low
 
   * New upstream version
