@@ -23,7 +23,7 @@ int main(int argc, char *argv[])
 //const char *h = "--help"; 
 QString clImage = argv[1];
 if ( clImage.contains("--help") ) {
-      printf ( "AcetoneISO2 2.devel Distribuited under GPL v.3.0 \nby Fabrizio Di Marco and Marco Di Antonio 2006-2007-2008 \nusage: \nacetoneiso2 [$path_to_imagefile_to_mount] --> mounts given image and opens it in default filemanager \nacetoneiso2           --> opens AcetoneISO2 GUI\nacetoneiso2 --help    --> shows this help\n\n " );
+      printf ( "AcetoneISO 2.2.2 Distribuited under GPL v.3.0 \nby Fabrizio Di Marco and Marco Di Antonio 2006-2007-2008 \nusage: \nacetoneiso [$path_to_imagefile_to_mount] --> mounts given image and opens it in default filemanager \nacetoneiso           --> opens AcetoneISO GUI\nacetoneiso --help    --> shows this help\n\n " );
     }
 else {
       //printf ( "Mounting %s\n", argv[1] );  

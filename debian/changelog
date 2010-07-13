@@ -1,3 +1,49 @@
+acetoneiso (2.2.2-1) unstable; urgency=low
+
+  * New upstream release
+    - added support for Lxde(PCManFM) file manager. Patch provided from Andrea
+      Florio
+    - splitting an image in multiple parts no longer uses compression
+      algorithm (Dominik Dera)
+    - fixed a bug that prevented database from listing images when the path
+      had accented characters in it
+    - fixed bug that ignored saved path destination when downloading a video
+      from Youtube (Guido Cordaro)
+    - fixed utube.h warnings that occured when compiling sources
+    - fixed some filters in qdialogs
+    - removed useless qmessagebox warning when mounting an image and file
+      manager was set to none
+    - updated AcetoneISO.desktop file according to the freedesktop.org
+      desktop-entry-spec-1.1. Thanks to Anatoly Lyutin
+
+  * debian/watch:
+    - Updated the watch link
+  * debian/control:
+    - Bumped up standards version to 3.9.0
+    - Downgraded the file manager dependency list to suggestion, added thunar
+      and dophin and removed dolphin-kde4 and konqueror-kde4
+    - Restricted the architecture to linux-any; fuse is not yet available for
+      kfreebsd
+  * Switch to dpkg-source 3.0 (quilt) format
+    - debian/source/format:
+      + Added file with "3.0 (quilt)" content
+    - debian/rules:
+      + Removed patchsys-quilt.mk include
+    - debian/control:
+      + Removed quilt build-dependency
+    - debian/README.source:
+      + Removed no longer needed file
+  * Changes remaining:
+    - Correct Spelling errors:
+      + debian/patches/correct-spelling-errors: Fix some typos in the source
+        files
+      + debian/rules: Generate automatically the updated .qm translation files
+    - /debian/paches/change-name-and-version-in-help: Correct the executable
+      name and version for when the program is run with the --help argument
+    - /debian/paches/add_manpage: Added manpage for the application
+
+ -- Nick Andrik <nick.andrik@gmail.com>  Tue, 13 Jul 2010 16:41:38 +0200
+
 acetoneiso (2.2.1-1) unstable; urgency=low
 
   * New upstream version

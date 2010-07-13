@@ -107,10 +107,16 @@ QString vd = Home.path() + "/virtual-drives/" + immagine_con_percorso;
 	if(strc.contains("thunar", Qt::CaseInsensitive)) { 
 	BRowser.startDetached("thunar",QStringList() << vd );
 	}
-	
+
+        if(strc.contains("lxde", Qt::CaseInsensitive)) {
+        BRowser.startDetached("pcmanfm",QStringList() << vd );
+        }
+
+/*
 	if(strc.contains("nofilemanager", Qt::CaseInsensitive)) { 
       QMessageBox::warning(this, "AcetoneISO::Warning",tr("Even though the image is mounted, in the options you specified to not open a file manager.\nIf you want to change this behaviour, please open Options and set file manager there."));
 	}
+	*/
 	
 	
 file.close();  

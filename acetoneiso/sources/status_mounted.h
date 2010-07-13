@@ -36,7 +36,8 @@ int countdrives = 0;
 if (f1.exists())
 {
 f1.open(QIODevice::ReadOnly);//lo apro in sola lettura
-QString str1 = (f1.readAll());
+QByteArray s1 = (f1.readAll());
+QString str1 = QString::fromUtf8(s1);
 f1.close();
 listWidget_2->insertItem(1, str1);
 isomounted = true;
@@ -45,7 +46,8 @@ countdrives = countdrives + 1;
 if (f2.exists())
 {
 f2.open(QIODevice::ReadOnly);//lo apro in sola lettura
-QString str2 = (f2.readAll());
+QByteArray s2 = (f2.readAll());
+QString str2 = QString::fromUtf8(s2);
 f2.close();
 listWidget_2->insertItem(2, str2);
 isomounted = true;
@@ -54,7 +56,8 @@ countdrives = countdrives + 1;
 if (f3.exists())
 {
 f3.open(QIODevice::ReadOnly);//lo apro in sola lettura
-QString str3 = (f3.readAll());
+QByteArray s3 = (f3.readAll());
+QString str3 = QString::fromUtf8(s3);
 f3.close();
 listWidget_2->insertItem(3, str3);
 isomounted = true;
@@ -63,7 +66,8 @@ countdrives = countdrives + 1;
 if (f4.exists())
 {
 f4.open(QIODevice::ReadOnly);//lo apro in sola lettura
-QString str4 = (f4.readAll());
+QByteArray s4 = (f4.readAll());
+QString str4 = QString::fromUtf8(s4);
 f4.close();
 listWidget_2->insertItem(4, str4);
 isomounted = true;
@@ -72,7 +76,8 @@ countdrives = countdrives + 1;
 if (f5.exists())
 {
 f5.open(QIODevice::ReadOnly);//lo apro in sola lettura
-QString str5 = (f5.readAll());
+QByteArray s5 = (f5.readAll());
+QString str5 = QString::fromUtf8(s5);
 f5.close();
 listWidget_2->insertItem(5, str5);
 isomounted = true;
@@ -81,7 +86,8 @@ countdrives = countdrives + 1;
 if (f6.exists())
 {
 f6.open(QIODevice::ReadOnly);//lo apro in sola lettura
-QString str6 = (f6.readAll());
+QByteArray s6 = (f6.readAll());
+QString str6 = QString::fromUtf8(s6);
 f6.close();
 listWidget_2->insertItem(6, str6);
 isomounted = true;
@@ -90,7 +96,8 @@ countdrives = countdrives + 1;
 if (f7.exists())
 {
 f7.open(QIODevice::ReadOnly);//lo apro in sola lettura
-QString str7 = (f7.readAll());
+QByteArray s7 = (f7.readAll());
+QString str7 = QString::fromUtf8(s7);
 f7.close();
 listWidget_2->insertItem(7, str7);
 isomounted = true;

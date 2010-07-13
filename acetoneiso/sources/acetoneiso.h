@@ -41,7 +41,7 @@ public:
     QFile pathToListWidgetFile;
 
     QString deviceID() const;
-    QString leggiRigo( int numeroRigo, QFile *filee );
+    QByteArray leggiRigo( int numeroRigo, QFile *filee );
     void dimToBurnProg( float n );
     
     //tray
@@ -206,6 +206,8 @@ private slots:
     void remove_virtual_drives();
     void quitto();
     void mountdisplayClicked();
+    void burniso2_cd();
+    int utubedownload();
     
 private:
     QProcess *MKisofs;
