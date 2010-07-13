@@ -19,7 +19,6 @@ SYSTEM REQUIREMENTS:
 - fuseiso
 - fuse-utils
 - libqt4-gui 4.5 and libqtwebkit 4.5 or later
-- konqueror or konqueror-kde4 or dolphin or dolphin-kde4 or nautilus or thunar
 - genisoimage (may be part of cdrkit package)
 - cdrdao
 - p7zip-full

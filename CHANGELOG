@@ -1,6 +1,18 @@
 
+Version 2.2.2 19/06/2010
+- added support for Lxde(PCManFM) file manager. Patch provided from Andrea Florio.
+- splitting an image in multiple parts no longer uses compression algorithm (Dominik Dera)
+- fixed a bug that prevented database from listing images when the path had accented characters in it
+- fixed bug that ignored saved path destination when downloading a video from Youtube (Guido Cordaro)
+- fixed utube.h warnings that occured when compiling sources
+- fixed some filters in qdialogs
+- removed useless qmessagebox warning when mounting an image and file manager was set to none
+- updated AcetoneISO.desktop file according to the freedesktop.org desktop-entry-spec-1.1 Thanks to Anatoly Lyutin
+
+
 Version 2.2.1 04/11/2009
 - fixed segmentation fault that occured if ~/.acetoneiso folder didn't exist
+
 
 Version 2.2 01/11/2009
 - added utility to format a CD-RW fast/complete with full support to dbus, automatic media detection and usage of phonon technology

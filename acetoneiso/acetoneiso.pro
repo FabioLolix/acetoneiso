@@ -42,16 +42,17 @@ HEADERS += sources/acetoneiso.h \
 	   sources/history.h \
 	   sources/global_functions.h \
 	   sources/erase_cd.h \
-	   sources/erase_dvd.h 
+	   sources/erase_dvd.h \
+	   sources/burn_iso_2_cd.h \
 
 
 
 OBJECTS_DIR = build
 MOC_DIR = build
 UI_DIR = build
-FORMS += ui/acetoneiso.ui  ui/options.ui ui/about.ui ui/progress.ui ui/manual.ui ui/erasecd.ui ui/erasedvd.ui
+FORMS += ui/acetoneiso.ui  ui/options.ui ui/about.ui ui/progress.ui ui/manual.ui ui/erasecd.ui ui/erasedvd.ui ui/burn_iso_2_cd.ui
 
-SOURCES += sources/acetoneiso.cpp sources/main.cpp sources/options.cpp sources/about.cpp sources/progress.cpp sources/manual.cpp sources/erase_cd.cpp sources/erase_dvd.cpp
+SOURCES += sources/acetoneiso.cpp sources/main.cpp sources/options.cpp sources/about.cpp sources/progress.cpp sources/manual.cpp sources/erase_cd.cpp sources/erase_dvd.cpp sources/burn_iso_2_cd.cpp
 
 RESOURCES = acetoneiso.qrc
 

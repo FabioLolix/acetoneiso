@@ -118,8 +118,8 @@ void acetoneiso::connections() {
 
     //burn connections
     connect(erase_combobox_action, SIGNAL( clicked() ), this, SLOT( erase_media() ) );
-    
-//    connect(listWidget_2, SIGNAL( itemClicked(QListWidgetItem *) ), this, SLOT( mountdisplayClicked(QListWidgetItem *) ) );
+    connect(pushButton_7, SIGNAL( clicked() ), this, SLOT( burniso2_cd() ) );
+
   connect(listWidget_2, SIGNAL( itemSelectionChanged() ), this, SLOT( mountdisplayClicked() ) );
     
     

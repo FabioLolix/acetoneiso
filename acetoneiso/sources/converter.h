@@ -201,7 +201,8 @@ else {
 QDir Home = QDir::home();
 QFile file(Home.path() + "/.acetoneiso/acetoneiso.conf");
 file.open(QIODevice::ReadOnly);//lo apro in sola lettura
-QString strd = (leggiRigo( 4, &file ));
+QByteArray utf = (leggiRigo( 4, &file ));
+QString strd = QString::fromUtf8(utf);
 file.close();
 strd.remove(0,5);
 strd.chop(1);

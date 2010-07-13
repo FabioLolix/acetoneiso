@@ -2,13 +2,13 @@ Include a manpage for the command line usage of the program.
 
 Author: Nick Andrik <nick.andrik@gmail.com>
 --- /dev/null
-+++ acetoneiso_2.2.1/acetoneiso/manual/acetoneiso.1
++++ acetoneiso_2.2.2/acetoneiso/manual/acetoneiso.1
 @@ -0,0 +1,56 @@
 +.\"                                      Hey, EMACS: -*- nroff -*-
 +.\" First parameter, NAME, should be all caps
 +.\" Second parameter, SECTION, should be 1-8, maybe w/ subsection
 +.\" other parameters are allowed: see man(7), man(1)
-+.TH ACETONEISO 1 "January 13, 2010" "AcetoneISO 2.2.1"
++.TH ACETONEISO 1 "July 13, 2010" "AcetoneISO 2.2.2"
 +.\" Please adjust this date whenever revising the manpage.
 +.\"
 +.\" Some roff macros, for reference:

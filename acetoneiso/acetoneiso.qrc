@@ -1,5 +1,6 @@
 <RCC>
   <qresource prefix="/" >
+    <file>images/lxde.png</file>
     <file>images/Acetino2.png</file>
     <file>images/Startup Wizard.png</file>
     <file>images/buttTG.png</file>
@@ -51,32 +52,22 @@
     <file>images/audio.png</file>
     <file>images/file_manager.png</file>
     <file>images/xvid2.png</file>
-
-<file>images/gnome.png</file>
-<file>images/kaffeine.png</file>
-<file>images/kde.png</file>
-<file>images/smplayer.png</file>
-<file>images/vlc.png</file>
-<file>images/thunar.png</file>
-<file>images/winrar.png</file>
-<file>images/autori.png</file>
-<file>images/contatti.png</file>
-<file>images/licenza.png</file>
-<file>images/history.png</file>
-<file>images/cpu.png</file>
-
-
-
-
-<file>images/erase_media.png</file>
-<file>images/burn_media.png</file>
-<file>images/format_media.png</file>
-<file>images/drive-optical.png</file>
-
-
-
-
-
+    <file>images/gnome.png</file>
+    <file>images/kaffeine.png</file>
+    <file>images/kde.png</file>
+    <file>images/smplayer.png</file>
+    <file>images/vlc.png</file>
+    <file>images/thunar.png</file>
+    <file>images/winrar.png</file>
+    <file>images/autori.png</file>
+    <file>images/contatti.png</file>
+    <file>images/licenza.png</file>
+    <file>images/history.png</file>
+    <file>images/cpu.png</file>
+    <file>images/erase_media.png</file>
+    <file>images/burn_media.png</file>
+    <file>images/format_media.png</file>
+    <file>images/drive-optical.png</file>
     <file>locale/acetoneiso_de.qm</file>
     <file>locale/acetoneiso_es.qm</file>
     <file>locale/acetoneiso_fr.qm</file>
@@ -88,8 +79,6 @@
     <file>locale/acetoneiso_zh.qm</file>
     <file>locale/acetoneiso_cs.qm</file>
     <file>locale/acetoneiso_ta.qm</file>
-
-
     <file>manual/acetino2.png</file>
     <file>manual/manual.html</file>
     <file>manual/page2.html</file>
@@ -102,16 +91,7 @@
     <file>images/document-revert.png</file>
     <file>images/edit-delete.png</file>
     <file>images/application-exit.png</file>
-
-
-
-
     <file>audio/success.ogg</file>
     <file>audio/error.ogg</file>
-
-
-
-
-
   </qresource>
 </RCC>

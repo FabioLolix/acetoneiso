@@ -59,6 +59,7 @@
 #include"history.h"
 #include"erase_cd.h"
 #include"erase_dvd.h"
+#include"burn_iso_2_cd.h"
 #include"global_functions.h"
 
 
@@ -343,7 +344,30 @@ edvd->exec();
   }
 }
 
-
+void acetoneiso::burniso2_cd() {
+int c;
+c = comboBox_2->currentIndex();
+if (c == 0) {
+QFile wodim("/usr/bin/wodim");
+  if (!wodim.exists()) { 
+    QMessageBox::critical(this, "AcetoneISO::Critical", tr("Unable to find wodim in /usr/bin.\nPlease install wodim package.")); 
+    return;
+  }
+   
+burniso2cd *ecd=new burniso2cd;
+ecd->exec();
+}
+else {
+QFile dvd_tools("/usr/bin/growisofs");
+  if (!dvd_tools.exists()) {
+    QMessageBox::critical(this, "AcetoneISO::Critical", tr("Unable to find growisofs in /usr/bin.\nPlease install growisofs package.")); 
+    //return;
+  }
+ QMessageBox::critical(this, "AcetoneISO::Critical", "da fare");   
+//erasedvd *edvd=new erasedvd;
+//edvd->exec();
+  }  
+}
 
 
 
