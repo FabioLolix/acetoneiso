@@ -1,3 +1,11 @@
+acetoneiso (2.2.2-2) unstable; urgency=low
+
+  * debian/control:
+    - Added libwebkit-dev build-dependency, since libqt4-dev
+      [>= 4:4.7.0~beta2-1] does not included QT Webkit any more
+
+ -- Nick Andrik <nick.andrik@gmail.com>  Wed, 14 Jul 2010 09:49:06 +0200
+
 acetoneiso (2.2.2-1) unstable; urgency=low
 
   * New upstream release
