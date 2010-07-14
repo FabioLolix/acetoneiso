@@ -240,7 +240,7 @@ if (!disc_blank) {
 
 
 
-label_info->setText(disc_real_type + " " +  tr("succesfully found in device."));
+label_info->setText(disc_real_type + " " +  tr("successfully found in device."));
 start->setEnabled(true);
 
 
@@ -313,7 +313,7 @@ if(valore_uscita == 0) {
   if (playcheckbox->isChecked()) {
     play_success();
   }
-  QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
+  QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
 }
 else {
   if (playcheckbox->isChecked()) {
