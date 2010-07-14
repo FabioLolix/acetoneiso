@@ -3,7 +3,7 @@ Section: otherosfs
 Priority: optional
 Maintainer: Nick Andrik <nick.andrik@gmail.com>
 Build-Depends: cdbs, debhelper (>= 5),
-  libqt4-dev,
+  libqt4-dev (<< 4:4.7.0~beta2) | libqtwebkit-dev,
   libphonon-dev | libqt4-phonon-dev
 Standards-Version: 3.9.0
 Homepage: http://www.acetoneteam.org/
