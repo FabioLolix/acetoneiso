@@ -1680,7 +1680,7 @@ p, li { white-space: pre-wrap; }
         <translation type="unfinished">Dividi</translation>
     </message>
     <message>
-        <source>Merge Splitted Image</source>
+        <source>Merge Split Image</source>
         <translation type="unfinished">Unisci immagine divisa</translation>
     </message>
     <message>
@@ -1919,11 +1919,11 @@ Smonta almeno una periferica!</translation>
         <translation type="obsolete">AcetoneISO2::Salva l&apos;immagine divisa</translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation type="unfinished">Processo terminato con successo!</translation>
     </message>
     <message>
-        <source>Operation succesfully finished!</source>
+        <source>Operation successfully finished!</source>
         <translation type="unfinished">Processo terminato con successo!</translation>
     </message>
     <message>
@@ -1939,7 +1939,7 @@ a) assicurati di aver attivato fuse. apri il manuale sotto la voce &quot;Aiuto&q
 b)probabilmente l&apos;immagine è di tipo multisettore. Anzichè montarlo, prova a convertirlo sotto la voce &quot;Conversioni&quot;</translation>
     </message>
     <message>
-        <source>Operation succesfully finished!
+        <source>Operation successfully finished!
 To mount the converted file, open a terminal and run as root:
 modprobe hfsplus
 mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
@@ -1949,7 +1949,7 @@ modprobe hfsplus
 mount -t hfsplus -o loop &lt;imamgine_convertita.img&gt; /la_cartell_che_vuoi</translation>
     </message>
     <message>
-        <source>Image succesfully merged</source>
+        <source>Image successfully merged</source>
         <translation type="unfinished">L&apos;immagine è stata riunita con successo</translation>
     </message>
     <message>
@@ -1989,11 +1989,11 @@ Ricorda: poweriso non funziona con sistemi operativi 64-bit. leggi il &quot;Manu
         <translation type="unfinished">seleziona un&apos;immagine da cancellare</translation>
     </message>
     <message>
-        <source>Open Image to be splitted</source>
+        <source>Open Image to be split</source>
         <translation type="unfinished">Apri immmagine che deve essere divisa</translation>
     </message>
     <message>
-        <source>AcetoneISO2::Select Folder where the image will be splitted</source>
+        <source>AcetoneISO2::Select Folder where the image will be split</source>
         <translation type="obsolete">AcetoneISO2::Seleziona la cartella dove l&apos;immagine divisa verrà salvata</translation>
     </message>
     <message>
@@ -2124,7 +2124,7 @@ Nota bene che sarà necessario conoscere la password di amministratore.</transla
         <translation type="unfinished">Assicurati che il disco DVD sia inserito nella periferica e dopo clicca OK.</translation>
     </message>
     <message>
-        <source>Encoding Pass 1 has succesfully finished.
+        <source>Encoding Pass 1 has successfully finished.
 Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
         <translation type="unfinished">Il Pass 1 dell&apos;encoding è terminato.
 Il Pass 2 verrà ora eseguito. Scegli il bitrate nel prossimo dialogo e dopo scegli dove salvare il video.</translation>
@@ -2678,7 +2678,7 @@ note: it doesn&apos;t make sense to use this feature with multisector images.</s
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Operation succesfully finished!
+        <source>Operation successfully finished!
 Find the file in </source>
         <translation type="unfinished"></translation>
     </message>
@@ -3246,7 +3246,7 @@ Se pensi che questo sia un bug ti preghiamo di rendercelo noto.</translation>
         <translation type="unfinished">Il disco non è CD-RW. Inserisci un disco CD-RW.</translation>
     </message>
     <message>
-        <source>CD-RW succesfully found in device.</source>
+        <source>CD-RW successfully found in device.</source>
         <translation type="unfinished">CD-RW trovato con successo.</translation>
     </message>
     <message>
@@ -3256,7 +3256,7 @@ Are you sure?</source>
 Sei sicuro?</translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation type="unfinished">Processo terminato con successo!</translation>
     </message>
     <message>
@@ -3337,7 +3337,7 @@ Se pensi che questo sia un bug ti preghiamo di informarcelo.</translation>
         <translation type="unfinished">Il disco non è CD-RW. Inserisci un disco CD-RW.</translation>
     </message>
     <message>
-        <source>CD-RW succesfully found in device.</source>
+        <source>CD-RW successfully found in device.</source>
         <translation type="unfinished">CD-RW trovato con successo.</translation>
     </message>
     <message>
@@ -3347,7 +3347,7 @@ Are you sure?</source>
 Sei sicuro?</translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation type="unfinished">Processo terminato con successo!</translation>
     </message>
     <message>
@@ -3448,7 +3448,7 @@ Se pensi che questo sia un bug ti preghiamo di rendercelo noto.</translation>
         <translation type="obsolete">Il disco non è CD-RW. Inserisci un disco CD-RW.</translation>
     </message>
     <message>
-        <source>CD-RW succesfully found in device.</source>
+        <source>CD-RW successfully found in device.</source>
         <translation type="obsolete">CD-RW trovato con successo.</translation>
     </message>
     <message>
@@ -3458,7 +3458,7 @@ Are you sure?</source>
 Sei sicuro?</translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation type="unfinished">Processo terminato con successo!</translation>
     </message>
     <message utf8="true">
@@ -3544,7 +3544,7 @@ Se pensi che questo sia un bug ti preghiamo di rendercelo noto.</translation>
         <translation type="unfinished">Sebbene tu abbia inserito un disco DVD+RW, la tua periferica CD/DVD non è in grado di scrivere su dischi DVD+RW.</translation>
     </message>
     <message>
-        <source>succesfully found in device.</source>
+        <source>successfully found in device.</source>
         <translation type="unfinished">trovato con successo nella periferica.</translation>
     </message>
     <message utf8="true">

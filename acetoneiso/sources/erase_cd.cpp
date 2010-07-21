@@ -205,7 +205,7 @@ start->setEnabled(false);
 return;
 }
 
-label_info->setText(tr("CD-RW succesfully found in device."));
+label_info->setText(tr("CD-RW successfully found in device."));
 start->setEnabled(true);
 
 
@@ -285,7 +285,7 @@ if(valore_uscita == 0) {
   if (playcheckbox->isChecked()) {
     play_success();
   }
-  QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
+  QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
 }
 else {
   if (playcheckbox->isChecked()) {

@@ -593,15 +593,15 @@ Odpojte některou Virtuální mechaniku!</translation>
         <translation type="obsolete">AcetoneISO2::Uložit spojený Image</translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation>Proces zdárně dokončen!</translation>
     </message>
     <message>
-        <source>Operation succesfully finished!</source>
+        <source>Operation successfully finished!</source>
         <translation>Operace zdárně dokončena!</translation>
     </message>
     <message>
-        <source>Operation succesfully finished!
+        <source>Operation successfully finished!
 To mount the converted file, open a terminal and run as root:
 modprobe hfsplus
 mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
@@ -611,7 +611,7 @@ modprobe hfsplus
 mount -t hfsplus -o loop &lt;prevedeny_soubor.img&gt; /adresar_kam_pripojit</translation>
     </message>
     <message>
-        <source>Image succesfully merged</source>
+        <source>Image successfully merged</source>
         <translation>Image zdárně spojen</translation>
     </message>
     <message>
@@ -643,11 +643,11 @@ mount -t hfsplus -o loop &lt;prevedeny_soubor.img&gt; /adresar_kam_pripojit</tra
         <translation>zvolte image pro smazazání</translation>
     </message>
     <message>
-        <source>Open Image to be splitted</source>
+        <source>Open Image to be split</source>
         <translation>Otevřít Image pro rozdělení</translation>
     </message>
     <message>
-        <source>AcetoneISO2::Select Folder where the image will be splitted</source>
+        <source>AcetoneISO2::Select Folder where the image will be split</source>
         <translation type="obsolete">AcetoneISO::Zvolte kam rozdělit Image</translation>
     </message>
     <message>
@@ -755,7 +755,7 @@ mount -t hfsplus -o loop &lt;prevedeny_soubor.img&gt; /adresar_kam_pripojit</tra
         <translation>Rozdělit</translation>
     </message>
     <message>
-        <source>Merge Splitted Image</source>
+        <source>Merge Split Image</source>
         <translation>Spojit rozdělený Image</translation>
     </message>
     <message>
@@ -895,7 +895,7 @@ Upozorňujeme, že je vyžadováno heslo správce.</translation>
         <translation>Ujistěte se že jste vložili DVD disk do mechaniky a stiskněte OK.</translation>
     </message>
     <message>
-        <source>Encoding Pass 1 has succesfully finished.
+        <source>Encoding Pass 1 has successfully finished.
 Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
         <translation>Kódování Pass 1 dokončeno.
 Pass 2 bude následně dokončeno. Vybete datový tok videa a poté kam uložit video.</translation>
@@ -1480,7 +1480,7 @@ Poznámka: nemá smysl používat tuto funkci na multisector Image.</translation
         <translation>AcetoneISO::Uložit Md5 do txt souboru</translation>
     </message>
     <message>
-        <source>Operation succesfully finished!
+        <source>Operation successfully finished!
 Find the file in </source>
         <translation>Operace zdárně dokončena!
 Soubor naleznete v </translation>
@@ -2122,7 +2122,7 @@ Pokud si myslíte, že je to bug, nahlašte jej.</translation>
         <translation type="unfinished">Tento disk není CD-RW. Prosím vložte CD-RW disk.</translation>
     </message>
     <message>
-        <source>CD-RW succesfully found in device.</source>
+        <source>CD-RW successfully found in device.</source>
         <translation type="unfinished">CD-RW nalezeno v jednotce.</translation>
     </message>
     <message>
@@ -2131,7 +2131,7 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation type="unfinished">Proces zdárně dokončen!</translation>
     </message>
     <message>
@@ -2212,7 +2212,7 @@ Pokud si myslíte, že je to bug, nahlašte jej.</translation>
         <translation>Tento disk není CD-RW. Prosím vložte CD-RW disk.</translation>
     </message>
     <message>
-        <source>CD-RW succesfully found in device.</source>
+        <source>CD-RW successfully found in device.</source>
         <translation>CD-RW nalezeno v jednotce.</translation>
     </message>
     <message>
@@ -2222,7 +2222,7 @@ Are you sure?</source>
 Jste si jisti?</translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation>Proces zdárně dokončen!</translation>
     </message>
     <message>
@@ -2323,7 +2323,7 @@ Pokud si myslíte, že je to bug, nahlašte jej.</translation>
         <translation type="obsolete">Tento disk není CD-RW. Prosím vložte CD-RW disk.</translation>
     </message>
     <message>
-        <source>CD-RW succesfully found in device.</source>
+        <source>CD-RW successfully found in device.</source>
         <translation type="obsolete">CD-RW nalezeno v jednotce.</translation>
     </message>
     <message>
@@ -2333,7 +2333,7 @@ Are you sure?</source>
 Jste si jistý?</translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation>Proces zdárně dokončen!</translation>
     </message>
     <message utf8="true">
@@ -2419,7 +2419,7 @@ Pokud si myslíte, že je to bug, nahlašte jej.</translation>
         <translation>Vložili jste DVD+RW disk, bohužel vaše CD/DVD jednotka nepodporuje zápis na DVD+RW disky.</translation>
     </message>
     <message>
-        <source>succesfully found in device.</source>
+        <source>successfully found in device.</source>
         <translation>nalezeno v jednotce.</translation>
     </message>
     <message utf8="true">
