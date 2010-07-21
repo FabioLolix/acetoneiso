@@ -1,3 +1,10 @@
+acetoneiso (2.2.2-2ubuntu1) maverick; urgency=low
+
+  * debian/control: Change the Architecture field from linux-any to any as LP
+    doesn't support linux-any yet. 
+
+ -- Michael Bienia <geser@ubuntu.com>  Wed, 21 Jul 2010 09:50:30 +0200
+
 acetoneiso (2.2.2-2) unstable; urgency=low
 
   * debian/control:
