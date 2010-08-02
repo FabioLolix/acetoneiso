@@ -1,10 +1,26 @@
+acetoneiso (2.2.2-3) unstable; urgency=low
+
+  * debian/control:
+    - Removed or-build-dependency libqt4-phonon-dev, since it is covered by
+      libphonon-dev.
+    - Changed the order in the suggestion list of the file managers so that
+      nautilus (the usual default) is first.
+    - Updated the description to something more user friendly (Closes:
+      #591411, LP: #602688) [Thanks to Sense Hofstede]
+    - Updated debhelper dependency to version 7
+  * debian/compat:
+    - Bumped version to 7
+
+ -- Nick Andrik <nick.andrik@gmail.com>  Tue, 03 Aug 2010 00:25:57 +0200
+
 acetoneiso (2.2.2-2) unstable; urgency=low
 
   * debian/control:
-    - Added libwebkit-dev build-dependency, since libqt4-dev
-      [>= 4:4.7.0~beta2-1] does not included QT Webkit any more
+    - Added libwebkit-dev or-build-dependency, since libqt4-dev
+      (>= 4:4.7.0~beta2-1) does not included QT Webkit any more
+      [Thanks to Felix Geyer]
 
- -- Nick Andrik <nick.andrik@gmail.com>  Wed, 14 Jul 2010 09:49:06 +0200
+ -- Nick Andrik <nick.andrik@gmail.com>  Wed, 14 Jul 2010 22:25:24 +0200
 
 acetoneiso (2.2.2-1) unstable; urgency=low
 
