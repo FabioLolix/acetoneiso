@@ -222,7 +222,7 @@ bool discobool = vcan_write_cdrw.toBool();
 }
 
 
-label_info->setText(discotipo + " " + tr("succesfully found in device."));
+label_info->setText(discotipo + " " + tr("successfully found in device."));
 start->setEnabled(true);
 
 }
@@ -332,7 +332,7 @@ if(valore_uscita == 0) {
   if (playcheckbox->isChecked()) {
     play_success();
   }
-  QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
+  QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
   textBrowser->clear();
 }
 else {

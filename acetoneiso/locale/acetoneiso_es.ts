@@ -357,7 +357,7 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">Dividir imagen</translation>
     </message>
     <message>
-        <source>merge splitted image</source>
+        <source>merge split image</source>
         <translation type="obsolete">Unir imagen dividida</translation>
     </message>
     <message>
@@ -609,11 +609,11 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">AcetoneISO2::Guardar imagen unida</translation>
     </message>
     <message>
-        <source>Open Image to be splitted</source>
+        <source>Open Image to be split</source>
         <translation type="unfinished">Abrir imagen para dividir</translation>
     </message>
     <message>
-        <source>AcetoneISO2::Select Folder where the image will be splitted</source>
+        <source>AcetoneISO2::Select Folder where the image will be split</source>
         <translation type="obsolete">AcetoneISO2::Seleccione la carpeta donde la imagen será dividida</translation>
     </message>
     <message>
@@ -791,7 +791,7 @@ De otra manera tomará mucho tiempo pero se borrarán físicamente los archivos 
         <translation type="obsolete">No se encontró dvd+rwformat en /usr/bin</translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation type="unfinished">¡Proceso terminado exitosamente!</translation>
     </message>
     <message>
@@ -819,7 +819,7 @@ De otra manera tomará mucho tiempo pero se borrarán físicamente los archivos 
         <translation type="obsolete">Imagen DMG desmontada</translation>
     </message>
     <message>
-        <source>Image succesfully merged</source>
+        <source>Image successfully merged</source>
         <translation type="unfinished">Imagen unida exitosamente</translation>
     </message>
     <message>
@@ -873,7 +873,7 @@ Remember: this tool won&apos;t run on 64-bit Operating System. Download IAT soft
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Operation succesfully finished!
+        <source>Operation successfully finished!
 To mount the converted file, open a terminal and run as root:
 modprobe hfsplus
 mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
@@ -924,7 +924,7 @@ mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Merge Splitted Image</source>
+        <source>Merge Split Image</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -1001,7 +1001,7 @@ Method 1 generally works, if it doesn&apos;t try Method 2.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Encoding Pass 1 has succesfully finished.
+        <source>Encoding Pass 1 has successfully finished.
 Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1499,7 +1499,7 @@ note: it doesn&apos;t make sense to use this feature with multisector images.</s
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Operation succesfully finished!
+        <source>Operation successfully finished!
 Find the file in </source>
         <translation type="unfinished"></translation>
     </message>
@@ -1907,7 +1907,7 @@ selection-background-color: rgb(85, 0, 255);</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Operation succesfully finished!</source>
+        <source>Operation successfully finished!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2040,7 +2040,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>CD-RW succesfully found in device.</source>
+        <source>CD-RW successfully found in device.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2049,7 +2049,7 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation type="unfinished">¡Proceso terminado exitosamente!</translation>
     </message>
     <message>
@@ -2129,7 +2129,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>CD-RW succesfully found in device.</source>
+        <source>CD-RW successfully found in device.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2138,7 +2138,7 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation type="unfinished">¡Proceso terminado exitosamente!</translation>
     </message>
     <message>
@@ -2215,7 +2215,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation type="unfinished">¡Proceso terminado exitosamente!</translation>
     </message>
     <message utf8="true">
@@ -2280,7 +2280,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>succesfully found in device.</source>
+        <source>successfully found in device.</source>
         <translation type="unfinished"></translation>
     </message>
     <message utf8="true">
