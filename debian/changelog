@@ -1,3 +1,17 @@
+acetoneiso (2.2.2-3ubuntu1) maverick; urgency=low
+
+  * Merge from debian (LP: #613419 )
+
+  * Remaining changes [Thanks to Michael Bienia]:
+    - debian/control:
+      + Help the buildd to pick the correct build dependency by dropping
+        libqt4-dev (<< 4:4.7.0~beta2). Our version of libqt4-dev is newer and
+        due to bug #594916 the buildd doesn't use the alternative instead.
+      + Change the Architecture field from linux-any to any as LP doesn't
+        support linux-any yet.
+
+ -- Nick Andrik <nick.andrik@gmail.com>  Wed, 04 Aug 2010 14:55:19 +0200
+
 acetoneiso (2.2.2-3) unstable; urgency=low
 
   * debian/control:
