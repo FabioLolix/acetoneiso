@@ -641,15 +641,15 @@ Bitte hängen Sie zuerst ein virtuelles Laufwerk aus.</translation>
         <translation type="obsolete">AcetoneISO::zusammen gefügtes Abbild speichern</translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation>Die Bearbeitung wurde erfolgreich abgeschlossen.</translation>
     </message>
     <message>
-        <source>Operation succesfully finished!</source>
+        <source>Operation successfully finished!</source>
         <translation type="unfinished">Operation erfolgreich abgeschlossen!</translation>
     </message>
     <message>
-        <source>Operation succesfully finished!
+        <source>Operation successfully finished!
 To mount the converted file, open a terminal and run as root:
 modprobe hfsplus
 mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
@@ -659,7 +659,7 @@ modprobe hfsplus
 mount -t mount -t hfsplus -o loop &lt;umgewandeltes-abbild.img&gt; /gewünschter_Ordner</translation>
     </message>
     <message>
-        <source>Image succesfully merged</source>
+        <source>Image successfully merged</source>
         <translation>Das Abbild wurde erfolgreich zusammengefügt.</translation>
     </message>
     <message>
@@ -691,11 +691,11 @@ mount -t mount -t hfsplus -o loop &lt;umgewandeltes-abbild.img&gt; /gewünschter
         <translation>Bitte wählen Sie ein Abbild zum Löschen aus.</translation>
     </message>
     <message>
-        <source>Open Image to be splitted</source>
+        <source>Open Image to be split</source>
         <translation>Abbild zum Teilen öffnen</translation>
     </message>
     <message>
-        <source>AcetoneISO2::Select Folder where the image will be splitted</source>
+        <source>AcetoneISO2::Select Folder where the image will be split</source>
         <translation type="obsolete">AcetoneISO2::Ziel ordner für die Abbildzerteilung auswählen</translation>
     </message>
     <message>
@@ -803,7 +803,7 @@ mount -t mount -t hfsplus -o loop &lt;umgewandeltes-abbild.img&gt; /gewünschter
         <translation>Teilen</translation>
     </message>
     <message>
-        <source>Merge Splitted Image</source>
+        <source>Merge Split Image</source>
         <translation>Geteiltes Abbild zusammenfügen</translation>
     </message>
     <message>
@@ -943,7 +943,7 @@ Bitte beachten Sie das dafür das Administator Passwort benötigt wird.</transla
         <translation>Bitte vergewissern Sie sich, dass sich die DVD im Laufwerk befindet und drücken Sie anschließend auf „OK“.</translation>
     </message>
     <message>
-        <source>Encoding Pass 1 has succesfully finished.
+        <source>Encoding Pass 1 has successfully finished.
 Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
         <translation>Der erste Teil der Verschlüsselung wurde erfolgreich abgeschlossen.
 Die zweite Teil wird gerade abgearbeitet. Bitte geben Sie im nächsten Fenster die Bitrate sowie den Speicherort für das Video ein.</translation>
@@ -1526,7 +1526,7 @@ Hinweis: Es macht keinen Unterschied, wenn Sie dies bei Abbildern mit Mehrfachsi
         <translation>AcetoneISO::MD5-Prüfsumme (Textdatei) speichern</translation>
     </message>
     <message>
-        <source>Operation succesfully finished!
+        <source>Operation successfully finished!
 Find the file in </source>
         <translation>Die Bearbeitung wurde erfolgreich abgeschlossen.
 Die Datei befindet sich in </translation>
@@ -2119,7 +2119,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation type="unfinished">Die Bearbeitung wurde erfolgreich abgeschlossen.</translation>
     </message>
     <message>
@@ -2181,7 +2181,7 @@ Please insert an empty CD-R/RW disc or blank the CD-RW with the appropriate Acet
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>succesfully found in device.</source>
+        <source>successfully found in device.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2330,7 +2330,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>succesfully found in device.</source>
+        <source>successfully found in device.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2339,7 +2339,7 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation type="unfinished">Die Bearbeitung wurde erfolgreich abgeschlossen.</translation>
     </message>
     <message>
@@ -2450,7 +2450,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>CD-RW succesfully found in device.</source>
+        <source>CD-RW successfully found in device.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2459,7 +2459,7 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation type="unfinished">Die Bearbeitung wurde erfolgreich abgeschlossen.</translation>
     </message>
     <message>
@@ -2536,7 +2536,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation type="unfinished">Die Bearbeitung wurde erfolgreich abgeschlossen.</translation>
     </message>
     <message utf8="true">
@@ -2601,7 +2601,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>succesfully found in device.</source>
+        <source>successfully found in device.</source>
         <translation type="unfinished"></translation>
     </message>
     <message utf8="true">
