@@ -66,6 +66,8 @@
     <file>images/cpu.png</file>
     <file>images/erase_media.png</file>
     <file>images/burn_media.png</file>
+    <file>images/burn_media_cd.png</file>
+    <file>images/burn_media_dvd.png</file>
     <file>images/format_media.png</file>
     <file>images/drive-optical.png</file>
     <file>locale/acetoneiso_de.qm</file>

@@ -21,7 +21,7 @@ cdrdao.setFileName("cdrdao");
 
 if (cdrdao.exists())
 	{
-QMessageBox::warning(this, "AcetoneISO::Warning!",tr("Please note this utility will generate a BIN image which could not be mounted or read in any way.\nHowever You can burn it later with cdrdao command, generally \"cdrdao $namefile.toc\" should work."));
+QMessageBox::warning(this, "AcetoneISO::Warning!",tr("Please note this utility will generate a TOC/BIN image which could not be mounted or read in any way.\nHowever You can burn it later with AcetoneISO burning tools!"));
 
 
      bool ok;

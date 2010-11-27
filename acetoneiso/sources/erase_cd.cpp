@@ -1,5 +1,6 @@
 //This file is part of AcetoneISO. Copyright 2006,2007,2008,2009 Marco Di Antonio and Fabrizio Di Marco (acetoneiso@gmail.com)
-//
+//Copyright 2010/2011 Marco Di Antonio
+
 //    AcetoneISO is free software: you can redistribute it and/or modify
 //    it under the terms of the GNU General Public License as published by
 //    the Free Software Foundation, either version 3 of the License, or
@@ -84,7 +85,13 @@ int cc = 0;
 int success = -1;
 while (cc < count) {
 		  QString cdrom = name.toStringList()[0]; 
-		  qDebug() << "Found device: " << cdrom; 
+		  if (cdrom.isEmpty()) {
+		    QMessageBox::warning(this, "AcetoneISO::warning", tr("No CD/DVD device found.\nIf you think this is a bug please report it."));
+		    disable_buttons();
+		    devices_combo->addItem( tr("No CD/DVD device found") );
+		    return; 
+		  }
+		  //qDebug() << "Found device: " << cdrom; 
 		  QDBusInterface device("org.freedesktop.Hal", cdrom, "org.freedesktop.Hal.Device", conn);
 		  
 		  //vedo se effittivamente il device puo scrivere su dischi cd-rw
@@ -103,18 +110,18 @@ while (cc < count) {
 		  msg = device.call("GetProperty", "storage.vendor");
 		  QVariant var = msg.arguments()[0]; 
 		  QString vendor = var.toStringList()[0];
-		  qDebug() << "VENDOR" << vendor;
+		  //qDebug() << "VENDOR" << vendor;
 		  /*ottengo il nome del modello del cdrom*/
 		  msg = device.call("GetProperty", "storage.model");
 		  QVariant var2 = msg.arguments()[0]; 
 		  QString model = var2.toStringList()[0];
-		  qDebug() << "MODEL" << model;
+		  //qDebug() << "MODEL" << model;
 
 		  /*ottengo il path del dispositivo cdrom*/
 		  msg = device.call("GetProperty", "block.device");
 		  QVariant var3 = msg.arguments()[0]; 
 		  device_path.insert(success, var3.toStringList()[0]);
-		  qDebug() << "PATH" << device_path;
+		  //qDebug() << "PATH" << device_path;
 		  
 		  msg = device.call("GetProperty", "storage.firmware_version");
 		  QVariant firmwarev = msg.arguments()[0];

@@ -1,17 +1,18 @@
-//This file is part of AcetoneISO. Copyright 2006,2007,2008,2009  Fabrizio Di Marco and Marco Di Antonio (acetoneiso@gmail.com)
-//
-//    AcetoneISO2 is free software: you can redistribute it and/or modify
+//This file is part of AcetoneISO. Copyright 2006,2007,2008,2009 Marco Di Antonio and Fabrizio Di Marco (acetoneiso@gmail.com)
+//Copyright 2010/2011 Marco Di Antonio
+
+//    AcetoneISO is free software: you can redistribute it and/or modify
 //    it under the terms of the GNU General Public License as published by
 //    the Free Software Foundation, either version 3 of the License, or
 //    (at your option) any later version.
 //
-//    AcetoneISO2 is distributed in the hope that it will be useful,
+//    AcetoneISO is distributed in the hope that it will be useful,
 //    but WITHOUT ANY WARRANTY; without even the implied warranty of
 //    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 //    GNU General Public License for more details.
 //
 //    You should have received a copy of the GNU General Public License
-//    along with AcetoneISO2.  If not, see <http://www.gnu.org/licenses/>.
+//    along with AcetoneISO.  If not, see <http://www.gnu.org/licenses/>.
 #include <QApplication>
 #include "acetoneiso.h"
 #include <QTranslator>
@@ -22,8 +23,8 @@ int main(int argc, char *argv[])
 
 //const char *h = "--help"; 
 QString clImage = argv[1];
-if ( clImage.contains("--help") ) {
-      printf ( "AcetoneISO 2.2.2 Distribuited under GPL v.3.0 \nby Fabrizio Di Marco and Marco Di Antonio 2006-2007-2008 \nusage: \nacetoneiso [$path_to_imagefile_to_mount] --> mounts given image and opens it in default filemanager \nacetoneiso           --> opens AcetoneISO GUI\nacetoneiso --help    --> shows this help\n\n " );
+if ( clImage.contains("--help")  or clImage.contains("-h")) {
+      printf ( "\nAcetoneISO Distributed under GPL v.3.0 \nAuthors:\nMarco Di Antonio 2010\nFabrizio Di Marco and Marco Di Antonio 2006-2007-2008-2009 \nContact: acetoneiso@gmail.com\nWebsite:www.acetoneteam.org\nusage: \nacetoneiso [$path_to_imagefile_to_mount] --> mounts given image and opens it in default filemanager \nacetoneiso           --> opens AcetoneISO GUI\nacetoneiso --help    --> shows this help\n\n" );
     }
 else {
       //printf ( "Mounting %s\n", argv[1] );  

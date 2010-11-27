@@ -1,4 +1,14 @@
 
+Version 2.3
+- added utility to burn ISO/TOC/CUE images to CD-R/RW optical discs
+- added utility to burn ISO images to DVD-+R/RW optical discs (including DL)
+- AcetoneISO can now burn the raw images it generates when creating an image from CD-Audio (toc support)
+- fixed segmentation fault in erase cd/dvd function when no cd/dvd device is found
+- notice user if mounting an UDF ISO image providing him correct linux command to mount the image as root user (tested with M$ Windows7 isos)
+- small gui changes, most important is that the gui window size is not locked anymore to a minimum value
+- updated some i18n translations
+
+
 Version 2.2.2 19/06/2010
 - added support for Lxde(PCManFM) file manager. Patch provided from Andrea Florio.
 - splitting an image in multiple parts no longer uses compression algorithm (Dominik Dera)

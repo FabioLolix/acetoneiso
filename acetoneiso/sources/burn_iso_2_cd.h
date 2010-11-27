@@ -1,5 +1,6 @@
 //This file is part of AcetoneISO. Copyright 2006,2007,2008,2009 Marco Di Antonio and Fabrizio Di Marco (acetoneiso@gmail.com)
-//
+//Copyright 2010/2011 Marco Di Antonio
+
 //    AcetoneISO is free software: you can redistribute it and/or modify
 //    it under the terms of the GNU General Public License as published by
 //    the Free Software Foundation, either version 3 of the License, or
@@ -18,6 +19,7 @@
 #ifndef BURN_ISO2CD_H
 #define BURN_ISO2CD_H
 #include <QFile>
+#include <QUrl>
 #include <Phonon/MediaObject>
 #include <Phonon/AudioOutput>
 #include <QProcess>
@@ -37,12 +39,22 @@ public:
 	bool loaded_success;
 	QTimer *timer;
 	QString disc_real_type;
+	QString imageToBurn;
+	QHash<int, QString> hash_speed;
+	QStringList arraySpeed;
+	int itemRemovedSpeed;
+	QString imageType;
+	QString realSuffix;
+
 	
 private slots:
   void start_erase();
   void device_scan();
   void media_available();
   void combo_changed(int n);
+  void clean_combobox_speed();
+  void select_image();
+  void estimated_time() ;
   void updateEraseDisplay();
   void printOutErase(int, QProcess::ExitStatus);
   void disable_buttons();
@@ -50,8 +62,10 @@ private slots:
   void play_success();
   void play_error();
   
+  
 private:
-QProcess *erase;
+  QProcess *erase;	
+  QProcess *cue2tocP;
   
   
 };
