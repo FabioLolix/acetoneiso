@@ -8,7 +8,7 @@ Author: Nick Andrik <nick.andrik@gmail.com>
 +.\" First parameter, NAME, should be all caps
 +.\" Second parameter, SECTION, should be 1-8, maybe w/ subsection
 +.\" other parameters are allowed: see man(7), man(1)
-+.TH ACETONEISO 1 "July 13, 2010" "AcetoneISO 2.2.2"
++.TH ACETONEISO 1 "November 15, 2010" "AcetoneISO 2.3"
 +.\" Please adjust this date whenever revising the manpage.
 +.\"
 +.\" Some roff macros, for reference:

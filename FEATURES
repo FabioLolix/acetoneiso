@@ -1,6 +1,8 @@
 These are AcetoneISO's Features:
 
 - Mount automatically ISO, MDF, NRG, BIN, NRG without the need to insert admin password! Only single-track images are supported for the moment.
+- burn ISO/TOC/CUE to CD-R/RW optical discs
+- burn ISO images to DVD-+R/RW (including DL)
 - a native utility to blank your CD-RW, DVD-RW and DVD-RW discs
 - A nice display which shows current images mounted and possibility to click on it to quickly reopen mounted image
 - Convert 2 ISO all image types:
@@ -17,11 +19,10 @@ These are AcetoneISO's Features:
 - Rip a PSX cd to *.bin to make it work with epsxe/psx emulators
 - Restore a lost CUE file of *.bin *.img
 - Convert Mac OS *.dmg to a mountable image
-- El-Torito support to create ISO bootable Cd
 - Mount an image in a specified folder from the user
 - Create a database of images to manage big collections
 - Extract the Boot Image file of a CD/DVD or ISO
-- Backup a CD-Audio to a *.bin image
+- Backup a CD-Audio to a *.bin image (can also be burnt once made)
 - Complete localization for English, Italian, French, Spanish, Polish and much more!
 - Quick and simple utility to Rip a DVD to Xvid AVI
 - Quick and simple utility to convert a generic video (avi, mpeg, mov, wmv, asf) to Xvid AVI
