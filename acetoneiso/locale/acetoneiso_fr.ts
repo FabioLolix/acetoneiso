@@ -1615,15 +1615,15 @@ Démontez un lecteur virtuel au préalable !</translation>
         <translation type="obsolete">AcetoneISO2::Enregistrer image fusionnée</translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation>Traitement terminé !</translation>
     </message>
     <message>
-        <source>Operation succesfully finished!</source>
+        <source>Operation successfully finished!</source>
         <translation type="unfinished">Traitement terminé !</translation>
     </message>
     <message>
-        <source>Operation succesfully finished!
+        <source>Operation successfully finished!
 To mount the converted file, open a terminal and run as root:
 modprobe hfsplus
 mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
@@ -1633,7 +1633,7 @@ modprobe hfsplus
 mount -t hfsplus -o loop &lt;converted-image.img&gt; /dossier de votre choix</translation>
     </message>
     <message>
-        <source>Image succesfully merged</source>
+        <source>Image successfully merged</source>
         <translation>Image fusionnée avec succès !</translation>
     </message>
     <message>
@@ -1673,11 +1673,11 @@ Remarque : ce programme ne tourne pas sur les systèmes 64-bit. Pour ces dernier
         <translation>Sélectionner l&apos;image à supprimer</translation>
     </message>
     <message>
-        <source>Open Image to be splitted</source>
+        <source>Open Image to be split</source>
         <translation>Ouvrir l&apos;image à fractionner</translation>
     </message>
     <message>
-        <source>AcetoneISO2::Select Folder where the image will be splitted</source>
+        <source>AcetoneISO2::Select Folder where the image will be split</source>
         <translation type="obsolete">AcetoneISO2::Sélectionner le dossier où l&apos;image sera fractionnée</translation>
     </message>
     <message>
@@ -1803,7 +1803,7 @@ b) Peut-être que le fichier est une image de CD multisession. Essayez de la con
         <translation>Découper</translation>
     </message>
     <message>
-        <source>Merge Splitted Image</source>
+        <source>Merge Split Image</source>
         <translation>Fusionner une image découpée</translation>
     </message>
     <message>
@@ -1892,7 +1892,7 @@ Method 1 generally works, if it doesn&apos;t try Method 2.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Encoding Pass 1 has succesfully finished.
+        <source>Encoding Pass 1 has successfully finished.
 Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2398,7 +2398,7 @@ note: it doesn&apos;t make sense to use this feature with multisector images.</s
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Operation succesfully finished!
+        <source>Operation successfully finished!
 Find the file in </source>
         <translation type="unfinished"></translation>
     </message>
@@ -2920,7 +2920,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation type="unfinished">Traitement terminé !</translation>
     </message>
     <message>
@@ -2982,7 +2982,7 @@ Please insert an empty CD-R/RW disc or blank the CD-RW with the appropriate Acet
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>succesfully found in device.</source>
+        <source>successfully found in device.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -3131,7 +3131,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>succesfully found in device.</source>
+        <source>successfully found in device.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -3140,7 +3140,7 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation type="unfinished">Traitement terminé !</translation>
     </message>
     <message>
@@ -3251,7 +3251,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>CD-RW succesfully found in device.</source>
+        <source>CD-RW successfully found in device.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -3260,7 +3260,7 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation type="unfinished">Traitement terminé !</translation>
     </message>
     <message>
@@ -3337,7 +3337,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation type="unfinished">Traitement terminé !</translation>
     </message>
     <message utf8="true">
@@ -3402,7 +3402,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>succesfully found in device.</source>
+        <source>successfully found in device.</source>
         <translation type="unfinished"></translation>
     </message>
     <message utf8="true">

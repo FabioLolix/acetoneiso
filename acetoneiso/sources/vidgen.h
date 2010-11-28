@@ -143,7 +143,7 @@ void acetoneiso::printOutrip(int, QProcess::ExitStatus)
 	pushButton_6->setEnabled(true);
 int valore_uscita = RIp->exitCode();
 if(valore_uscita == 0) {
-   QMessageBox::information(this, "AcetoneISO",tr("Encoding Pass 1 has succesfully finished.\nPass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video."));
+   QMessageBox::information(this, "AcetoneISO",tr("Encoding Pass 1 has successfully finished.\nPass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video."));
    bool ok;
    int i = QInputDialog::getInteger(this, tr("AcetoneISO::Bitrate"),tr("Please insert Bitrate. Higher bitrate means more quality but will generate a bigger file."), 896, 384, 4096, 128, &ok);
    if (!ok) {
@@ -184,7 +184,7 @@ void acetoneiso::printOutrip2(int, QProcess::ExitStatus)
 	pushButton_6->setEnabled(true);
 int valore_uscita = RIp2->exitCode();
 if(valore_uscita == 0)
-   QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
+   QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
 else
    QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
 }
