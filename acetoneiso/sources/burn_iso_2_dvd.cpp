@@ -324,7 +324,7 @@ dvd_type << "dvd_rw" <<   "dvd_plus_rw" << "dvd_r" << "dvd_plus_r" << "dvd_r_dl"
     discIsNotEmptyAndRWType = "true";
   }
   else {
-    label_info->setText(discotipo + " " + tr("succesfully found in device."));
+    label_info->setText(discotipo + " " + tr("successfully found in device."));
   }
 
 }
@@ -525,7 +525,7 @@ void burniso2dvd::printOutErase(int, QProcess::ExitStatus) {
     if (playcheckbox->isChecked()) {
       play_success();
     }
-    QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
+    QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
     textBrowser->clear();
     QWidget::close ();
   }
