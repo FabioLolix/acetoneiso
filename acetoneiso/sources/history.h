@@ -131,7 +131,7 @@ void acetoneiso::remove_non_images_history(int boot) {
 	      return;
 	    }
 	    else {
-	      QMessageBox::information(this, "AcetoneISO",tr("All images in History fisically exist!"));  
+	      QMessageBox::information(this, "AcetoneISO",tr("All images in History physically exist!"));  
 	 
 	     }
 	  }
@@ -216,7 +216,7 @@ if (!immagine_corrente.exists()) {
   }  
 
 QMessageBox msgBox;
-msgBox.setText(tr("You are about to delete ") + oggetto + (" ") + tr("\nThis will remove it from history and fisically delete it.") + tr("\nAre You sure?"));
+msgBox.setText(tr("You are about to delete ") + oggetto + (" ") + tr("\nThis will remove it from history and physically delete it.") + tr("\nAre You sure?"));
 QPushButton *connectButton = msgBox.addButton(tr("Yes"), QMessageBox::ActionRole);
 QPushButton *connectButton2 = msgBox.addButton(tr("No way!"), QMessageBox::ActionRole);
 msgBox.exec();
@@ -271,13 +271,13 @@ QString tray = fileT.readAll();
     history->clear();
   }
   else {
-   history_remove_nonexistant_images(); 
+   history_remove_nonexistent_images(); 
   }
   
 fileT.close();  
 }
 //gestisce rimozione file inesistenti dalla cronologia. viene chiamato dalla funzione history_autoclean()
-void acetoneiso::history_remove_nonexistant_images() {
+void acetoneiso::history_remove_nonexistent_images() {
 QDir HomeT = QDir::home();
 QFile fileT(HomeT.path() + "/.acetoneiso/acetoneiso_advanced.conf");
 fileT.open(QIODevice::ReadOnly | QIODevice::Text);

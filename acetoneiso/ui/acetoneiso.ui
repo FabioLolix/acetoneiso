@@ -274,7 +274,7 @@ selection-color: rgb(197, 24, 212);</string>
           </item>
           <item>
            <property name="text">
-            <string>Remove non-existant images from History</string>
+            <string>Remove non-existent images from History</string>
            </property>
            <property name="icon">
             <iconset resource="../acetoneiso.qrc">
