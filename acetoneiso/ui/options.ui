@@ -417,7 +417,7 @@ p, li { white-space: pre-wrap; }
         </rect>
        </property>
        <property name="text">
-        <string>Automatically remove non-existant images from History display on restart</string>
+        <string>Automatically remove non-existent images from History display on restart</string>
        </property>
       </widget>
       <widget class="QLabel" name="label_3">
