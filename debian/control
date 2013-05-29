@@ -6,10 +6,10 @@ Build-Depends: cdbs, debhelper (>= 9),
   libqtwebkit-dev,
   libphonon-dev
 Standards-Version: 3.9.4
-Homepage: http://www.acetoneteam.org/
+# Homepage: http://www.acetoneteam.org/
 
 Package: acetoneiso
-Architecture: linux-any
+Architecture: any
 Depends: ${shlibs:Depends}, ${misc:Depends},
   fuseiso,
   fuse,

@@ -396,15 +396,9 @@ p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p align=&quot;justify&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt; font-weight:600;&quot;&gt;AcetoneISO Subversion&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;xx/11/2010&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-            <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
-p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Sans Serif'; font-size:8pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt;&quot;&gt;Вы можете связаться с нами по email:&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;mailto:acetoneiso@gmail.com&quot;&gt;&lt;span style=&quot; font-size:9pt; text-decoration: underline; color:#0000ff;&quot;&gt;acetoneiso@gmail.com&lt;/span&gt;&lt;/a&gt;&lt;span style=&quot; font-size:9pt;&quot;&gt;&lt;br /&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt;&quot;&gt;Официальный вебсайт:&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;http://www.acetoneteam.org/&quot;&gt;&lt;span style=&quot; font-size:9pt; text-decoration: underline; color:#0057ae;&quot;&gt;http://www.acetoneteam.org&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;xx/01/2011&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
@@ -419,6 +413,7 @@ p, li { white-space: pre-wrap; }
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Romanian: Aparaschivei Florin&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Hungarian: Sandor Lisovszki&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;German: Johannes Obermayr&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Spanish: Otniel Watanabe&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt; font-weight:600;&quot;&gt;Special Thanks goes to:&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;All the people that made a donation!&lt;/span&gt;&lt;/p&gt;
@@ -582,11 +577,11 @@ p, li { white-space: pre-wrap; }
         </message>
         <message>
             <source>Loading GUI...</source>
-            <translation type="obsolete">Загрузка GUI...</translation>
+            <translation>Загрузка GUI...</translation>
         </message>
         <message>
             <source>Loading Options...</source>
-            <translation type="obsolete">Загрузка настроек...</translation>
+            <translation>Загрузка настроек...</translation>
         </message>
         <message>
             <source>AcetoneISO2::Save BIN Audio file</source>
@@ -697,23 +692,6 @@ p, li { white-space: pre-wrap; }
             <translation>Введите ID для ISO</translation>
         </message>
         <message>
-            <source>
-            </source>
-            <translation type="unfinished">Project-Id-Version: acetoneiso
-Report-Msgid-Bugs-To: 
-POT-Creation-Date: 2013-01-04 21:55+0300
-PO-Revision-Date: 2013-01-14 22:46+0000
-Last-Translator: Aleksey Kabanov &lt;Unknown&gt;
-Language-Team: LANGUAGE &lt;LL@li.org&gt;
-MIME-Version: 1.0
-Content-Type: text/plain; charset=UTF-8
-Content-Transfer-Encoding: 8bit
-X-Launchpad-Export-Date: 2013-01-15 05:31+0000
-X-Generator: Launchpad (build 16420)
-Language: RU-ru
-</translation>
-        </message>
-        <message>
             <source>no mkisofs found in /usr/bin</source>
             <translation type="obsolete">Не найден mkisofs в /usr/bin</translation>
         </message>
@@ -803,18 +781,18 @@ Unmount some Virtual Drive first!</source>
         </message>
         <message>
             <source>Process Successfully Finished!</source>
-            <translation type="unfinished">Процесс удачно завершен!</translation>
+            <translation>Процесс удачно завершен!</translation>
         </message>
         <message>
             <source>Operation successfully finished!</source>
-            <translation type="unfinished">Операция успешно завершена!</translation>
+            <translation>Операция успешно завершена!</translation>
         </message>
         <message>
             <source>Operation successfully finished!
 To mount the converted file, open a terminal and run as root:
 modprobe hfsplus
 mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
-            <translation type="unfinished">Операция успешно завершена!
+            <translation>Операция успешно завершена!
 Для того, чтобы смонтировать преобразованный файл, откройте
 терминал и запустите от root:
 modprobe hfsplus
@@ -822,7 +800,7 @@ mount -t hfsplus -o loop &lt;файл_образа.img&gt; /требуемый_�
         </message>
         <message>
             <source>Image successfully merged</source>
-            <translation type="unfinished">Образ успешно объединён</translation>
+            <translation>Образ успешно объединён</translation>
         </message>
         <message>
             <source>Select DVD-Movie to Play</source>
@@ -854,11 +832,11 @@ mount -t hfsplus -o loop &lt;файл_образа.img&gt; /требуемый_�
         </message>
         <message>
             <source>Open Image to be split</source>
-            <translation type="unfinished">Открыть образ для разбиения</translation>
+            <translation>Открыть образ для разбиения</translation>
         </message>
         <message>
             <source>AcetoneISO2::Select Folder where the image will be split</source>
-            <translation type="unfinished">AcetoneISO2::Выберите папку куда будет разделен образ</translation>
+            <translation type="obsolete">AcetoneISO2::Выберите папку куда будет разделен образ</translation>
         </message>
         <message>
             <source>AcetoneISO2::Split number</source>
@@ -1032,8 +1010,7 @@ However You can burn it later with cdrdao command from terminal.</source>
         </message>
         <message>
             <source>NOTE: If you want to mount an image in a root folder like /media/cdrom, please launch AcetoneISO2 as root user. </source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">ПРИМЕЧАНИЕ: Если вы хотите подключить образ в корневую папку, к примеру в /media/cdrom, пожалуйста, запустите программу AcetoneISO2 от имени администратора. </translation>
         </message>
         <message>
             <source>Error, could not mount image.
@@ -1047,8 +1024,9 @@ http://acetoneiso2.svn.sourceforge.net/viewvc/*checkout*/acetoneiso2/src/manual/
             <source>Do you want to download Poweriso?
 If you click yes you accept PowerISO's Freeware Licence.
 Remember: if you are running a 64-bit OS, you need libc6-i386 package and maybe others installed.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Вы действительно хотите загрузить Poweriso?
+Если вы щёлкните Да, вы соглашаетесь с условиями лицензии свободного ПО PowerISO.
+Помните: Если вы используете 64-разрядную операционную систему, вам необходимо установить пакет libc6-i386 и возможно дополнительные компоненты.</translation>
         </message>
         <message>
             <source>Please Unmount the movie first</source>
@@ -1105,13 +1083,12 @@ Please note that administrator password is required.</source>
         <message>
             <source>Encoding Pass 1 has successfully finished.
 Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
-            <translation type="unfinished">Первый проход кодирования успешно завершен.
+            <translation>Первый проход кодирования успешно завершен.
 Сейчас будет выполнен второй проход. Выберите битрейт и путь сохранения видео.</translation>
         </message>
         <message>
             <source>AcetoneISO2::Bitrate</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2::Качество</translation>
         </message>
         <message>
             <source>Please insert Bitrate. Higher bitrate means more quality but will generate a bigger file.</source>
@@ -1119,8 +1096,7 @@ Pass 2 will be done now. Please choose the bitrate in the next dialog and then c
         </message>
         <message>
             <source>AcetoneISO2::Save Video file</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2::Сохранить видеофайл</translation>
         </message>
         <message>
             <source>Video (*.avi)</source>
@@ -1326,8 +1302,8 @@ Please see the log file in   </source>
         <message>
             <source>
 If the log file says:&quot;No conversion is needed.&quot; then just rename the image to *.iso to mount, extract or burn it .</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">
+Если файл журнала сообщает: &quot;Преобразование не требуется.&quot;, то тогда просто переименуйте образ на *.iso, чтобы подключить, извлечь или записать его.</translation>
         </message>
         <message>
             <source>You are about to delete </source>
@@ -1468,8 +1444,7 @@ Typical mount points are:
         </message>
         <message>
             <source>Archive Manager</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Диспетчер архивов</translation>
         </message>
         <message>
             <source>Split Image in Volumes</source>
@@ -1537,7 +1512,8 @@ Typical mount points are:
         </message>
         <message>
             <source>AcetoneISO::Insert cd/dvd device</source>
-            <translation type="unfinished">AcetoneISO::Точка монтирования cd/dvd</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source>AcetoneISO::Save BIN Audio file</source>
@@ -1675,7 +1651,8 @@ INDEX 01 00:00:00
         </message>
         <message>
             <source>AcetoneISO::Insert cd/dvd device</source>
-            <translation type="unfinished">AcetoneISO::Точка монтирования cd/dvd</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source>AcetoneISO::Byte Size</source>
@@ -1692,7 +1669,7 @@ INDEX 01 00:00:00
         <message>
             <source>Operation successfully finished!
 Find the file in </source>
-            <translation type="unfinished">Операция успешно завершена!
+            <translation>Операция успешно завершена!
 Найти файл в </translation>
         </message>
         <message>
@@ -2016,11 +1993,11 @@ Clear History?</source>
         </message>
         <message>
             <source>Remove non-existent images from History</source>
-            <translation type="unfinished">Удалить несуществующие образы из истории</translation>
+            <translation type="obsolete">Удалить несуществующие образы из истории</translation>
         </message>
         <message>
             <source>Clear History Display</source>
-            <translation>Очистить историю</translation>
+            <translation type="obsolete">Очистить историю</translation>
         </message>
         <message>
             <source>&amp;Restore</source>
@@ -2060,7 +2037,7 @@ Clear History?</source>
         </message>
         <message>
             <source>All images in History physically exist!</source>
-            <translation type="unfinished">Все образы в истории существуют!</translation>
+            <translation>Все образы в истории существуют!</translation>
         </message>
         <message>
             <source> doesn't exist.
@@ -2071,7 +2048,7 @@ I'll remove it from history display.</source>
         <message>
             <source>
 This will remove it from history and physically delete it.</source>
-            <translation type="unfinished">
+            <translation>
 Это действие удалит его физически и из списка истории .</translation>
         </message>
         <message>
@@ -2107,8 +2084,8 @@ selection-background-color: rgb(147, 255, 151);</translation>
         <message>
             <source>Even though the image is mounted, in the options you specified to not open a file manager.
 If you want to change this behaviour, please open Options and set file manager there.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Даже несмотря на то, что образ подключён, в параметрах вы отключили возможность открытия файлового обозревателя.
+Если вы хотите изменить её, откройте параметры и задайте файловый обозреватель.</translation>
         </message>
         <message>
             <source>open image in file manager</source>
@@ -2240,13 +2217,11 @@ Please install dvd+rw-tools package.</source>
         </message>
         <message>
             <source>Create CD Data</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Создать компакт-диск с данными</translation>
         </message>
         <message>
             <source>Create DVD Data</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Создать DVD-диск с данными</translation>
         </message>
         <message>
             <source>Video (*.avi *.mpg *.mpeg *.wmv *.flv *.mov *.asf *.rm *.mp4)</source>
@@ -2349,6 +2324,117 @@ However You can burn it later with AcetoneISO burning tools!</source>
             <source>Burn ISO/TOC/CUE to CD-R/RW</source>
             <translation>Записать ISO/TOC/CUE на CD-R/RW</translation>
         </message>
+        <message>
+            <source>Clears History</source>
+            <translation>Очищает историю</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Очистить</translation>
+        </message>
+        <message>
+            <source>Removes all non-existent images from History</source>
+            <translation>Удаляет все несуществующие образы из истории</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Удалить</translation>
+        </message>
+        <message>
+            <source>Torrents</source>
+            <translation>Торренты</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Открыть</translation>
+        </message>
+        <message>
+            <source>Progress</source>
+            <translation>Прогресс</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>Размер</translation>
+        </message>
+        <message>
+            <source>Speed</source>
+            <translation>Скорость</translation>
+        </message>
+        <message>
+            <source>ETA</source>
+            <translation>ETA</translation>
+        </message>
+        <message>
+            <source>Seeds</source>
+            <translation>Раздающие</translation>
+        </message>
+        <message>
+            <source>Leechers</source>
+            <translation>Принимающие</translation>
+        </message>
+        <message>
+            <source>Open URL</source>
+            <translation>Открыть URL</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Пауза</translation>
+        </message>
+        <message>
+            <source>Unable to find /usr/bin/aria2c file.
+Please install aria2 package.</source>
+            <translation>Не удалось найти файл /usr/bin/aria2c.
+Установите пакет aria2.</translation>
+        </message>
+        <message>
+            <source>AcetoneISO::Insert Torrent URL</source>
+            <translation>AcetoneISO::Вставьте адресную ссылку торрента</translation>
+        </message>
+        <message>
+            <source>Insert Torrent URL:</source>
+            <translation>Вставить торрент-ссылку:</translation>
+        </message>
+        <message>
+            <source>Open Torrent</source>
+            <translation>Открыть торрент</translation>
+        </message>
+        <message>
+            <source>Torrent (*.torrent)</source>
+            <translation>Торрент (*.torrent)</translation>
+        </message>
+        <message>
+            <source>Error retrieving torrent file name.</source>
+            <translation>Ошибка получения имени файла торрента</translation>
+        </message>
+        <message>
+            <source>Calculating...</source>
+            <translation>Вычисление…</translation>
+        </message>
+        <message>
+            <source> (File Alloc, Please Wait...)</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Имя</translation>
+        </message>
+        <message>
+            <source>AcetoneISO::Error</source>
+            <translation>AcetoneISO::Ошибка</translation>
+        </message>
+        <message>
+            <source>Completed</source>
+            <translation>Выполнено</translation>
+        </message>
+        <message>
+            <source>Click Mount button to mount an image.</source>
+            <translation>Щёлкните кнопку подключения, чтобы подключить образ.</translation>
+        </message>
+        <message>
+            <source>Click Unmount button to unmount:</source>
+            <translation>Щёлкните кнопку отключения, чтобы отключить образ:</translation>
+        </message>
     </context>
     <context>
         <name>burniso2cd</name>
@@ -2382,7 +2468,7 @@ If you think this is a bug please report it.</source>
         </message>
         <message>
             <source>CD-RW successfully found in device.</source>
-            <translation type="unfinished">CD-RW успешно обнаружен в устройстве.</translation>
+            <translation type="obsolete">CD-RW успешно обнаружен в устройстве.</translation>
         </message>
         <message>
             <source>You decided to blank the CD-RW.
@@ -2392,7 +2478,7 @@ Are you sure?</source>
         </message>
         <message>
             <source>Process Successfully Finished!</source>
-            <translation type="unfinished">Процесс успешно завершён!</translation>
+            <translation>Процесс успешно завершён!</translation>
         </message>
         <message>
             <source>Burn ISO to CD-R/RW</source>
@@ -2404,8 +2490,7 @@ Are you sure?</source>
         </message>
         <message>
             <source>This combobox shows all the cdrom CD-RW capable devices found in your system</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Раскрывающийся список отображает все определённые в системе CD-ROM CD-RW совместимые устройства</translation>
         </message>
         <message>
             <source>Speed:</source>
@@ -2417,18 +2502,15 @@ Are you sure?</source>
         </message>
         <message>
             <source>Start blanking your disc</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Запуск стирания диска</translation>
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Начать</translation>
         </message>
         <message>
             <source>This will eject your disc when the blank process ends</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Диск будет извлечён, после завершения процесса стирания диска</translation>
         </message>
         <message>
             <source>Eject the disk after doing the work</source>
@@ -2436,8 +2518,7 @@ Are you sure?</source>
         </message>
         <message>
             <source>Play sound notice at end</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Воспроизводить звуковой сигнал после завершения</translation>
         </message>
         <message>
             <source>Progress:</source>
@@ -2445,8 +2526,7 @@ Are you sure?</source>
         </message>
         <message>
             <source>This display shows the progress of the blanking process</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Показывает ход выполнения процесса стирания</translation>
         </message>
         <message>
             <source>No CD/DVD device found capable of writing to CD-R/RW discs.
@@ -2482,7 +2562,7 @@ Please insert an empty CD-R/RW disc or blank the CD-RW with the appropriate Acet
         </message>
         <message>
             <source>successfully found in device.</source>
-            <translation type="unfinished">успешно обнаружен в устройстве.</translation>
+            <translation>успешно обнаружен в устройстве.</translation>
         </message>
         <message>
             <source>You decided to burn the</source>
@@ -2496,8 +2576,7 @@ Are you sure?</source>
         </message>
         <message>
             <source>Choose writing speed. When putting high values, be sure to have a good optical medium quality.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Выберите скорость записи. При установке высоких значений, убедитесь, что оптический накопитель обладает надлежащими характеристиками.</translation>
         </message>
         <message>
             <source>Click here to browse and choose what image to burn to your optical medium</source>
@@ -2505,8 +2584,7 @@ Are you sure?</source>
         </message>
         <message>
             <source>Start burning your image.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Запуск записи образа.</translation>
         </message>
         <message>
             <source>Does a burning simulation. This means it will not do a real burn and write data on your CD-R/RW disc.</source>
@@ -2599,13 +2677,11 @@ Please install cue2toc package.</source>
         </message>
         <message>
             <source>Selecting this will completely blank your DVD±RW. This is not recommended and may damage your media on if used several times</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Выбрав этот вариант, будет произведена полная очистка вашего DVD±RW. Производить это действие не рекомендуется, так как это может привести к непригодности вашего носителя, после нескольких раз использования</translation>
         </message>
         <message>
             <source>Blank  the entire disk (not recommended)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Полное стирание (не рекомендуется)</translation>
         </message>
         <message>
             <source>Quick Blank</source>
@@ -2613,8 +2689,7 @@ Please install cue2toc package.</source>
         </message>
         <message>
             <source>This will eject your disc when the blank process ends</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">После завершения стирания диск будет извлечён</translation>
         </message>
         <message>
             <source>Eject the disk after doing the work</source>
@@ -2626,13 +2701,11 @@ Please install cue2toc package.</source>
         </message>
         <message>
             <source>This display shows the progress of the blanking process</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Показывает ход выполнения процесса стирания</translation>
         </message>
         <message>
             <source>Play sound notice at end</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Воспроизводить звуковой сигнал после завершения</translation>
         </message>
         <message>
             <source>Device:</source>
@@ -2640,13 +2713,11 @@ Please install cue2toc package.</source>
         </message>
         <message>
             <source>This combobox shows all the DVD±RW capable devices found in your system</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Раскрывающийся список отображает определённые в системе DVD±RW устройства</translation>
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Начать</translation>
         </message>
         <message>
             <source>No CD/DVD device found.
@@ -2671,18 +2742,15 @@ If you think this is a bug please report it.</source>
         </message>
         <message>
             <source>is getting blanked...</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">выполняется стирание...</translation>
         </message>
         <message>
             <source>Insert a DVD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Вставьте DVD</translation>
         </message>
         <message>
             <source>disc.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>диск.</translation>
         </message>
         <message>
             <source>The disc isn't a DVD</source>
@@ -2702,7 +2770,7 @@ If you think this is a bug please report it.</source>
         </message>
         <message>
             <source>successfully found in device.</source>
-            <translation type="unfinished">успешно обнаружен в устройстве.</translation>
+            <translation>успешно обнаружен в устройстве.</translation>
         </message>
         <message>
             <source>You decided to blank the</source>
@@ -2719,17 +2787,18 @@ Are you sure?</source>
 There is no need to format it because you can simply overwrite the media.
 If you really want to blank it, choose Blank the Entire disc in the below window but we highly discourage you from doing so.
 Overwriting the</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">уже отформатирован.
+Нет необходимости форматировать его, так как можно просто перезаписать носитель.
+Если действительно нужно очистить диск, выберите «Полное стирание» в окне ниже, но делать это настоятельно не рекомендуется.
+Перезапись</translation>
         </message>
         <message>
             <source>is the simplest and safest thing to do.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">является простейшим и самым надёжным способом.</translation>
         </message>
         <message>
             <source>Process Successfully Finished!</source>
-            <translation type="unfinished">Процесс успешно завершён!</translation>
+            <translation>Процесс успешно завершён!</translation>
         </message>
         <message>
             <source> that is not Empty. Please put an empty DVD</source>
@@ -2737,8 +2806,7 @@ Overwriting the</source>
         </message>
         <message>
             <source>This combobox shows all the cdrom CD-RW capable devices found in your system</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Раскрывающийся список отображает все определённые в системе CD-ROM CD-RW совместимые устройства</translation>
         </message>
         <message>
             <source>Speed:</source>
@@ -2746,8 +2814,7 @@ Overwriting the</source>
         </message>
         <message>
             <source>Choose writing speed. When putting high values, be sure to have a good optical medium quality.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Выберите скорость записи. При установке высоких значений, убедитесь, что оптический накопитель обладает надлежащими характеристиками.</translation>
         </message>
         <message>
             <source>Click here to browse and choose what image to burn to your optical medium</source>
@@ -2755,8 +2822,7 @@ Overwriting the</source>
         </message>
         <message>
             <source>Start burning your image.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Запуск записи образа.</translation>
         </message>
         <message>
             <source>This combobox shows all the dvd DVD±R/RW capable devices found in your system</source>
@@ -2776,8 +2842,7 @@ Overwriting the</source>
         </message>
         <message>
             <source>Select Image to Burn</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Выберите образ для записи</translation>
         </message>
         <message>
             <source>Image Files (*.iso *.bin *.img)</source>
@@ -2860,7 +2925,7 @@ If you think this is a bug please report it.</source>
         </message>
         <message>
             <source>CD-RW successfully found in device.</source>
-            <translation type="unfinished">CD-RW успешно обнаружен в устройстве.</translation>
+            <translation>CD-RW успешно обнаружен в устройстве.</translation>
         </message>
         <message>
             <source>You decided to blank the CD-RW.
@@ -2870,7 +2935,7 @@ Are you sure?</source>
         </message>
         <message>
             <source>Process Successfully Finished!</source>
-            <translation type="unfinished">Процесс удачно завершен!</translation>
+            <translation>Процесс удачно завершен!</translation>
         </message>
         <message>
             <source>Erase CD</source>
@@ -2882,38 +2947,31 @@ Are you sure?</source>
         </message>
         <message>
             <source>This combobox shows all the cdrom capable devices found in your system</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Раскрывающийся список отображает все определённые в системе CD-ROM устройства</translation>
         </message>
         <message>
             <source>Selecting this will completely blank your CD-RW</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Выбрав это, будет произведения полная очистка CD-RW</translation>
         </message>
         <message>
             <source>Blank  the entire disk</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Полное стирание</translation>
         </message>
         <message>
             <source>This will not delete files but only PMA, TOC and the pregap</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Это не приведёт к удалению файлов, но к PMA, TOC и pregap</translation>
         </message>
         <message>
             <source>Minimally blank the entire disk (PMA, TOC, pregap)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Быстрое стирания диска (PMA, TOC, pregap)</translation>
         </message>
         <message>
             <source>This will eject your disc when the blank process ends</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Диск будет извлечён, после завершения процесса стирания диска</translation>
         </message>
         <message>
             <source>Eject the disk after doing the work</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Извлечь диск после завершения</translation>
         </message>
         <message>
             <source>Progress:</source>
@@ -2921,34 +2979,29 @@ Are you sure?</source>
         </message>
         <message>
             <source>This display shows the progress of the blanking process</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Показывает ход выполнения процесса стирания</translation>
         </message>
         <message>
             <source>Start blanking your disc</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Запуск стирания диска</translation>
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Начать</translation>
         </message>
         <message>
             <source>No CD/DVD device found capable of writing to CD-RW discs.
 If you think this is a bug please report it.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Не найдено устройство CD/DVD, способное записывать на диски CD-RW.
+Если вы считаете, что это ошибка, сообщите нам об этом.</translation>
         </message>
         <message>
             <source>Play sound notice at end</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Воспроизводить звуковой сигнал после завершения</translation>
         </message>
         <message>
             <source>This combobox shows all the cdrom CD-RW capable devices found in your system</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Раскрывающийся список отображает все определённые в системе CD-ROM CD-RW совместимые устройства</translation>
         </message>
     </context>
     <context>
@@ -2966,8 +3019,8 @@ If you think this is a bug please report it.</source>
         <message>
             <source>No CD/DVD device found capable of writing to CD-RW discs.
 If you think this is a bug please report it.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Не найдено устройство CD/DVD, способное записывать на диски CD-RW.
+Если вы считаете, что это ошибка, сообщите нам об этом.</translation>
         </message>
         <message>
             <source>The CD-RW is getting blanked...</source>
@@ -2983,7 +3036,7 @@ If you think this is a bug please report it.</source>
         </message>
         <message>
             <source>CD-RW successfully found in device.</source>
-            <translation type="unfinished">CD-RW успешно обнаружен в устройстве.</translation>
+            <translation type="obsolete">CD-RW успешно обнаружен в устройстве.</translation>
         </message>
         <message>
             <source>You decided to blank the CD-RW.
@@ -2993,7 +3046,7 @@ Are you sure?</source>
         </message>
         <message>
             <source>Process Successfully Finished!</source>
-            <translation type="unfinished">Процесс успешно завершён!</translation>
+            <translation>Процесс успешно завершён!</translation>
         </message>
         <message>
             <source>Erase DVD±RW</source>
@@ -3005,13 +3058,11 @@ Are you sure?</source>
         </message>
         <message>
             <source>This combobox shows all the cdrom capable devices found in your system</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Раскрывающийся список отображает все определённые в системе CD-ROM устройства</translation>
         </message>
         <message>
             <source>Selecting this will completely blank your CD-RW</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Выбрав это, будет произведения полная очистка CD-RW</translation>
         </message>
         <message>
             <source>Blank  the entire disk</source>
@@ -3019,23 +3070,19 @@ Are you sure?</source>
         </message>
         <message>
             <source>This will not delete files but only PMA, TOC and the pregap</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Это не приведёт к удалению файлов, но к PMA, TOC и pregap</translation>
         </message>
         <message>
             <source>Minimally blank the entire disk (PMA, TOC, pregap)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Быстрое стирания диска (PMA, TOC, pregap)</translation>
         </message>
         <message>
             <source>This will eject your disc when the blank process ends</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Диск будет извлечён, после завершения процесса стирания диска</translation>
         </message>
         <message>
             <source>Eject the disk after doing the work</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Извлечь диск после завершения</translation>
         </message>
         <message>
             <source>Progress:</source>
@@ -3043,39 +3090,33 @@ Are you sure?</source>
         </message>
         <message>
             <source>This display shows the progress of the blanking process</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Показывает ход выполнения процесса стирания</translation>
         </message>
         <message>
             <source>Start blanking your disc</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Запуск стирания диска</translation>
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Начать</translation>
         </message>
         <message>
             <source>Play sound notice at end</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Воспроизводить звуковой сигнал после завершения</translation>
         </message>
         <message>
             <source>No CD/DVD device found capable of writing to DVD-RW discs.
 If you think this is a bug please report it.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Не найдено устройство CD/DVD, способное записывать на диски DVD-RW.
+Если вы считаете, что это ошибка, отправьте отчёт о ней.</translation>
         </message>
         <message>
             <source>Insert a DVD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Вставьте DVD</translation>
         </message>
         <message>
             <source>disc.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>диск.</translation>
         </message>
         <message>
             <source>The disc isn't a DVD</source>
@@ -3091,12 +3132,11 @@ If you think this is a bug please report it.</source>
         </message>
         <message>
             <source>successfully found in device.</source>
-            <translation type="unfinished">успешно обнаружен в устройстве.</translation>
+            <translation>успешно обнаружен в устройстве.</translation>
         </message>
         <message>
             <source>This combobox shows all the DVD±RW capable devices found in your system</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Раскрывающийся список отображает определённые в системе DVD±RW устройства</translation>
         </message>
         <message>
             <source>The</source>
@@ -3105,8 +3145,7 @@ If you think this is a bug please report it.</source>
         </message>
         <message>
             <source>is getting blanked...</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>выполняется стирание...</translation>
         </message>
         <message>
             <source>You decided to blank the</source>
@@ -3120,8 +3159,7 @@ Are you sure?</source>
         </message>
         <message>
             <source>Selecting this will completely blank your DVD±RW. This is not recommended and may damage your media on if used several times</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Выбрав этот вариант, будет произведена полная очистка вашего DVD±RW. Производить это действие не рекомендуется, так как это может привести к непригодности вашего носителя, после нескольких раз использования</translation>
         </message>
         <message>
             <source>Blank  the entire disk (not recommended)</source>
@@ -3310,7 +3348,7 @@ Overwriting the</source>
         </message>
         <message>
             <source>Automatically remove non-existent images from History display on restart</source>
-            <translation type="unfinished">Автоматическое удаление несуществующих образов из истории отображения при перезапуске</translation>
+            <translation>Автоматическое удаление несуществующих образов из истории отображения при перезапуске</translation>
         </message>
         <message>
             <source>Lxde</source>

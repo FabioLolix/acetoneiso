@@ -5,8 +5,7 @@
         <name>about</name>
         <message>
             <source>About AcetoneISO2</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">O AcetoneISO2</translation>
         </message>
         <message>
             <source>Authors</source>
@@ -22,18 +21,15 @@
         </message>
         <message>
             <source>ok</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">ok</translation>
         </message>
         <message>
             <source>About AcetoneISO</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>O AcetoneISO</translation>
         </message>
         <message>
             <source>OK</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>OK</translation>
         </message>
         <message>
             <source>Honor &amp;&amp; Glory</source>
@@ -248,7 +244,7 @@ p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p align=&quot;justify&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt; font-weight:600;&quot;&gt;AcetoneISO Subversion&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;xx/11/2010&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;xx/01/2011&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
             <translation type="unfinished">
             </translation>
         </message>
@@ -265,6 +261,7 @@ p, li { white-space: pre-wrap; }
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Romanian: Aparaschivei Florin&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Hungarian: Sandor Lisovszki&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;German: Johannes Obermayr&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Spanish: Otniel Watanabe&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt; font-weight:600;&quot;&gt;Special Thanks goes to:&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;All the people that made a donation!&lt;/span&gt;&lt;/p&gt;
@@ -300,13 +297,11 @@ p, li { white-space: pre-wrap; }
         </message>
         <message>
             <source>unmount</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>odmontuj</translation>
         </message>
         <message>
             <source>database</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>baza danych</translation>
         </message>
         <message>
             <source>Double click to mount image</source>
@@ -358,8 +353,7 @@ p, li { white-space: pre-wrap; }
         </message>
         <message>
             <source>Exit</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Wyjście</translation>
         </message>
         <message>
             <source>Set Database</source>
@@ -431,11 +425,11 @@ p, li { white-space: pre-wrap; }
         </message>
         <message>
             <source>Loading GUI...</source>
-            <translation type="obsolete">Ładuję GUI...</translation>
+            <translation>Ładuję GUI...</translation>
         </message>
         <message>
             <source>Loading Options...</source>
-            <translation type="obsolete">Ładuję opcje...</translation>
+            <translation>Ładuję opcje...</translation>
         </message>
         <message>
             <source>AcetoneISO2::Save BIN Audio file</source>
@@ -546,22 +540,6 @@ p, li { white-space: pre-wrap; }
             <translation>Wprowadź ID do ISO</translation>
         </message>
         <message>
-            <source>
-            </source>
-            <translation type="unfinished">Project-Id-Version: PACKAGE VERSION
-Report-Msgid-Bugs-To: 
-POT-Creation-Date: 2013-01-04 21:55+0300
-PO-Revision-Date: 2013-01-05 21:13+0000
-Last-Translator: Nick Andrik &lt;nick.andrik@gmail.com&gt;
-Language-Team: LANGUAGE &lt;LL@li.org&gt;
-MIME-Version: 1.0
-Content-Type: text/plain; charset=UTF-8
-Content-Transfer-Encoding: 8bit
-X-Launchpad-Export-Date: 2013-01-06 05:28+0000
-X-Generator: Launchpad (build 16393)
-</translation>
-        </message>
-        <message>
             <source>no mkisofs found in /usr/bin</source>
             <translation type="obsolete">nie znaleziono mkisofs w /usr/bin</translation>
         </message>
@@ -651,26 +629,27 @@ Unmount some Virtual Drive first!</source>
         </message>
         <message>
             <source>Process Successfully Finished!</source>
-            <translation>Proces zdárně dokončen!</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source>Operation successfully finished!</source>
-            <translation type="unfinished">Operacja zakończona sukcesem!
-Plik znajdziesz w </translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source>Operation successfully finished!
 To mount the converted file, open a terminal and run as root:
 modprobe hfsplus
 mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
-            <translation type="unfinished">Operacja zakończona pomyślnie!
+            <translation>Operacja zakończona pomyślnie!
 Aby zamontować przekonwertowany plik otwórz terminal i uruchom jako root:
 modprobe hfsplus
 montuj -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</translation>
         </message>
         <message>
             <source>Image successfully merged</source>
-            <translation type="unfinished">Obraz połączony pomyślnie</translation>
+            <translation>Obraz połączony pomyślnie</translation>
         </message>
         <message>
             <source>Select DVD-Movie to Play</source>
@@ -702,11 +681,11 @@ montuj -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</translat
         </message>
         <message>
             <source>Open Image to be split</source>
-            <translation type="unfinished">Otwórz obraz do podziału</translation>
+            <translation>Otwórz obraz do podziału</translation>
         </message>
         <message>
             <source>AcetoneISO2::Select Folder where the image will be split</source>
-            <translation type="unfinished">AcetoneISO2::Wybierz folder, w którym obraz ma być podzielony</translation>
+            <translation type="obsolete">AcetoneISO2::Wybierz folder, w którym obraz ma być podzielony</translation>
         </message>
         <message>
             <source>AcetoneISO2::Split number</source>
@@ -850,8 +829,7 @@ montuj -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</translat
         </message>
         <message>
             <source>Options</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Opcje</translation>
         </message>
         <message>
             <source>Image Files (*.iso *.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d *.dmg)</source>
@@ -954,7 +932,7 @@ Sprawdź czy wymagane jest hasło administratora.</translation>
         <message>
             <source>Encoding Pass 1 has successfully finished.
 Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
-            <translation type="unfinished">Kodowanie jednoprzebiegowe zakończone.
+            <translation>Kodowanie jednoprzebiegowe zakończone.
 Drugi przebieg zaraz zostanie wykonany. W następnym dialogu wybierz bitrate i miejsce zapisania pliku.</translation>
         </message>
         <message>
@@ -1281,8 +1259,7 @@ Typowy punkt montowania to:
         </message>
         <message>
             <source>AcetoneISO</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO</translation>
         </message>
         <message>
             <source>Real time updates from the net</source>
@@ -1291,8 +1268,7 @@ Typowy punkt montowania to:
         </message>
         <message>
             <source>http://www.acetoneteam.org/clients.html</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>http://www.acetoneteam.org/clients.html</translation>
         </message>
         <message>
             <source>Double click an image to open in file manager</source>
@@ -1323,16 +1299,15 @@ Typowy punkt montowania to:
         </message>
         <message>
             <source>Archive Manager</source>
-            <translation type="obsolete">Menadżer archiwów</translation>
+            <translation type="obsolete">Menedżer archiwów</translation>
         </message>
         <message>
             <source>Split Image in Volumes</source>
-            <translation>Podziel obraz na woliminy</translation>
+            <translation>Podziel obraz na woluminy</translation>
         </message>
         <message>
             <source>search:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>szukaj:</translation>
         </message>
         <message>
             <source>type a letter/s to filter the search</source>
@@ -1397,7 +1372,8 @@ Typowy punkt montowania to:
         </message>
         <message>
             <source>AcetoneISO::Insert cd/dvd device</source>
-            <translation type="unfinished">AcetoneISO::Wprowadź punkt montowania cd/dvd</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source>AcetoneISO::Save BIN Audio file</source>
@@ -1532,7 +1508,8 @@ note: it doesn't make sense to use this feature with multisector images.</source
         </message>
         <message>
             <source>AcetoneISO::Insert cd/dvd device</source>
-            <translation type="unfinished">AcetoneISO::Wprowadź punkt montowania cd/dvd</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source>AcetoneISO::Byte Size</source>
@@ -1549,7 +1526,7 @@ note: it doesn't make sense to use this feature with multisector images.</source
         <message>
             <source>Operation successfully finished!
 Find the file in </source>
-            <translation type="unfinished">Operacja zakończona sukcesem!
+            <translation>Operacja zakończona sukcesem!
 Plik znajdziesz w </translation>
         </message>
         <message>
@@ -1707,8 +1684,7 @@ Czy chcesz mimo to kontynuować?</translation>
         </message>
         <message>
             <source>Video (*.avi *.mpg *.mpeg *.wmv *.flv *.mov *.asf *.rm)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Wideo (*.avi *.mpg *.mpeg *.wmv *.flv *.mov *.asf *.rm)</translation>
         </message>
         <message>
             <source>AcetoneISO::Save WAV</source>
@@ -1736,8 +1712,7 @@ Czy chcesz mimo to kontynuować?</translation>
         </message>
         <message>
             <source>delete</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>usuń</translation>
         </message>
         <message>
             <source>extract</source>
@@ -1829,13 +1804,11 @@ Are you sure?</source>
         </message>
         <message>
             <source>Delete Image</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Usuń obraz</translation>
         </message>
         <message>
             <source>Refresh</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Odśwież</translation>
         </message>
         <message>
             <source>Rip CD-Audio to WAV</source>
@@ -1879,12 +1852,12 @@ Clear History?</source>
         </message>
         <message>
             <source>History:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Historia:</translation>
         </message>
         <message>
             <source>Remove non-existent images from History</source>
-            <translation>Odstranit neexistující Image z Historie</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source>Clear History Display</source>
@@ -1938,7 +1911,8 @@ Clear History?</source>
         </message>
         <message>
             <source>All images in History physically exist!</source>
-            <translation>Všechny Image v Historii fyzicky existují!</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source> doesn't exist.
@@ -1949,8 +1923,8 @@ I'll remove it from history display.</source>
         <message>
             <source>
 This will remove it from history and physically delete it.</source>
-            <translation>
-Toto odstraní z Historie i fyzicky z disku.</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source>background-color: rgb(250, 248, 255);
@@ -2260,6 +2234,142 @@ However You can burn it later with AcetoneISO burning tools!</source>
             <translation type="unfinished">
             </translation>
         </message>
+        <message>
+            <source>Clears History</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Removes all non-existent images from History</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Torrents</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Progress</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Speed</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>ETA</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Seeds</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Leechers</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Open URL</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Unable to find /usr/bin/aria2c file.
+Please install aria2 package.</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>AcetoneISO::Insert Torrent URL</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Insert Torrent URL:</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Open Torrent</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Torrent (*.torrent)</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Error retrieving torrent file name.</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Calculating...</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source> (File Alloc, Please Wait...)</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>AcetoneISO::Error</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Completed</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Click Mount button to mount an image.</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Click Unmount button to unmount:</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
     </context>
     <context>
         <name>burniso2cd</name>
@@ -2297,7 +2407,8 @@ If you think this is a bug please report it.</source>
         </message>
         <message>
             <source>CD-RW successfully found in device.</source>
-            <translation type="obsolete">CD-RW nalezeno v jednotce.</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source>You decided to blank the CD-RW.
@@ -2307,7 +2418,8 @@ Are you sure?</source>
         </message>
         <message>
             <source>Process Successfully Finished!</source>
-            <translation>Proces zdárně dokončen!</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source>Burn ISO to CD-R/RW</source>
@@ -2408,7 +2520,8 @@ Please insert an empty CD-R/RW disc or blank the CD-RW with the appropriate Acet
         </message>
         <message>
             <source>successfully found in device.</source>
-            <translation>nalezeno v jednotce.</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source>You decided to burn the</source>
@@ -2656,7 +2769,8 @@ If you think this is a bug please report it.</source>
         </message>
         <message>
             <source>successfully found in device.</source>
-            <translation>nalezeno v jednotce.</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source>You decided to blank the</source>
@@ -2684,7 +2798,8 @@ Overwriting the</source>
         </message>
         <message>
             <source>Process Successfully Finished!</source>
-            <translation>Proces zdárně dokončen!</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source> that is not Empty. Please put an empty DVD</source>
@@ -2835,7 +2950,8 @@ If you think this is a bug please report it.</source>
         </message>
         <message>
             <source>CD-RW successfully found in device.</source>
-            <translation>CD-RW nalezeno v jednotce.</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source>You decided to blank the CD-RW.
@@ -2845,7 +2961,8 @@ Are you sure?</source>
         </message>
         <message>
             <source>Process Successfully Finished!</source>
-            <translation>Proces zdárně dokončen!</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source>Erase CD</source>
@@ -2965,7 +3082,8 @@ If you think this is a bug please report it.</source>
         </message>
         <message>
             <source>CD-RW successfully found in device.</source>
-            <translation type="obsolete">CD-RW nalezeno v jednotce.</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source>You decided to blank the CD-RW.
@@ -2975,7 +3093,8 @@ Are you sure?</source>
         </message>
         <message>
             <source>Process Successfully Finished!</source>
-            <translation>Proces zdárně dokončen!</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source>Erase DVD±RW</source>
@@ -3080,7 +3199,8 @@ If you think this is a bug please report it.</source>
         </message>
         <message>
             <source>successfully found in device.</source>
-            <translation>nalezeno v jednotce.</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source>This combobox shows all the DVD±RW capable devices found in your system</source>
@@ -3331,7 +3451,8 @@ Overwriting the</source>
         </message>
         <message>
             <source>Automatically remove non-existent images from History display on restart</source>
-            <translation>Automaticky odstranit neexistující Image z Historie při restartu</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source>Lxde</source>

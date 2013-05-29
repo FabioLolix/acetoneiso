@@ -1,0 +1,25 @@
+
+CONVERT:
+- converting images must use iat,daa2iso,uif2iso and bchunk instead of poweriso.
+use poweriso only if the previous couldn't be found
+
+
+BURN:
+- crash occurs when cd/dvd inserted in device and OS still has to read/identify it and you open the burn ui in the mean time
+
+
+TORRENT:
+- display threading qprocess FATTO
+- chiudere qprocess hash alla chiusura con X FATTO
+- prendere nome corretto vero del torrent via api call FATTO
+- al riavvio riprendere i download FATTO
+- gestire download URL torrent
+- aggiungere supporto pausa/cancella
+- opzione proxy
+
+
+
+
+- Native File Manager
+- burn cd/dvd dati
+- create/burn cd audio from wav/ogg/mp3 etc.

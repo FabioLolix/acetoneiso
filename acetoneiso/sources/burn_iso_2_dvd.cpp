@@ -24,8 +24,6 @@
 #include <fcntl.h>
 #include <iostream>
 #include <QDebug>
-#include <Phonon/MediaObject>
-#include <Phonon/AudioOutput>
 #include "burn_iso_2_dvd.h"
 
 
@@ -522,17 +520,11 @@ void burniso2dvd::printOutErase(int, QProcess::ExitStatus) {
 
   int valore_uscita = erase->exitCode();
   if(valore_uscita == 0) {
-    if (playcheckbox->isChecked()) {
-      play_success();
-    }
     QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
     textBrowser->clear();
     QWidget::close ();
   }
   else {
-    if (playcheckbox->isChecked()) {
-      play_error();
-    }
     QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
   }
   
@@ -542,7 +534,6 @@ void burniso2dvd::printOutErase(int, QProcess::ExitStatus) {
 void burniso2dvd::enable_buttons() { 
   start->setEnabled(true);
   devices_combo->setEnabled(true);
-  playcheckbox->setEnabled(true);
   combo_speed->setEnabled(true);
   push_select_image->setEnabled(true);
 }
@@ -550,13 +541,13 @@ void burniso2dvd::enable_buttons() {
 void burniso2dvd::disable_buttons() {
   start->setEnabled(false);
   devices_combo->setEnabled(false);
-  playcheckbox->setEnabled(false);
   combo_speed->setEnabled(false);
   push_select_image->setEnabled(false);
 }
 
 
 void burniso2dvd::play_success() {
+  /*
   Phonon::MediaObject *mediaObject;	
   Phonon::AudioOutput *audioOutput; 
   Phonon::Path path;
@@ -566,9 +557,12 @@ void burniso2dvd::play_success() {
   QString file(":/audio/success.ogg");
   mediaObject->setCurrentSource(Phonon::MediaSource(file));
 mediaObject->play();
+
+  */
 }
 
 void burniso2dvd::play_error() {
+  /*
   Phonon::MediaObject *mediaObject;	
   Phonon::AudioOutput *audioOutput; 
   Phonon::Path path;
@@ -578,6 +572,7 @@ void burniso2dvd::play_error() {
   QString file(":/audio/error.ogg");
   mediaObject->setCurrentSource(Phonon::MediaSource(file));
   mediaObject->play();
+  */
 }
 
 

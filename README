@@ -5,11 +5,8 @@
 
 AcetoneISO is a CD/DVD image manipulator for GNU/Linux.
 
-- the official website is:
-http://www.acetoneteam.org
-
 Released under the GNU GPL3 License,
-this software is brought to you from Fabrizio Di Marco and Marco Di Antonio.
+This software is brought to you from | read AUTHORS file |
 
 
 
@@ -65,9 +62,6 @@ x) if you want to uninstall AcetoneISO,
 
 
 #############################  QUICK NOTES  ###########################################
-
-- there are serious issues if you install fuseiso < 2007xxx version.
-  be sure to have the latest one installed.
 
 - AcetoneISO uses poweriso binary file to convert and extract images.
   It is not shipped with our software and will be downloaded when needed from www.poweriso.com .

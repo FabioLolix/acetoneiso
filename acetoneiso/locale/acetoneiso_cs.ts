@@ -267,7 +267,7 @@ p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p align=&quot;justify&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt; font-weight:600;&quot;&gt;AcetoneISO Subversion&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;xx/11/2010&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;xx/01/2011&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
             <translation type="unfinished">
             </translation>
         </message>
@@ -284,6 +284,7 @@ p, li { white-space: pre-wrap; }
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Romanian: Aparaschivei Florin&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Hungarian: Sandor Lisovszki&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;German: Johannes Obermayr&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Spanish: Otniel Watanabe&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt; font-weight:600;&quot;&gt;Special Thanks goes to:&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;All the people that made a donation!&lt;/span&gt;&lt;/p&gt;
@@ -295,32 +296,8 @@ p, li { white-space: pre-wrap; }
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;And finally... a big thanks goes to You for using our software!&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Thanks to all of You,&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt; font-weight:600;&quot;&gt;The AcetoneISO Team&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-            <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
-p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'DejaVu Sans'; font-size:8pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Translators:&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Italian: Original Authors&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Czech: Hanz&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Russian: Arseniy Muravyev&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Polish: Jarek&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Romanian: Aparaschivei Florin&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Hungarian: Sandor Lisovszki&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;German: Johannes Obermayr&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Special Thanks goes to:&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;All the people that made a donation!&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;All package mantainers.&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;All the people that submitted bug-reports and in some cases suggested even solutions to fix them.&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Irc #qt channel on irc.freenode.net for all their help on C++ and Qt4&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Trolltech for releasing such a wonderful framework, Qt4!&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;All the open source tools AcetoneISO uses, this includes: fuseiso, mencoder, mplayer, mencoder, dd, cdrdao, wodim, growisofs, youtube-dl, 7z, ffmpeg, gnupg, dvd+r-format and more!&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;To Poweriso, because even if they released a proprietary version of their software, it's free to use, works good and is feature-rich (too bad x86 only).&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Alcohol 120% software :) Yes, they inspired AcetoneISO's name :p&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;And finally... a big thanks goes to You for using our software! It's for people like you that we find the strength to continue working on AcetoneISO.&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Thanks to all of You,&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;The AcetoneISO Team&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
     </context>
     <context>
@@ -471,11 +448,11 @@ p, li { white-space: pre-wrap; }
         </message>
         <message>
             <source>Loading GUI...</source>
-            <translation type="obsolete">Nahrávám GUI...</translation>
+            <translation>Nahrávám GUI...</translation>
         </message>
         <message>
             <source>Loading Options...</source>
-            <translation type="obsolete">Nahrávám nastavení...</translation>
+            <translation>Nahrávám nastavení...</translation>
         </message>
         <message>
             <source>AcetoneISO2::Save BIN Audio file</source>
@@ -586,22 +563,6 @@ p, li { white-space: pre-wrap; }
             <translation>Prosím zadejte ID pro ISO</translation>
         </message>
         <message>
-            <source>
-            </source>
-            <translation type="unfinished">Project-Id-Version: PACKAGE VERSION
-Report-Msgid-Bugs-To: 
-POT-Creation-Date: 2013-01-04 21:55+0300
-PO-Revision-Date: 2013-01-05 21:12+0000
-Last-Translator: Nick Andrik &lt;nick.andrik@gmail.com&gt;
-Language-Team: LANGUAGE &lt;LL@li.org&gt;
-MIME-Version: 1.0
-Content-Type: text/plain; charset=UTF-8
-Content-Transfer-Encoding: 8bit
-X-Launchpad-Export-Date: 2013-01-06 05:28+0000
-X-Generator: Launchpad (build 16393)
-</translation>
-        </message>
-        <message>
             <source>no mkisofs found in /usr/bin</source>
             <translation type="obsolete">mkisofs nenalezen v /usr/bin</translation>
         </message>
@@ -691,25 +652,25 @@ Odpojte některou Virtuální mechaniku!</translation>
         </message>
         <message>
             <source>Process Successfully Finished!</source>
-            <translation type="unfinished">Proces zdárně dokončen!</translation>
+            <translation>Proces zdárně dokončen!</translation>
         </message>
         <message>
             <source>Operation successfully finished!</source>
-            <translation type="unfinished">Operace zdárně dokončena!</translation>
+            <translation>Operace zdárně dokončena!</translation>
         </message>
         <message>
             <source>Operation successfully finished!
 To mount the converted file, open a terminal and run as root:
 modprobe hfsplus
 mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
-            <translation type="unfinished">Operace zdárně dokončena!
+            <translation>Operace zdárně dokončena!
 Pro připojení převedeného souboru, spusťte terminál pod root:
 modprobe hfsplus
 mount -t hfsplus -o loop &lt;prevedeny_soubor.img&gt; /adresar_kam_pripojit</translation>
         </message>
         <message>
             <source>Image successfully merged</source>
-            <translation type="unfinished">Image zdárně spojen</translation>
+            <translation>Image zdárně spojen</translation>
         </message>
         <message>
             <source>Select DVD-Movie to Play</source>
@@ -741,11 +702,11 @@ mount -t hfsplus -o loop &lt;prevedeny_soubor.img&gt; /adresar_kam_pripojit</tra
         </message>
         <message>
             <source>Open Image to be split</source>
-            <translation type="unfinished">Otevřít Image pro rozdělení</translation>
+            <translation>Otevřít Image pro rozdělení</translation>
         </message>
         <message>
             <source>AcetoneISO2::Select Folder where the image will be split</source>
-            <translation type="unfinished">AcetoneISO::Určete kam rozdělit Image</translation>
+            <translation type="obsolete">AcetoneISO::Určete kam rozdělit Image</translation>
         </message>
         <message>
             <source>AcetoneISO2::Split number</source>
@@ -992,7 +953,7 @@ Upozorňujeme, že je vyžadováno heslo správce.</translation>
         <message>
             <source>Encoding Pass 1 has successfully finished.
 Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
-            <translation type="unfinished">Kódování Pass 1 dokončeno.
+            <translation>Kódování Pass 1 dokončeno.
 Pass 2 bude následně dokončeno. Vybete datový tok videa a poté kam uložit video.</translation>
         </message>
         <message>
@@ -1423,7 +1384,7 @@ Typické přípojné body jsou:
         </message>
         <message>
             <source>AcetoneISO::Insert cd/dvd device</source>
-            <translation type="unfinished">AcetoneISO::Vložte CD/DVD</translation>
+            <translation>AcetoneISO::Vložte CD/DVD</translation>
         </message>
         <message>
             <source>AcetoneISO::Save BIN Audio file</source>
@@ -1561,7 +1522,7 @@ Poznámka: nemá smysl používat tuto funkci na multisector Image.</translation
         </message>
         <message>
             <source>AcetoneISO::Insert cd/dvd device</source>
-            <translation type="unfinished">AcetoneISO::Vložte CD/DVD</translation>
+            <translation>AcetoneISO::Vložte CD/DVD</translation>
         </message>
         <message>
             <source>AcetoneISO::Byte Size</source>
@@ -1578,7 +1539,7 @@ Poznámka: nemá smysl používat tuto funkci na multisector Image.</translation
         <message>
             <source>Operation successfully finished!
 Find the file in </source>
-            <translation type="unfinished">Operace zdárně dokončena!
+            <translation>Operace zdárně dokončena!
 Soubor naleznete v </translation>
         </message>
         <message>
@@ -1906,11 +1867,11 @@ Smazat Historii?</translation>
         </message>
         <message>
             <source>Remove non-existent images from History</source>
-            <translation type="unfinished">Odstranit neexistující Image z Historie</translation>
+            <translation type="obsolete">Odstranit neexistující Image z Historie</translation>
         </message>
         <message>
             <source>Clear History Display</source>
-            <translation>Smazat Historii</translation>
+            <translation type="obsolete">Smazat Historii</translation>
         </message>
         <message>
             <source>&amp;Restore</source>
@@ -1951,7 +1912,7 @@ Smazat Historii?</translation>
         </message>
         <message>
             <source>All images in History physically exist!</source>
-            <translation type="unfinished">Všechny Image v Historii fyzicky existují!</translation>
+            <translation>Všechny Image v Historii fyzicky existují!</translation>
         </message>
         <message>
             <source> doesn't exist.
@@ -1962,7 +1923,7 @@ Bude odstraněn z historie.</translation>
         <message>
             <source>
 This will remove it from history and physically delete it.</source>
-            <translation type="unfinished">
+            <translation>
 Toto odstraní z Historie i fyzicky z disku.</translation>
         </message>
         <message>
@@ -2244,6 +2205,124 @@ Nicméně je můžete později vypálit pomocí AcetoneISO!</translation>
             <source>Burn ISO/TOC/CUE to CD-R/RW</source>
             <translation>Vypálit ISO/TOC/CUE na CD-R/RW</translation>
         </message>
+        <message>
+            <source>Clears History</source>
+            <translation>Smazat Historii</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Smazat</translation>
+        </message>
+        <message>
+            <source>Removes all non-existent images from History</source>
+            <translation>Odstranit všechny neexistující Image z Historie</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Vymazat</translation>
+        </message>
+        <message>
+            <source>Torrents</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Otevřít</translation>
+        </message>
+        <message>
+            <source>Progress</source>
+            <translation>Průběh</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>Velikost</translation>
+        </message>
+        <message>
+            <source>Speed</source>
+            <translation>Rychlost</translation>
+        </message>
+        <message>
+            <source>ETA</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Seeds</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Leechers</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Open URL</source>
+            <translation>Otevřít URL</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Unable to find /usr/bin/aria2c file.
+Please install aria2 package.</source>
+            <translation>Nelze nalézt /usr/bin/aria2c.
+Prosím nainstalujte balíček aria2.</translation>
+        </message>
+        <message>
+            <source>AcetoneISO::Insert Torrent URL</source>
+            <translation>AcetoneISO::Zadejte Torrent URL</translation>
+        </message>
+        <message>
+            <source>Insert Torrent URL:</source>
+            <translation>Zadejte Torrent URL:</translation>
+        </message>
+        <message>
+            <source>Open Torrent</source>
+            <translation>Otevřít Torrent</translation>
+        </message>
+        <message>
+            <source>Torrent (*.torrent)</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Error retrieving torrent file name.</source>
+            <translation>Chyba při načítání jména souboru torrentu.</translation>
+        </message>
+        <message>
+            <source>Calculating...</source>
+            <translation>Počítání...</translation>
+        </message>
+        <message>
+            <source> (File Alloc, Please Wait...)</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Jméno</translation>
+        </message>
+        <message>
+            <source>AcetoneISO::Error</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Completed</source>
+            <translation>Hotovo</translation>
+        </message>
+        <message>
+            <source>Click Mount button to mount an image.</source>
+            <translation>Klikněte na tlačítko ''Připojit'' pro připojení Image.</translation>
+        </message>
+        <message>
+            <source>Click Unmount button to unmount:</source>
+            <translation>Klikněte na tlačítko ''Odpojit'' pro odpojení Image:</translation>
+        </message>
     </context>
     <context>
         <name>burniso2cd</name>
@@ -2277,7 +2356,7 @@ Pokud si myslíte, že je to bug, nahlašte jej.</translation>
         </message>
         <message>
             <source>CD-RW successfully found in device.</source>
-            <translation type="unfinished">CD-RW nalezeno v jednotce.</translation>
+            <translation type="obsolete">CD-RW nalezeno v jednotce.</translation>
         </message>
         <message>
             <source>You decided to blank the CD-RW.
@@ -2287,7 +2366,7 @@ Jste si jisti?</translation>
         </message>
         <message>
             <source>Process Successfully Finished!</source>
-            <translation type="unfinished">Proces zdárně dokončen!</translation>
+            <translation>Proces zdárně dokončen!</translation>
         </message>
         <message>
             <source>Burn ISO to CD-R/RW</source>
@@ -2327,7 +2406,7 @@ Jste si jisti?</translation>
         </message>
         <message>
             <source>Play sound notice at end</source>
-            <translation>Při ukončení přehrát zvukové upozornění</translation>
+            <translation type="obsolete">Při ukončení přehrát zvukové upozornění</translation>
         </message>
         <message>
             <source>Progress:</source>
@@ -2371,7 +2450,7 @@ Prosím vložte prázdný CD-R/RW disk nebo jej vymažte pomocí AcetoneISO.</tr
         </message>
         <message>
             <source>successfully found in device.</source>
-            <translation type="unfinished">nalezeno v jednotce.</translation>
+            <translation>nalezeno v jednotce.</translation>
         </message>
         <message>
             <source>You decided to burn the</source>
@@ -2514,7 +2593,7 @@ Prosím nainstalujte cue2toc.</translation>
         </message>
         <message>
             <source>Play sound notice at end</source>
-            <translation>Při ukončení přehrát zvukové upozornění</translation>
+            <translation type="obsolete">Při ukončení přehrát zvukové upozornění</translation>
         </message>
         <message>
             <source>Device:</source>
@@ -2579,7 +2658,7 @@ Pokud si myslíte, že je to bug, nahlašte jej.</translation>
         </message>
         <message>
             <source>successfully found in device.</source>
-            <translation type="unfinished">nalezeno v jednotce.</translation>
+            <translation>nalezeno v jednotce.</translation>
         </message>
         <message>
             <source>You decided to blank the</source>
@@ -2607,7 +2686,7 @@ Přepisování</translation>
         </message>
         <message>
             <source>Process Successfully Finished!</source>
-            <translation type="unfinished">Proces zdárně dokončen!</translation>
+            <translation>Proces zdárně dokončen!</translation>
         </message>
         <message>
             <source> that is not Empty. Please put an empty DVD</source>
@@ -2734,7 +2813,7 @@ Pokud si myslíte, že je to bug, nahlašte jej.</translation>
         </message>
         <message>
             <source>CD-RW successfully found in device.</source>
-            <translation type="unfinished">CD-RW nalezeno v jednotce.</translation>
+            <translation>CD-RW nalezeno v jednotce.</translation>
         </message>
         <message>
             <source>You decided to blank the CD-RW.
@@ -2744,7 +2823,7 @@ Jste si jisti?</translation>
         </message>
         <message>
             <source>Process Successfully Finished!</source>
-            <translation type="unfinished">Proces zdárně dokončen!</translation>
+            <translation>Proces zdárně dokončen!</translation>
         </message>
         <message>
             <source>Erase CD</source>
@@ -2807,7 +2886,7 @@ Pokud si myslíte, že je to bug, nahlašte jej.</translation>
         </message>
         <message>
             <source>Play sound notice at end</source>
-            <translation>Při ukončení přehrát zvukové upozornění</translation>
+            <translation type="obsolete">Při ukončení přehrát zvukové upozornění</translation>
         </message>
         <message>
             <source>This combobox shows all the cdrom CD-RW capable devices found in your system</source>
@@ -2846,7 +2925,7 @@ Pokud si myslíte, že je to bug, nahlašte jej.</translation>
         </message>
         <message>
             <source>CD-RW successfully found in device.</source>
-            <translation type="unfinished">CD-RW nalezeno v jednotce.</translation>
+            <translation type="obsolete">CD-RW nalezeno v jednotce.</translation>
         </message>
         <message>
             <source>You decided to blank the CD-RW.
@@ -2856,7 +2935,7 @@ Jste si jistý?</translation>
         </message>
         <message>
             <source>Process Successfully Finished!</source>
-            <translation type="unfinished">Proces zdárně dokončen!</translation>
+            <translation>Proces zdárně dokončen!</translation>
         </message>
         <message>
             <source>Erase DVD±RW</source>
@@ -2912,7 +2991,7 @@ Jste si jistý?</translation>
         </message>
         <message>
             <source>Play sound notice at end</source>
-            <translation>Při ukončení přehrát zvukové upozornění</translation>
+            <translation type="obsolete">Při ukončení přehrát zvukové upozornění</translation>
         </message>
         <message>
             <source>No CD/DVD device found capable of writing to DVD-RW discs.
@@ -2942,7 +3021,7 @@ Pokud si myslíte, že je to bug, nahlašte jej.</translation>
         </message>
         <message>
             <source>successfully found in device.</source>
-            <translation type="unfinished">nalezeno v jednotce.</translation>
+            <translation>nalezeno v jednotce.</translation>
         </message>
         <message>
             <source>This combobox shows all the DVD±RW capable devices found in your system</source>
@@ -3159,7 +3238,7 @@ Přepisování</translation>
         </message>
         <message>
             <source>Automatically remove non-existent images from History display on restart</source>
-            <translation type="unfinished">Automaticky odstranit neexistující Image z Historie při restartu</translation>
+            <translation>Automaticky odstranit neexistující Image z Historie při restartu</translation>
         </message>
         <message>
             <source>Lxde</source>

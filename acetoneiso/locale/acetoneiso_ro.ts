@@ -9,7 +9,7 @@
         </message>
         <message>
             <source>Authors</source>
-            <translation>Autorii</translation>
+            <translation>Autori</translation>
         </message>
         <message>
             <source>Contacts</source>
@@ -17,7 +17,7 @@
         </message>
         <message>
             <source>License</source>
-            <translation>Licenta</translation>
+            <translation>Licență</translation>
         </message>
         <message>
             <source>ok</source>
@@ -62,8 +62,32 @@ p, li { white-space: pre-wrap; }
 &lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Thanks to all of You,&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;The AcetoneISO Team&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'DejaVu Sans'; font-size:8pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Traducători:&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Italiană: Primii autori&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Cehă: Hanz&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Rusă: Arseniy Muravyev&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Poloneză: Jarek&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Română: Aparaschivei Florin, Pavăl Vlad Paul&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Maghiară: Sandor Lisovszki&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Germană: Johannes Obermayr&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Mulțumiri speciale:&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Tuturor celor care au donat!&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Celor care întrețin pachetele de programe.&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Celor care au semnalat și câteodată au și reparat erori în funcționarea programului.&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Canalului Irc #qt de pe irc.freenode.net pentru ajutorul acordat în C++ și Qt4&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Trolltech pentru că a creat minuăția care este Qt4!&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Tuturor utilitarelor cu sursă deschisă pe care le folosește AcetoneISO, printre care: fuseiso, mencoder, mplayer, mencoder, dd, cdrdao, wodim, growisofs, youtube-dl, 7z, ffmpeg, gnupg, dvd+r-și multe altele!&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt; Poweriso, pentru că programul lor, deși proprietar, este gratuit, bun și cu multe funcții (păcat că este doar  x86 ).&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Alcohol 120%  :) Da, de aici ne-am inspirat în alegerea numelui AcetoneISO :p&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Și vouă, tuturor celor care utilizați AcetoneISO! datorită vouă găsim puterea de a merge mai departe!&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Mulțumim vouă tuturor,&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Echipa AcetoneISO&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
         </message>
         <message>
             <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
@@ -379,8 +403,15 @@ p, li { white-space: pre-wrap; }
 &lt;p align=&quot;justify&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:10pt; font-style:italic;&quot;&gt;&lt;/p&gt;
 &lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Previous 2006-2009:&lt;/span&gt;&lt;span style=&quot; font-size:10pt; font-style:italic;&quot;&gt;&lt;br /&gt;Fabrizio Di Marco&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt; font-style:italic;&quot;&gt;Marco Di Antonio&lt;/span&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt; &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt; Utilitarul pentru lucrul cu imagini  cd/dvd pentru Linux&lt;br /&gt;este creat de:&lt;br /&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Current: &lt;/span&gt;&lt;span style=&quot; font-size:10pt; font-style:italic;&quot;&gt;Marco Di Antonio&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;justify&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:10pt; font-style:italic;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Între 2006-2009:&lt;/span&gt;&lt;span style=&quot; font-size:10pt; font-style:italic;&quot;&gt;&lt;br /&gt;Fabrizio Di Marco&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt; font-style:italic;&quot;&gt;Marco Di Antonio&lt;/span&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt; &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
         </message>
         <message>
             <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
@@ -389,15 +420,14 @@ p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p align=&quot;justify&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt; font-weight:600;&quot;&gt;AcetoneISO Subversion&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;xx/11/2010&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-            <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;xx/01/2011&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+            <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Sans Serif'; font-size:8pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt;&quot;&gt;Ne puteți contacta pe mail la:&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;mailto:acetoneiso@gmail.com&quot;&gt;&lt;span style=&quot; font-size:9pt; text-decoration: underline; color:#0000ff;&quot;&gt;acetoneiso@gmail.com&lt;/span&gt;&lt;/a&gt;&lt;span style=&quot; font-size:9pt;&quot;&gt;&lt;br /&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt;&quot;&gt;Sait oficial:&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;http://www.acetoneteam.org/&quot;&gt;&lt;span style=&quot; font-size:9pt; text-decoration: underline; color:#0057ae;&quot;&gt;http://www.acetoneteam.org&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;justify&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt; font-weight:600;&quot;&gt;AcetoneISO Subversion&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;xx/01/2011&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
         </message>
         <message>
             <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
@@ -412,6 +442,7 @@ p, li { white-space: pre-wrap; }
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Romanian: Aparaschivei Florin&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Hungarian: Sandor Lisovszki&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;German: Johannes Obermayr&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Spanish: Otniel Watanabe&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt; font-weight:600;&quot;&gt;Special Thanks goes to:&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;All the people that made a donation!&lt;/span&gt;&lt;/p&gt;
@@ -423,8 +454,30 @@ p, li { white-space: pre-wrap; }
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;And finally... a big thanks goes to You for using our software!&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Thanks to all of You,&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt; font-weight:600;&quot;&gt;The AcetoneISO Team&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt; font-weight:600;&quot;&gt;Traducători:&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Italiană: Autorii&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Cehă: Hanz&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Rusă: Arseniy Muravyev&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Poloneză: Jarek&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Română: Aparaschivei Florin, Pavăl Vlad Paul&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Maghiară: Sandor Lisovszki&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Germană: Johannes Obermayr&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Spaniolă: Otniel Watanabe&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt; font-weight:600;&quot;&gt;Mulțumiri speciale:&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Tuturor celor care au donat bani!&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Tuturor celor care întrețin pachetele programului.&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Tuturor celor care au contribuit cu sugestii, patch-uri, raportări și reparări de erori.&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Canalului #qt de pe irc.freenode.net pentru tot ajutorul legat de  C++ and Qt4&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Trolltech pentru că au produs minunăția de Qt4!&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Tuturor programelor cu sursă deschisă pe care le utilizează AceteoneISO, printre care: fuseiso, mencoder, mplayer, mencoder, dd, cdrdao, wodim, growisofs, youtube-dl, 7z, ffmpeg, gnupg, dvd+r și multe altele!&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Și tuturor celor care utlizează programul!&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Mulțumiri tuturor,&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt; font-weight:600;&quot;&gt;Echipa AcetoneISO&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
         </message>
     </context>
     <context>
@@ -439,11 +492,11 @@ p, li { white-space: pre-wrap; }
         </message>
         <message>
             <source>Double click an image to browse</source>
-            <translation type="obsolete">Dati dublu click pe imagine pentru cautare</translation>
+            <translation type="obsolete">Dați dublu click pe imagine pentru căutare</translation>
         </message>
         <message>
             <source>Click a mounted iso on the Display and then unmount</source>
-            <translation type="obsolete">Selectati o imagine montata si apoi demontati</translation>
+            <translation type="obsolete">Click pe o imagine montată de pe monitor apoi demontați-o</translation>
         </message>
         <message>
             <source>unmount</source>
@@ -459,39 +512,39 @@ p, li { white-space: pre-wrap; }
         </message>
         <message>
             <source>set database</source>
-            <translation type="obsolete">seteaza baza de date</translation>
+            <translation type="obsolete">stabilește baza de date</translation>
         </message>
         <message>
             <source>Click an image on the DB and then &quot;delete image&quot;</source>
-            <translation type="obsolete">Selectati o imagine din baza de date si apoi dati &quot;stergere imagine&quot;</translation>
+            <translation type="obsolete">Click pe o  imagine în baza de date apoi pe „șterge imagine”</translation>
         </message>
         <message>
             <source>delete image</source>
-            <translation type="obsolete">stergere imagine</translation>
+            <translation type="obsolete">șterge imagine</translation>
         </message>
         <message>
             <source>Click here to update  your Database</source>
-            <translation type="obsolete">Click aici pentruactualizarea bazei de date</translation>
+            <translation type="obsolete">Click aici pentru actualizarea bazei de date</translation>
         </message>
         <message>
             <source>update DB</source>
-            <translation type="obsolete">actualizare DB</translation>
+            <translation type="obsolete">actualizare BD</translation>
         </message>
         <message>
             <source>play</source>
-            <translation type="obsolete">play</translation>
+            <translation type="obsolete">redare</translation>
         </message>
         <message>
             <source>Play DVD-Movie ISO</source>
-            <translation type="obsolete">Ruleaza DVD-ul cu filmul in format ISO</translation>
+            <translation type="obsolete">Redare film de pe DVD în format ISO</translation>
         </message>
         <message>
             <source>umount DVD-Movie</source>
-            <translation type="obsolete">demonteaza DVD-ul</translation>
+            <translation type="obsolete">demontare DVD cu film</translation>
         </message>
         <message>
             <source>Backup CD-Audio</source>
-            <translation>Backup CD audio</translation>
+            <translation>Copie de rezervă CD audio</translation>
         </message>
         <message>
             <source>Md5-Sum</source>
@@ -507,23 +560,23 @@ p, li { white-space: pre-wrap; }
         </message>
         <message>
             <source>Set Database</source>
-            <translation>Stabileste baza de date</translation>
+            <translation>Stabilește baza de date</translation>
         </message>
         <message>
             <source>Image Info</source>
-            <translation>Informatii despre imagine</translation>
+            <translation>Informații imagine</translation>
         </message>
         <message>
             <source>Extract Boot Image</source>
-            <translation>Extrage imaginea de boot</translation>
+            <translation>Extragere imagine de boot</translation>
         </message>
         <message>
             <source>Generate to file</source>
-            <translation>Genereaza in fisier</translation>
+            <translation>Generează în fișier</translation>
         </message>
         <message>
             <source>Check</source>
-            <translation>Verifica</translation>
+            <translation>Verifică</translation>
         </message>
         <message>
             <source>DOS Boot</source>
@@ -575,11 +628,11 @@ p, li { white-space: pre-wrap; }
         </message>
         <message>
             <source>Loading GUI...</source>
-            <translation type="obsolete">Incarcare GUI...</translation>
+            <translation>Incarcare GUI...</translation>
         </message>
         <message>
             <source>Loading Options...</source>
-            <translation type="obsolete">Optiuni de incarcare...</translation>
+            <translation>Optiuni de incarcare...</translation>
         </message>
         <message>
             <source>AcetoneISO2::Save BIN Audio file</source>
@@ -690,22 +743,6 @@ p, li { white-space: pre-wrap; }
             <translation>Introduceti un ID pentru ISO</translation>
         </message>
         <message>
-            <source>
-            </source>
-            <translation type="unfinished">Project-Id-Version: PACKAGE VERSION
-Report-Msgid-Bugs-To: 
-POT-Creation-Date: 2013-01-04 21:55+0300
-PO-Revision-Date: 2013-01-05 21:14+0000
-Last-Translator: Nick Andrik &lt;nick.andrik@gmail.com&gt;
-Language-Team: LANGUAGE &lt;LL@li.org&gt;
-MIME-Version: 1.0
-Content-Type: text/plain; charset=UTF-8
-Content-Transfer-Encoding: 8bit
-X-Launchpad-Export-Date: 2013-01-06 05:28+0000
-X-Generator: Launchpad (build 16393)
-</translation>
-        </message>
-        <message>
             <source>no mkisofs found in /usr/bin</source>
             <translation type="obsolete">nu a fost gasit mkisofs in /usr/bin</translation>
         </message>
@@ -795,25 +832,25 @@ Demontati unele dintre ele!</translation>
         </message>
         <message>
             <source>Process Successfully Finished!</source>
-            <translation type="unfinished">Proces terminat cu succes!</translation>
+            <translation>Proces terminat cu succes!</translation>
         </message>
         <message>
             <source>Operation successfully finished!</source>
-            <translation type="unfinished">Operațiune terminată cu succes!</translation>
+            <translation>Operațiune terminată cu succes!</translation>
         </message>
         <message>
             <source>Operation successfully finished!
 To mount the converted file, open a terminal and run as root:
 modprobe hfsplus
 mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
-            <translation type="unfinished">Operatie terminata cu succes!
+            <translation>Operatie terminata cu succes!
 Pentru a monta fisierul convertit deschideti un tremijnal si logativa ca root:
 modprobe hfsplus
 mount -t hfsplus -o loop &lt;imaginea_convertita.img&gt; /dosarul_in_care_doriti_sa_montai_imaginea</translation>
         </message>
         <message>
             <source>Image successfully merged</source>
-            <translation type="unfinished">Imaginile au fost imbinate cu succes</translation>
+            <translation>Imaginile au fost imbinate cu succes</translation>
         </message>
         <message>
             <source>Select DVD-Movie to Play</source>
@@ -845,11 +882,11 @@ mount -t hfsplus -o loop &lt;imaginea_convertita.img&gt; /dosarul_in_care_doriti
         </message>
         <message>
             <source>Open Image to be split</source>
-            <translation type="unfinished">Deschideti imaginea ce urmeaza a fi divizata</translation>
+            <translation>Deschideti imaginea ce urmeaza a fi divizata</translation>
         </message>
         <message>
             <source>AcetoneISO2::Select Folder where the image will be split</source>
-            <translation type="unfinished">AcetoneISO2::Selectati dosarul in care imaginea va fi divizata</translation>
+            <translation type="obsolete">AcetoneISO2::Selectati dosarul in care imaginea va fi divizata</translation>
         </message>
         <message>
             <source>AcetoneISO2::Split number</source>
@@ -1036,19 +1073,19 @@ http://acetoneiso2.svn.sourceforge.net/viewvc/*checkout*/acetoneiso2/src/manual/
             <source>Do you want to download Poweriso?
 If you click yes you accept PowerISO's Freeware Licence.
 Remember: if you are running a 64-bit OS, you need libc6-i386 package and maybe others installed.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Vreți să descărcați PowerIso?
+Dacă alegeți da înseamnă că acceptați licența PowerISO.
+Atenție: dacă aveți un SO pe 64bit, trebuie să instalați libc6-i386, posibil și altele.</translation>
         </message>
         <message>
             <source>Please Unmount the movie first</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Vă rugăm demontați filmul întâi</translation>
         </message>
         <message>
             <source>Choose a method to play the movie.
 Method 1 generally works, if it doesn't try Method 2.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Alegeți o metodă de vizionare a filmului.
+În general funcționează metoda 1, dacă nu funcționează, încercați metoda 2.</translation>
         </message>
         <message>
             <source>Method 1</source>
@@ -1063,8 +1100,10 @@ Method 1 generally works, if it doesn't try Method 2.</source>
 This is error is mostly because the image you are trying to convert is already ISO-9660.
 To check, open a terminal and type: file nameimage.xxx
 If it is already ISO-9660, there is no need to convert it. Simply Extract it or Mount with AcetoneISO2.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">
+Acestă eroare apare de obicei când încercați să convertiți o imagine care este deja ISO-9660.
+Pentru verifica, deschideți un terminal și scrieți: file NUMEIMAGINE.XXX
+Dacă este deja ISO-9660, nu trebuie s-o mai convertiți. Doar extrageți fișierele sau montați-o cu AcetoneISO2.</translation>
         </message>
         <message>
             <source>Mount UDF ISO</source>
@@ -1074,8 +1113,9 @@ If it is already ISO-9660, there is no need to convert it. Simply Extract it or 
             <source>UDF ISO are particular images that hold files bigger than 2GB.
 This utility will load the udf module and mount the ISO.
 Please note that administrator password is required.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">UDF ISO sunt imagini speciale care conțin fișiere mai mari de 2GB.
+Acest utilitar va încărca modulul udf și va monta imaginea ISO.
+Atenție: este neceasră parola de administrator (root).</translation>
         </message>
         <message>
             <source>Video!</source>
@@ -1087,259 +1127,215 @@ Please note that administrator password is required.</source>
         </message>
         <message>
             <source>Please be sure the DVD disc is inserted in device and then press OK.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Verificați dacă DVD-ul este în unitate și apăsați OK.</translation>
         </message>
         <message>
             <source>Encoding Pass 1 has successfully finished.
 Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
-            <translation>Kódování Pass 1 dokončeno.
-Pass 2 bude následně dokončeno. Vybete datový tok videa a poté kam uložit video.</translation>
+            <translation>Etapa 1 de codare s-a terminat cu succes.
+Etapa 2 va începe acum. Alegeți rata de biți (bitrate) în dialogul următor, apoi alegeți locul unde să salvați fișierul video.</translation>
         </message>
         <message>
             <source>AcetoneISO2::Bitrate</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2::Bitrate</translation>
         </message>
         <message>
             <source>Please insert Bitrate. Higher bitrate means more quality but will generate a bigger file.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Vă rugăm alegeți rata de biți (bitrate). O rată mai mare înseamnă o calitate mai mare, dar fișierul final va fi mai mare.</translation>
         </message>
         <message>
             <source>AcetoneISO2::Save Video file</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2::Salvare fișier video</translation>
         </message>
         <message>
             <source>Video (*.avi)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Video (*.avi)</translation>
         </message>
         <message>
             <source>Select Video</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Alegeți fișierul video</translation>
         </message>
         <message>
             <source>AcetoneISO2::Fixed Quant</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2::Rată fixă (Fixed Quant)</translation>
         </message>
         <message>
             <source>Please insert the Fixed Quant number.
 Lowering the number will result in a higher quality video.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Introduceți numărul Fixed Quant (rată fixă).
+Cu cât numărl este mai mic cu atât calitatea filmului este mai bună.</translation>
         </message>
         <message>
             <source>Video Files (*.avi *.mpg *.mpeg *.mov *.wmv *.flv *.asf )</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Fișiere video  (*.avi *.mpg *.mpeg *.mov *.wmv *.flv *.asf )</translation>
         </message>
         <message>
             <source>Convert generic video 2 Xvid AVI</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Conversie video în Xvid AVI</translation>
         </message>
         <message>
             <source>Rip DVD 2 Xvid AVI</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Conversie DVD în Xvid AVI</translation>
         </message>
         <message>
             <source>Select FLV Video</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Alegeți fișierul FLV</translation>
         </message>
         <message>
             <source>Video Files (*.flv )</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Fișiere video (*.flv)</translation>
         </message>
         <message>
             <source>An error has occured.
 Please try converting the FLV video with Convert generic video to Xvid AVI feature</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>A apărut o eroarea.
+Încercați să convertiți fișierul FLV cu opțiunea Conversie video în Xvid AVI.</translation>
         </message>
         <message>
             <source>YouTube Download Video</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Descărcare fișiere de pe YouTube</translation>
         </message>
         <message>
             <source>AcetoneISO2::YouTube</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2::YouTube</translation>
         </message>
         <message>
             <source>Insert YouTube's URL:
 Note: YouTube's server is often very slow, big files can require a lot of time to download!</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Introduceți adresa YouTube (URL):
+Atenție: Serverul YouTube este adesea foarte lent, descărcarea fișierelor mari poate dura mult!</translation>
         </message>
         <message>
             <source>Video (*.flv)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Video (*.flv)</translation>
         </message>
         <message>
             <source>An error occurred while unmounting.
 The image has been unmounted but you must close and reopen AcetoneISO2 to mount a new image.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">A apărut o eroare în timpul montării.
+Imaginea a fost demontată dar trebuie să reporniți AcetoneISO2 pentru a monta o imagine nouă.</translation>
         </message>
         <message>
             <source>&amp;File</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>&amp;fișier</translation>
         </message>
         <message>
             <source>&amp;Utilities</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>&amp;Utilitare</translation>
         </message>
         <message>
             <source>&amp;Help</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>&amp;Ajutor</translation>
         </message>
         <message>
             <source>Generate ISO from CD/DVD and it is:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Creare imagine ISO din CD/DVD și este:</translation>
         </message>
         <message>
             <source>Play DVD image</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Redare imagine DVD</translation>
         </message>
         <message>
             <source>&amp;Exit</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">&amp;Ieșire</translation>
         </message>
         <message>
             <source>O&amp;ptions</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>O&amp;pțiuni</translation>
         </message>
         <message>
             <source>&amp;Open</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>&amp;Deschide</translation>
         </message>
         <message>
             <source>Play</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Redare</translation>
         </message>
         <message>
             <source>Umount</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Demontează</translation>
         </message>
         <message>
             <source>Donate</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Donați</translation>
         </message>
         <message>
             <source>Anonymous Login</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Autentificare anonimă</translation>
         </message>
         <message>
             <source>User Account Login</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Autentificare cont utilizator</translation>
         </message>
         <message>
             <source>Burn CUE</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Inscripționare CUE</translation>
         </message>
         <message>
             <source>CD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>CD</translation>
         </message>
         <message>
             <source>DVD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>DVD</translation>
         </message>
         <message>
             <source>to CD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>pe CD</translation>
         </message>
         <message>
             <source>to DVD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>pe DVD</translation>
         </message>
         <message>
             <source>Burn TOC</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Scrie TOC (lista fișiere de pe CD/DVD)</translation>
         </message>
         <message>
             <source>Copy a normal CD/DVD data</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Copiere date de pe CD/DVD obișnuit</translation>
         </message>
         <message>
             <source>Copy a CD Audio</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Copiere CD audio</translation>
         </message>
         <message>
             <source>Copy a protected PC Game CD/DVD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Copiere CD/DVD protejat cu jocuri de PC</translation>
         </message>
         <message>
             <source>a standard data CD/DVD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>CD/DVD stadard cu date</translation>
         </message>
         <message>
             <source>a CD Audio</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>CD audio</translation>
         </message>
         <message>
             <source>a Playstation 1 Game</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Joc Playstation 1</translation>
         </message>
         <message>
             <source>a protected PC Game CD/DVD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>CD/DVD protejat cu jocuri</translation>
         </message>
         <message>
             <source>a DVD Video</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Video DVD</translation>
         </message>
         <message>
             <source>Copy a DVD Video</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Copiere DVD video</translation>
         </message>
         <message>
             <source>Copy a Playstation 1 Game</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Copiere joc Palystation 1</translation>
         </message>
         <message>
             <source>
 Did you insert correct CD/DVD device?</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>
+Ați introdus dispozitivul CD/DVD corect?</translation>
         </message>
         <message>
             <source>Without Poweriso you won't be able to convert and extract images to ISO or folders!</source>
@@ -1360,24 +1356,21 @@ If the log file says:&quot;No conversion is needed.&quot; then just rename the i
         </message>
         <message>
             <source>You are about to delete </source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Sunteți pe punctul de a șterge </translation>
         </message>
         <message>
             <source>
 Are You sure?</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>
+Sigur vreți?</translation>
         </message>
         <message>
             <source>Yes</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Da</translation>
         </message>
         <message>
             <source>No way!</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Sigur nu!</translation>
         </message>
         <message>
             <source>no genisoimage found in /usr/bin</source>
@@ -1386,8 +1379,7 @@ Are You sure?</source>
         </message>
         <message>
             <source>The image </source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Imaginea </translation>
         </message>
         <message>
             <source> can't be mounted. You must convert it to ISO or extract content to a folder.
@@ -1397,8 +1389,7 @@ Please choose what to do:</source>
         </message>
         <message>
             <source> Convert to ISO </source>
-            <translation type="unfinished">
-            </translation>
+            <translation> Conversie în format ISO </translation>
         </message>
         <message>
             <source> Extract image to a folder </source>
@@ -1413,18 +1404,15 @@ Leaving default is the best solution!</source>
         </message>
         <message>
             <source>Please insert your YouTube's username</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Introduceți numele de utilizator de pe YouTube</translation>
         </message>
         <message>
             <source>your username</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>numele dvs. de utlizator</translation>
         </message>
         <message>
             <source>Please insert your YouTube's password</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Introduceți parola de pe YouTube</translation>
         </message>
         <message>
             <source>Select a format type:
@@ -1434,23 +1422,19 @@ Fast method is recommended.</source>
         </message>
         <message>
             <source>Fast</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Rapid</translation>
         </message>
         <message>
             <source>Complete</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Complet</translation>
         </message>
         <message>
             <source>No</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Nu</translation>
         </message>
         <message>
             <source>Please insert the erasing speed:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Introduceți viteza de ștergere:</translation>
         </message>
         <message>
             <source>Unable to unmount the CD/DVD device.
@@ -1475,28 +1459,23 @@ Typical mount points are:
         </message>
         <message>
             <source>AcetoneISO</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO</translation>
         </message>
         <message>
             <source>Real time updates from the net</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Actualizări în timp real de pe internet</translation>
         </message>
         <message>
             <source>http://www.acetoneteam.org/clients.html</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>http://www.acetoneteam.org/clients.html</translation>
         </message>
         <message>
             <source>Double click an image to open in file manager</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Dați click dublu pe o imagine pentru a o deschide în managerul de fișiere</translation>
         </message>
         <message>
             <source>Click to mount an image</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Click pentru a monta o imagine</translation>
         </message>
         <message>
             <source>Click a mounted image on the display to unmount it</source>
@@ -1505,23 +1484,19 @@ Typical mount points are:
         </message>
         <message>
             <source>&amp;Image Conversion</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Conversie &amp;imagine</translation>
         </message>
         <message>
             <source>&amp;Video</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>&amp;Video</translation>
         </message>
         <message>
             <source>&amp;Audio</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>&amp;Audio</translation>
         </message>
         <message>
             <source>Archive Manager</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Administrator de arhive</translation>
         </message>
         <message>
             <source>Split Image in Volumes</source>
@@ -1530,8 +1505,7 @@ Typical mount points are:
         </message>
         <message>
             <source>search:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>caută:</translation>
         </message>
         <message>
             <source>type a letter/s to filter the search</source>
@@ -1540,8 +1514,7 @@ Typical mount points are:
         </message>
         <message>
             <source>Double click to mount. Right click for context menu</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Dublu click pentru montare. Click dreapta pentru meniu contextual</translation>
         </message>
         <message>
             <source>select an image on display to delete</source>
@@ -1555,33 +1528,27 @@ Typical mount points are:
         </message>
         <message>
             <source>PornoTube Download Video</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Descărcare de pe PornTube</translation>
         </message>
         <message>
             <source>MetaCafe Download Video</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Descărcare de pe MetaCafe</translation>
         </message>
         <message>
             <source>Rip CD Audio 2 MP3</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Conversie CD audio în mp3</translation>
         </message>
         <message>
             <source>Convert WMA 2 MP3</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Conversie WMA în mp3</translation>
         </message>
         <message>
             <source>Convert WAV 2 MP3</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Conversie WAV în mp3</translation>
         </message>
         <message>
             <source>Extract</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Extrage</translation>
         </message>
         <message>
             <source>Extract a RAR password protected</source>
@@ -1590,13 +1557,11 @@ Typical mount points are:
         </message>
         <message>
             <source>ISO 2 CSO</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>ISO 2 CSO</translation>
         </message>
         <message>
             <source>CSO 2 ISO</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>CSO 2 ISO</translation>
         </message>
         <message>
             <source>Extract Audio from a Video file</source>
@@ -1605,7 +1570,8 @@ Typical mount points are:
         </message>
         <message>
             <source>AcetoneISO::Insert cd/dvd device</source>
-            <translation type="unfinished">AcetoneISO2::Salveaza fisierul text Md5</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source>AcetoneISO::Save BIN Audio file</source>
@@ -1619,8 +1585,7 @@ Typical mount points are:
         </message>
         <message>
             <source>Image Files (*.iso *.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d *.gpg)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Fișiere imagine (*.iso *.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d *.gpg)</translation>
         </message>
         <message>
             <source>AcetoneISO::Save Compressed Image</source>
@@ -1760,7 +1725,8 @@ note: it doesn't make sense to use this feature with multisector images.</source
         </message>
         <message>
             <source>AcetoneISO::Insert cd/dvd device</source>
-            <translation type="unfinished">AcetoneISO2::Salveaza fisierul text Md5</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source>AcetoneISO::Byte Size</source>
@@ -1780,7 +1746,8 @@ note: it doesn't make sense to use this feature with multisector images.</source
         <message>
             <source>Operation successfully finished!
 Find the file in </source>
-            <translation type="unfinished">Operațiune terminată cu succes!</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source> can't be mounted. You must convert it to ISO or extract content to a folder.
@@ -1836,8 +1803,7 @@ For more information, please visit official website: http://www.acetoneteam.org<
         </message>
         <message>
             <source>7Z 001 (*.001)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>7Z 001 (*.001)</translation>
         </message>
         <message>
             <source>to be done</source>
@@ -1846,8 +1812,7 @@ For more information, please visit official website: http://www.acetoneteam.org<
         </message>
         <message>
             <source>Video Files (*.avi *.mpg *.mpeg *.mov *.wmv *.flv *.asf *.rm )</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Fișiere video (*.avi *.mpg *.mpeg *.mov *.wmv *.flv *.asf *.rm )</translation>
         </message>
         <message>
             <source>AcetoneISO::Save Video file</source>
@@ -1866,13 +1831,11 @@ For more information, please visit official website: http://www.acetoneteam.org<
         </message>
         <message>
             <source>AcetoneISO::YouTube</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::YouTube</translation>
         </message>
         <message>
             <source>AcetoneISO::PornoTube</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO::PornoTube</translation>
         </message>
         <message>
             <source>Insert PornoTube's URL:
@@ -1884,8 +1847,7 @@ The correct URL has this type of format: http://pornotube.com/media.php?m=xyz .<
         </message>
         <message>
             <source>AcetoneISO::MetaCafe</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::MetaCafe</translation>
         </message>
         <message>
             <source>Insert MetaCafe's URL:
@@ -1924,8 +1886,7 @@ Do You want to continue anyways?</source>
         </message>
         <message>
             <source>Audio WMA (*.wma)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Audio WMA (*.wma)</translation>
         </message>
         <message>
             <source>AcetoneISO::Save MP3</source>
@@ -1934,8 +1895,7 @@ Do You want to continue anyways?</source>
         </message>
         <message>
             <source>Audio MP3 (*.mp3)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Audio MP3 (*.mp3)</translation>
         </message>
         <message>
             <source>AcetoneISO::Select where to Save ripped CD-Audio</source>
@@ -1949,8 +1909,7 @@ Do You want to continue anyways?</source>
         </message>
         <message>
             <source>Video (*.avi *.mpg *.mpeg *.wmv *.flv *.mov *.asf *.rm)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Video (*.avi *.mpg *.mpeg *.wmv *.flv *.mov *.asf *.rm)</translation>
         </message>
         <message>
             <source>AcetoneISO::Save WAV</source>
@@ -1959,8 +1918,7 @@ Do You want to continue anyways?</source>
         </message>
         <message>
             <source>Audio WAV (*.wav)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Audio WAV (*.wav)</translation>
         </message>
         <message>
             <source>AcetoneISO::Select Wav File</source>
@@ -1969,8 +1927,7 @@ Do You want to continue anyways?</source>
         </message>
         <message>
             <source>WAV (*.wav)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>WAV (*.wav)</translation>
         </message>
         <message>
             <source>AcetoneISO::Insert cd/dvd mount point</source>
@@ -1979,8 +1936,7 @@ Do You want to continue anyways?</source>
         </message>
         <message>
             <source>delete</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>șterge</translation>
         </message>
         <message>
             <source>extract</source>
@@ -2045,13 +2001,11 @@ AcetoneISO will automatically update the software when a new release comes out!<
         </message>
         <message>
             <source>Video Files (*.avi *.mpg *.mpeg *.mov *.wmv *.flv *.asf *.rm *.mp4)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Fișiere video (*.avi *.mpg *.mpeg *.mov *.wmv *.flv *.asf *.rm *.mp4)</translation>
         </message>
         <message>
             <source>Video (*.mp4)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Video (*.mp4)</translation>
         </message>
         <message>
             <source>Convert video for PSP™</source>
@@ -2077,8 +2031,7 @@ Are you sure?</source>
         </message>
         <message>
             <source>Refresh</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Reîmprospătare</translation>
         </message>
         <message>
             <source>Rip CD-Audio to WAV</source>
@@ -2122,12 +2075,12 @@ Clear History?</source>
         </message>
         <message>
             <source>History:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Istoric:</translation>
         </message>
         <message>
             <source>Remove non-existent images from History</source>
-            <translation>Odstranit neexistující Image z Historie</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source>Clear History Display</source>
@@ -2141,13 +2094,11 @@ Clear History?</source>
         </message>
         <message>
             <source>&amp;Quit</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>&amp;Ieșire</translation>
         </message>
         <message>
             <source>About AcetoneISO</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Despre AcetoneISO</translation>
         </message>
         <message>
             <source>Mount Image</source>
@@ -2156,8 +2107,7 @@ Clear History?</source>
         </message>
         <message>
             <source>Quit</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Ieșire</translation>
         </message>
         <message>
             <source>Do the action specified in the combobox</source>
@@ -2181,7 +2131,8 @@ Clear History?</source>
         </message>
         <message>
             <source>All images in History physically exist!</source>
-            <translation>Všechny Image v Historii fyzicky existují!</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source> doesn't exist.
@@ -2192,8 +2143,8 @@ I'll remove it from history display.</source>
         <message>
             <source>
 This will remove it from history and physically delete it.</source>
-            <translation>
-Toto odstraní z Historie i fyzicky z disku.</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source>background-color: rgb(250, 248, 255);
@@ -2307,8 +2258,7 @@ Please install it and be sure it's linked to /usr/bin folder.</source>
         </message>
         <message>
             <source>Image Files (*.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d *.cue)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Fișiere imagine (*.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d *.cue)</translation>
         </message>
         <message>
             <source>Image Files (*.iso *.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d *.dmg *.cue)</source>
@@ -2329,8 +2279,7 @@ it should be the same of the dvd (for example dolby 5.1)</source>
         </message>
         <message>
             <source>Mp3</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Mp3</translation>
         </message>
         <message>
             <source>Original Audio</source>
@@ -2344,8 +2293,7 @@ it should be the same of the dvd (for example dolby 5.1)</source>
         </message>
         <message>
             <source>Updates</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Actualizări</translation>
         </message>
         <message>
             <source>Unable to find wodim in /usr/bin.
@@ -2391,8 +2339,7 @@ Please install dvd+rw-tools package.</source>
         </message>
         <message>
             <source>Video (*.avi *.mpg *.mpeg *.wmv *.flv *.mov *.asf *.rm *.mp4)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Video (*.avi *.mpg *.mpeg *.wmv *.flv *.mov *.asf *.rm *.mp4)</translation>
         </message>
         <message>
             <source>Calculate Md5-Sum</source>
@@ -2406,23 +2353,19 @@ Please install dvd+rw-tools package.</source>
         </message>
         <message>
             <source>Sha1</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Sha1</translation>
         </message>
         <message>
             <source>Sha256</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Sha256</translation>
         </message>
         <message>
             <source>Image Files (*.iso *.bin *.mdf *.nrg *.img)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Fișiere imagine (*.iso *.bin *.mdf *.nrg *.img)</translation>
         </message>
         <message>
             <source>Sha384</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Sha384</translation>
         </message>
         <message>
             <source>Erase CD-RW or DVD±RW :</source>
@@ -2479,8 +2422,7 @@ If the problem persists please contact us at acetoneiso@gmail.com .</source>
         </message>
         <message>
             <source>Delete</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Şterge</translation>
         </message>
         <message>
             <source>Burn Image to CD-R/RW</source>
@@ -2500,6 +2442,141 @@ However You can burn it later with AcetoneISO burning tools!</source>
         </message>
         <message>
             <source>Burn ISO/TOC/CUE to CD-R/RW</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Clears History</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Golește</translation>
+        </message>
+        <message>
+            <source>Removes all non-existent images from History</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Torrents</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Progress</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Speed</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>ETA</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Seeds</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Leechers</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Open URL</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Unable to find /usr/bin/aria2c file.
+Please install aria2 package.</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>AcetoneISO::Insert Torrent URL</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Insert Torrent URL:</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Open Torrent</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Torrent (*.torrent)</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Error retrieving torrent file name.</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Calculating...</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source> (File Alloc, Please Wait...)</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>AcetoneISO::Error</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Completed</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Click Mount button to mount an image.</source>
+            <translation type="unfinished">
+            </translation>
+        </message>
+        <message>
+            <source>Click Unmount button to unmount:</source>
             <translation type="unfinished">
             </translation>
         </message>
@@ -2540,7 +2617,8 @@ If you think this is a bug please report it.</source>
         </message>
         <message>
             <source>CD-RW successfully found in device.</source>
-            <translation type="obsolete">CD-RW nalezeno v jednotce.</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source>You decided to blank the CD-RW.
@@ -2550,7 +2628,8 @@ Are you sure?</source>
         </message>
         <message>
             <source>Process Successfully Finished!</source>
-            <translation type="unfinished">Proces terminat cu succes!</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source>Burn ISO to CD-R/RW</source>
@@ -2651,7 +2730,8 @@ Please insert an empty CD-R/RW disc or blank the CD-RW with the appropriate Acet
         </message>
         <message>
             <source>successfully found in device.</source>
-            <translation>nalezeno v jednotce.</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source>You decided to burn the</source>
@@ -2899,7 +2979,8 @@ If you think this is a bug please report it.</source>
         </message>
         <message>
             <source>successfully found in device.</source>
-            <translation>nalezeno v jednotce.</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source>You decided to blank the</source>
@@ -2927,7 +3008,8 @@ Overwriting the</source>
         </message>
         <message>
             <source>Process Successfully Finished!</source>
-            <translation type="unfinished">Proces terminat cu succes!</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source> that is not Empty. Please put an empty DVD</source>
@@ -3078,7 +3160,8 @@ If you think this is a bug please report it.</source>
         </message>
         <message>
             <source>CD-RW successfully found in device.</source>
-            <translation>CD-RW nalezeno v jednotce.</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source>You decided to blank the CD-RW.
@@ -3088,7 +3171,8 @@ Are you sure?</source>
         </message>
         <message>
             <source>Process Successfully Finished!</source>
-            <translation type="unfinished">Proces terminat cu succes!</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source>Erase CD</source>
@@ -3208,7 +3292,8 @@ If you think this is a bug please report it.</source>
         </message>
         <message>
             <source>CD-RW successfully found in device.</source>
-            <translation type="obsolete">CD-RW nalezeno v jednotce.</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source>You decided to blank the CD-RW.
@@ -3218,7 +3303,8 @@ Are you sure?</source>
         </message>
         <message>
             <source>Process Successfully Finished!</source>
-            <translation type="unfinished">Proces terminat cu succes!</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source>Erase DVD±RW</source>
@@ -3323,7 +3409,8 @@ If you think this is a bug please report it.</source>
         </message>
         <message>
             <source>successfully found in device.</source>
-            <translation>nalezeno v jednotce.</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source>This combobox shows all the DVD±RW capable devices found in your system</source>
@@ -3572,7 +3659,8 @@ Overwriting the</source>
         </message>
         <message>
             <source>Automatically remove non-existent images from History display on restart</source>
-            <translation>Automaticky odstranit neexistující Image z Historie při restartu</translation>
+            <translation type="unfinished">
+            </translation>
         </message>
         <message>
             <source>Lxde</source>
