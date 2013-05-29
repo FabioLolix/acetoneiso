@@ -264,7 +264,7 @@ p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p align=&quot;justify&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt; font-weight:600;&quot;&gt;AcetoneISO Subversion&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;xx/11/2010&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;xx/01/2011&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation></translation>
     </message>
     <message>
@@ -280,6 +280,7 @@ p, li { white-space: pre-wrap; }
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;Romanian: Aparaschivei Florin&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;Hungarian: Sandor Lisovszki&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;German: Johannes Obermayr&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;Spanish: Otniel Watanabe&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt; font-weight:600;&quot;&gt;Special Thanks goes to:&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;All the people that made a donation!&lt;/span&gt;&lt;/p&gt;
@@ -442,11 +443,11 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Loading GUI...</source>
-        <translation type="obsolete">Nahrávám GUI...</translation>
+        <translation>Nahrávám GUI...</translation>
     </message>
     <message>
         <source>Loading Options...</source>
-        <translation type="obsolete">Nahrávám nastavení...</translation>
+        <translation>Nahrávám nastavení...</translation>
     </message>
     <message>
         <source>AcetoneISO2::Save BIN Audio file</source>
@@ -1863,11 +1864,11 @@ Smazat Historii?</translation>
     </message>
     <message>
         <source>Remove non-existant images from History</source>
-        <translation>Odstranit neexistující Image z Historie</translation>
+        <translation type="obsolete">Odstranit neexistující Image z Historie</translation>
     </message>
     <message>
         <source>Clear History Display</source>
-        <translation>Smazat Historii</translation>
+        <translation type="obsolete">Smazat Historii</translation>
     </message>
     <message>
         <source>&amp;Restore</source>
@@ -2183,6 +2184,116 @@ Nicméně je můžete později vypálit pomocí AcetoneISO!</translation>
         <source>Burn ISO/TOC/CUE to CD-R/RW</source>
         <translation>Vypálit ISO/TOC/CUE na CD-R/RW</translation>
     </message>
+    <message>
+        <source>Clears History</source>
+        <translation>Smazat Historii</translation>
+    </message>
+    <message>
+        <source>Clear</source>
+        <translation>Smazat</translation>
+    </message>
+    <message>
+        <source>Removes all non-existant images from History</source>
+        <translation>Odstranit všechny neexistující Image z Historie</translation>
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation>Vymazat</translation>
+    </message>
+    <message>
+        <source>Torrents</source>
+        <translation></translation>
+    </message>
+    <message>
+        <source>Open</source>
+        <translation>Otevřít</translation>
+    </message>
+    <message>
+        <source>Progress</source>
+        <translation>Průběh</translation>
+    </message>
+    <message>
+        <source>Size</source>
+        <translation>Velikost</translation>
+    </message>
+    <message>
+        <source>Speed</source>
+        <translation>Rychlost</translation>
+    </message>
+    <message>
+        <source>ETA</source>
+        <translation></translation>
+    </message>
+    <message>
+        <source>Seeds</source>
+        <translation></translation>
+    </message>
+    <message>
+        <source>Leechers</source>
+        <translation></translation>
+    </message>
+    <message>
+        <source>Open URL</source>
+        <translation>Otevřít URL</translation>
+    </message>
+    <message>
+        <source>Pause</source>
+        <translation></translation>
+    </message>
+    <message>
+        <source>Unable to find /usr/bin/aria2c file.
+Please install aria2 package.</source>
+        <translation>Nelze nalézt /usr/bin/aria2c.
+Prosím nainstalujte balíček aria2.</translation>
+    </message>
+    <message>
+        <source>AcetoneISO::Insert Torrent URL</source>
+        <translation>AcetoneISO::Zadejte Torrent URL</translation>
+    </message>
+    <message>
+        <source>Insert Torrent URL:</source>
+        <translation>Zadejte Torrent URL:</translation>
+    </message>
+    <message>
+        <source>Open Torrent</source>
+        <translation>Otevřít Torrent</translation>
+    </message>
+    <message>
+        <source>Torrent (*.torrent)</source>
+        <translation></translation>
+    </message>
+    <message>
+        <source>Error retrieving torrent file name.</source>
+        <translation>Chyba při načítání jména souboru torrentu.</translation>
+    </message>
+    <message>
+        <source>Calculating...</source>
+        <translation>Počítání...</translation>
+    </message>
+    <message>
+        <source> (File Alloc, Please Wait...)</source>
+        <translation></translation>
+    </message>
+    <message>
+        <source>Name</source>
+        <translation>Jméno</translation>
+    </message>
+    <message>
+        <source>AcetoneISO::Error</source>
+        <translation></translation>
+    </message>
+    <message>
+        <source>Completed</source>
+        <translation>Hotovo</translation>
+    </message>
+    <message>
+        <source>Click Mount button to mount an image.</source>
+        <translation>Klikněte na tlačítko &apos;&apos;Připojit&apos;&apos; pro připojení Image.</translation>
+    </message>
+    <message>
+        <source>Click Unmount button to unmount:</source>
+        <translation>Klikněte na tlačítko &apos;&apos;Odpojit&apos;&apos; pro odpojení Image:</translation>
+    </message>
 </context>
 <context>
     <name>burniso2cd</name>
@@ -2266,7 +2377,7 @@ Jste si jisti?</translation>
     </message>
     <message>
         <source>Play sound notice at end</source>
-        <translation>Při ukončení přehrát zvukové upozornění</translation>
+        <translation type="obsolete">Při ukončení přehrát zvukové upozornění</translation>
     </message>
     <message>
         <source>Progress:</source>
@@ -2453,7 +2564,7 @@ Prosím nainstalujte cue2toc.</translation>
     </message>
     <message>
         <source>Play sound notice at end</source>
-        <translation>Při ukončení přehrát zvukové upozornění</translation>
+        <translation type="obsolete">Při ukončení přehrát zvukové upozornění</translation>
     </message>
     <message>
         <source>Device:</source>
@@ -2744,7 +2855,7 @@ Pokud si myslíte, že je to bug, nahlašte jej.</translation>
     </message>
     <message>
         <source>Play sound notice at end</source>
-        <translation>Při ukončení přehrát zvukové upozornění</translation>
+        <translation type="obsolete">Při ukončení přehrát zvukové upozornění</translation>
     </message>
     <message>
         <source>This combobox shows all the cdrom CD-RW capable devices found in your system</source>
@@ -2849,7 +2960,7 @@ Jste si jistý?</translation>
     </message>
     <message>
         <source>Play sound notice at end</source>
-        <translation>Při ukončení přehrát zvukové upozornění</translation>
+        <translation type="obsolete">Při ukončení přehrát zvukové upozornění</translation>
     </message>
     <message>
         <source>No CD/DVD device found capable of writing to DVD-RW discs.

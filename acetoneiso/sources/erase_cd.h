@@ -18,12 +18,11 @@
 #ifndef ERASE_CD_H
 #define ERASE_CD_H
 #include <QFile>
-#include <Phonon/MediaObject>
-#include <Phonon/AudioOutput>
 #include <QProcess>
 #include <QByteArray>
 #include <QDialog>
 #include "../build/ui_erasecd.h"
+
 //
 class erasecd : public QDialog, public Ui::erasecd
 {
@@ -36,7 +35,11 @@ public:
 	bool is_erasing;
 	bool loaded_success;
 	QTimer *timer;
-	
+
+  QString Devices_Burn;
+  QString Properties_Device;
+  
+  
 private slots:
   void start_erase();
   void device_scan();
@@ -48,9 +51,16 @@ private slots:
   void enable_buttons();
   void play_success();
   void play_error();
+      //burn
+    void updateScanDevices();
+    void scan_devices_burn();
+    void updateScanDevicesProperties();
+    void scan_device_properties_process_Finished(int, QProcess::ExitStatus);
   
 private:
 QProcess *erase;
+    QProcess *scan_devices_process;
+    QProcess *scan_device_properties_process;
   
   
 };

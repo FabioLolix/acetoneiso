@@ -1,13 +1,13 @@
 Format: http://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: AcetoneISO
 Upstream-Contact: Fabrizio Di Marco and Marco Di Antonio <acetoneiso@gmail.com>
-Source: http://www.acetoneteam.org/viewpage.php?page_id=7
+# Source: http://www.acetoneteam.org/viewpage.php?page_id=7
 
 Files: *
 Copyright: 2006-2011, Fabrizio Di Marco and Marco Di Antonio <acetoneiso@gmail.com>
 License: GPL-3+
 
-Files: manual/manual.html
+Files: */manual/manual.html
 Copyright: 2006-2011, Fabrizio Di Marco and Marco Di Antonio <acetoneiso@gmail.com>
 License: GFDL-NIV-1.3+
 

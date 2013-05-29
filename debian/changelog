@@ -1,7 +1,20 @@
+acetoneiso (2.4~svn20111118-1~exp1) experimental; urgency=low
+
+  * New upstream release
+    - Unofficial version taken from SVN at 2011-11-18
+    - Include only acetoneiso from the subfolders
+    - Removed *.qm translation files since they are recreated automatically
+  * Update the copyright file to include all HTML manuals
+  * Allow build for any architecture (it was linux-any)
+  * Update translations from Launchpad
+  * Remove references to defunct homepage (Closes: #706741, LP: #1179127)
+
+ -- Nick Andrik <nick.andrik@gmail.com>  Wed, 29 May 2013 23:59:28 +0200
+
 acetoneiso (2.3-3) unstable; urgency=low
 
-  * Replace fuse-utils build-dep with fuse, since
-   the package has been renamed (Closes: #698120)
+  * Replace fuse-utils build-dep with fuse, since the package has been renamed
+    (Closes: #698120)
   * Update translations from Launchpad
 
   * Support for hardening
@@ -11,7 +24,7 @@ acetoneiso (2.3-3) unstable; urgency=low
   * Updated debian/copyright in format 1.0
   * Bumped standards version to 3.9.4
 
- -- Nick Andrik <nick.andrik@gmail.com>  Fri, 18 Jan 2013 16:07:42 +0100
+ -- Nick Andrik <nick.andrik@gmail.com>  Fri, 18 Jan 2013 16:06:57 +0100
 
 acetoneiso (2.3-2) unstable; urgency=low
 
