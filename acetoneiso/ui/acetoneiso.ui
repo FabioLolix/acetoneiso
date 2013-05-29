@@ -680,7 +680,7 @@ color: rgb(0, 0, 0);</string>
         </item>
        </layout>
       </widget>
-      <widget class="QWidget" name="tab_2">
+      <!--widget class="QWidget" name="tab_2">
        <attribute name="icon">
         <iconset resource="../acetoneiso.qrc">
          <normaloff>:/images/splash.png</normaloff>:/images/splash.png</iconset>
@@ -720,7 +720,7 @@ color: rgb(0, 0, 0);</string>
          </widget>
         </item>
        </layout>
-      </widget>
+      </widget-->
      </widget>
     </item>
     <item row="1" column="0">
@@ -901,7 +901,7 @@ p, li { white-space: pre-wrap; }
     </property>
     <addaction name="separator"/>
     <addaction name="actionManual"/>
-    <addaction name="actionMake_a_small_donation"/>
+    <!--addaction name="actionMake_a_small_donation"/-->
     <addaction name="actionAbout"/>
    </widget>
    <widget class="QMenu" name="menuConversion">
@@ -1637,7 +1637,7 @@ selection-background-color: rgb(147, 255, 151);</string>
     <string>Unmount</string>
    </property>
   </action>
-  <action name="actionDonate">
+  <!--action name="actionDonate">
    <property name="icon">
     <iconset resource="../acetoneiso.qrc">
      <normaloff>:/images/x-click-but04.gif</normaloff>:/images/x-click-but04.gif</iconset>
@@ -1645,7 +1645,7 @@ selection-background-color: rgb(147, 255, 151);</string>
    <property name="text">
     <string>Donate</string>
    </property>
-  </action>
+  </action-->
   <action name="actionWithout_Account">
    <property name="icon">
     <iconset resource="../acetoneiso.qrc">
@@ -2005,7 +2005,7 @@ selection-background-color: rgb(147, 255, 151);</string>
     <string>Rip CD-Audio to WAV</string>
    </property>
   </action>
-  <action name="actionMake_a_small_donation">
+  <!--action name="actionMake_a_small_donation">
    <property name="icon">
     <iconset resource="../acetoneiso.qrc">
      <normaloff>:/images/x-click-but04.gif</normaloff>:/images/x-click-but04.gif</iconset>
@@ -2013,7 +2013,7 @@ selection-background-color: rgb(147, 255, 151);</string>
    <property name="text">
     <string>Make a small donation</string>
    </property>
-  </action>
+  </action-->
   <action name="actionSha1_check">
    <property name="icon">
     <iconset resource="../acetoneiso.qrc">
