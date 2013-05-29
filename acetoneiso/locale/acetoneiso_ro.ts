@@ -626,7 +626,7 @@ p, li { white-space: pre-wrap; }
         <translation>Scindare</translation>
     </message>
     <message>
-        <source>Merge Splitted Image</source>
+        <source>Merge Split Image</source>
         <translation>imbina imaginile scindate</translation>
     </message>
     <message>
@@ -884,11 +884,11 @@ Demontati unele dintre ele!</translation>
         <translation type="obsolete">AcetoneISO2:veaza imaginile imbinate</translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation>Proces incheiat cu succes!</translation>
     </message>
     <message>
-        <source>Operation succesfully finished!</source>
+        <source>Operation successfully finished!</source>
         <translation type="unfinished">Operatie incheiata cu succes !</translation>
     </message>
     <message>
@@ -904,7 +904,7 @@ a) asigurati-va ca aveti &apos;fuse&apos; activat ,  mergeti aici pentru mai mul
 b)probabil imaginea e una multisector. Incercati in meniul &quot;Convert&quot; din interfata principala.</translation>
     </message>
     <message>
-        <source>Operation succesfully finished!
+        <source>Operation successfully finished!
 To mount the converted file, open a terminal and run as root:
 modprobe hfsplus
 mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
@@ -914,7 +914,7 @@ modprobe hfsplus
 mount -t hfsplus -o loop &lt;imaginea_convertita.img&gt; /dosarul_in_care_doriti_sa_montai_imaginea</translation>
     </message>
     <message>
-        <source>Image succesfully merged</source>
+        <source>Image successfully merged</source>
         <translation>Imaginile au fost imbinate cu succes</translation>
     </message>
     <message>
@@ -954,11 +954,11 @@ Acest instrument nu va functiona pe sisteme de operare pe 64 de biti. Descarcati
         <translation>selectati o imagine pentru a fi stearsa</translation>
     </message>
     <message>
-        <source>Open Image to be splitted</source>
+        <source>Open Image to be split</source>
         <translation>Deschideti imaginea ce urmeaza a fi divizata</translation>
     </message>
     <message>
-        <source>AcetoneISO2::Select Folder where the image will be splitted</source>
+        <source>AcetoneISO2::Select Folder where the image will be split</source>
         <translation type="obsolete">AcetoneISO2::Selectati dosarul in care imaginea va fi divizata</translation>
     </message>
     <message>
@@ -1043,7 +1043,7 @@ Method 1 generally works, if it doesn&apos;t try Method 2.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Encoding Pass 1 has succesfully finished.
+        <source>Encoding Pass 1 has successfully finished.
 Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1533,7 +1533,7 @@ note: it doesn&apos;t make sense to use this feature with multisector images.</s
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>AcetoneISO::Inser cd/dvd device</source>
+        <source>AcetoneISO::Insert cd/dvd device</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -1549,7 +1549,7 @@ note: it doesn&apos;t make sense to use this feature with multisector images.</s
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Operation succesfully finished!
+        <source>Operation successfully finished!
 Find the file in </source>
         <translation type="unfinished"></translation>
     </message>
@@ -1819,7 +1819,7 @@ Clear History?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>All images in History fisically exist!</source>
+        <source>All images in History physically exist!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -1829,7 +1829,7 @@ I&apos;ll remove it from history display.</source>
     </message>
     <message>
         <source>
-This will remove it from history and fisically delete it.</source>
+This will remove it from history and physically delete it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2059,7 +2059,7 @@ However You can burn it later with AcetoneISO burning tools!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Removes all non-existant images from History</source>
+        <source>Removes all non-existent images from History</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2172,7 +2172,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation type="unfinished">Proces incheiat cu succes!</translation>
     </message>
     <message>
@@ -2230,7 +2230,7 @@ Please insert an empty CD-R/RW disc or blank the CD-RW with the appropriate Acet
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>succesfully found in device.</source>
+        <source>successfully found in device.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2375,7 +2375,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>succesfully found in device.</source>
+        <source>successfully found in device.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2384,7 +2384,7 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation type="unfinished">Proces incheiat cu succes!</translation>
     </message>
     <message>
@@ -2495,7 +2495,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>CD-RW succesfully found in device.</source>
+        <source>CD-RW successfully found in device.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2504,7 +2504,7 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation type="unfinished">Proces incheiat cu succes!</translation>
     </message>
     <message>
@@ -2577,7 +2577,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation type="unfinished">Proces incheiat cu succes!</translation>
     </message>
     <message utf8="true">
@@ -2638,7 +2638,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>succesfully found in device.</source>
+        <source>successfully found in device.</source>
         <translation type="unfinished"></translation>
     </message>
     <message utf8="true">
@@ -2840,7 +2840,7 @@ Overwriting the</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Automatically remove non-existant images from History display on restart</source>
+        <source>Automatically remove non-existent images from History display on restart</source>
         <translation type="unfinished"></translation>
     </message>
     <message>

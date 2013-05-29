@@ -18,7 +18,7 @@ void acetoneiso::printOut(int, QProcess::ExitStatus)
 	    restore_all_button_processes(); //riabilita tutti i bottoni disattivati
 	int valore_uscita = MKisofs->exitCode();
 	if(valore_uscita == 0) {
-	QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
+	QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
 	}
 	else {
 	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
@@ -33,7 +33,7 @@ void acetoneiso::printOutisofromcd(int, QProcess::ExitStatus)
 	restore_all_button_processes(); //riabilita tutti i bottoni disattivati
 	int valore_uscita = DD.exitCode();
 	if(valore_uscita == 0)
-	QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
+	QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
 	else
 	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
 	}
@@ -44,7 +44,7 @@ void acetoneiso::printOutflv(int, QProcess::ExitStatus)
 	  restore_all_button_processes(); //riabilita tutti i bottoni disattivati
 	int valore_uscita = FLv->exitCode();
 	if(valore_uscita == 0) {
-	QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
+	QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
 	}
 	else {
 	QMessageBox::critical(this, "AcetoneISO",tr("An error has occured.\nPlease try converting the FLV video with Convert generic video to Xvid AVI feature") );
@@ -59,7 +59,7 @@ void acetoneiso::printOutvidgen(int, QProcess::ExitStatus)
 	  restore_all_button_processes(); //riabilita tutti i bottoni disattivati
 	int valore_uscita = VIdgen->exitCode();
 	if(valore_uscita == 0) {
-	QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
+	QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
 	}
 	else {
 	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
@@ -77,7 +77,7 @@ void acetoneiso::printOutcompress(int, QProcess::ExitStatus)
 	    pushButton_6->setEnabled(true);
 	int valore_uscita = PZip.exitCode();
 	if( valore_uscita == 0 )
-	QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
+	QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
 	else
 	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
 	}
@@ -90,7 +90,7 @@ void acetoneiso::printOutuncompress(int, QProcess::ExitStatus)
 	    pushButton_6->setEnabled(true);
 	int valore_uscita = PZipuncompress.exitCode();
 	if( valore_uscita == 0 )
-	QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
+	QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
 	else
 	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
 	}
@@ -102,7 +102,7 @@ void acetoneiso::printOutcue(int, QProcess::ExitStatus)
 	    restore_all_button_processes(); //riabilita tutti i bottoni disattivati
 	int valore_uscita = CUe.exitCode();
 	if( valore_uscita == 0 )
-	QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
+	QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
 	else
 	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
 	}
@@ -115,7 +115,7 @@ void acetoneiso::printOutsplit(int, QProcess::ExitStatus)
 	     pushButton_6->setEnabled(true);
 	int valore_uscita = SPlit.exitCode();
 	if( valore_uscita == 0 )
-	QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
+	QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
 	else
 	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
 	}
@@ -127,7 +127,7 @@ void acetoneiso::printOutgpg(int, QProcess::ExitStatus)
 	    restore_all_button_processes(); //riabilita tutti i bottoni disattivati
 	int valore_uscita = GPg.exitCode();
 	if(valore_uscita == 0)
-	QMessageBox::information(this, "AcetoneISO",tr("Operation succesfully finished!\nFind the file in ") + QDir::home().path());
+	QMessageBox::information(this, "AcetoneISO",tr("Operation successfully finished!\nFind the file in ") + QDir::home().path());
 	else
 	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
 	}
@@ -142,7 +142,7 @@ void acetoneiso::mergeMSG(int, QProcess::ExitStatus)
 	 restore_all_button_processes(); //riabilita tutti i bottoni disattivati
 	int valore_uscita = CAt.exitCode();
 	if(valore_uscita == 0)
-	QMessageBox::information(this, "AcetoneISO",tr("Image succesfully merged"));
+	QMessageBox::information(this, "AcetoneISO",tr("Image successfully merged"));
 	else
 	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
 	}
@@ -188,7 +188,7 @@ void acetoneiso::printOutextractaudiofromvideo(int, QProcess::ExitStatus)
 	  restore_all_button_processes(); //riabilita tutti i bottoni disattivati
 	int valore_uscita = extractaudiofromvideo->exitCode();
 	if( valore_uscita == 0 ) {
-	QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
+	QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
 	}
 	else {
 	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
@@ -204,7 +204,7 @@ void acetoneiso::printOututube(int, QProcess::ExitStatus)
   restore_all_button_processes(); //riabilita tutti i bottoni disattivati
 int valore_uscita = UTube->exitCode();
 if(valore_uscita == 0) {
-   QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
+   QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
 }
    else {
    QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita)  );
@@ -219,7 +219,7 @@ void acetoneiso::message_extract_finish()
   restore_all_button_processes(); //riabilita tutti i bottoni disattivati
 int valore_uscita = POweriso->exitCode();
 if( valore_uscita == 0 ) {
-   QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
+   QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
 }
 else {
    QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita)  );
@@ -233,7 +233,7 @@ void acetoneiso::printOutMACIMG(int, QProcess::ExitStatus)
   restore_all_button_processes(); //riabilita tutti i bottoni disattivati
 int valore_uscita = MAcimg->exitCode();
 if(valore_uscita == 0) {
-   QMessageBox::information(this, "AcetoneISO",tr("Operation succesfully finished!\n"
+   QMessageBox::information(this, "AcetoneISO",tr("Operation successfully finished!\n"
 						"To mount the converted file, open a terminal and run as root:\n"
 						"modprobe hfsplus\n"
 						"mount -t hfsplus -o loop <converted-image.img> /folder_you_want"));
@@ -250,7 +250,7 @@ void acetoneiso::printOutbackaudio(int, QProcess::ExitStatus)
 	  restore_all_button_processes(); //riabilita tutti i bottoni disattivati
 	int valore_uscita = BAckaudio->exitCode();
 	if( valore_uscita == 0 ) {
-	QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
+	QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
 	}
 	else {
 	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) + tr("\nDid you insert correct CD/DVD device?") );
@@ -264,7 +264,7 @@ void acetoneiso::printOutpsx(int, QProcess::ExitStatus)
 	restore_all_button_processes(); //riabilita tutti i bottoni disattivati
 	int valore_uscita = PSxrip->exitCode(); 
 	if(valore_uscita == 0) {
-	QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
+	QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
 	}
 	else {
 	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) +  tr("\nDid you insert correct CD/DVD device?") );
@@ -279,7 +279,7 @@ void acetoneiso::printOutRAR(int, QProcess::ExitStatus)
 	    pushButton_6->setEnabled(true);
 	int valore_uscita = RAR->exitCode();
 	if(valore_uscita == 0)
-	QMessageBox::information(this, "AcetoneISO",tr("Operation succesfully finished!"));
+	QMessageBox::information(this, "AcetoneISO",tr("Operation successfully finished!"));
 	else
 	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
 	}

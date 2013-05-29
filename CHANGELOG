@@ -170,9 +170,9 @@ Version 2.0.0  24/01/2008
 - added support for localitazion languages: english,italian,polish(jarek),spanish(david palacio)
 - added Backup CD-Audio function
 - removed burning functions | will be back in future?
-- code has been cleaned and splitted into headers
+- code has been cleaned and split into headers
 - service menu support for konqueror
-- kde is no longer a dependencie
+- kde is no longer a dependency
 - added a new "options" tab
 - added option to let the user set an ID when creating an ISO from folder
 - added option to set nautilus file manager as default
@@ -311,7 +311,7 @@ Version 6.5.1 Nano 06/11/2006
  Version 5.0 Ultimate 12/09/2006
   - New GUI. It is now good looking,more functional.
   - Split ISO totally rewritten. It is now possible to choose exactly in MegaByte the dimension
-    of the splitted files. You can also choose the KiloByte measure
+    of the split files. You can also choose the KiloByte measure
   - fixed bug in Burn Image with K3b. Now it correctly writes the image and lets the user choose to write
     to a CD or DVD media
   - added button to Blank a CD/DVD directly in K3b
