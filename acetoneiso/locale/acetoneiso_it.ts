@@ -1488,7 +1488,7 @@ p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p align=&quot;justify&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt; font-weight:600;&quot;&gt;AcetoneISO Subversion&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;xx/11/2010&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;xx/01/2011&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -1504,6 +1504,7 @@ p, li { white-space: pre-wrap; }
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;Romanian: Aparaschivei Florin&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;Hungarian: Sandor Lisovszki&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;German: Johannes Obermayr&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;Spanish: Otniel Watanabe&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt; font-weight:600;&quot;&gt;Special Thanks goes to:&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;All the people that made a donation!&lt;/span&gt;&lt;/p&gt;
@@ -2055,11 +2056,11 @@ Ricorda: poweriso non funziona con sistemi operativi 64-bit. leggi il &quot;Manu
     </message>
     <message>
         <source>Loading GUI...</source>
-        <translation type="obsolete">Caricamento GUI...</translation>
+        <translation type="unfinished">Caricamento GUI...</translation>
     </message>
     <message>
         <source>Loading Options...</source>
-        <translation type="obsolete">Caricamento Opzioni...</translation>
+        <translation type="unfinished">Caricamento Opzioni...</translation>
     </message>
     <message>
         <source>AcetoneISO2::Save DVD Cover</source>
@@ -2976,11 +2977,11 @@ Svuotare Cronologia?</translation>
     </message>
     <message>
         <source>Remove non-existant images from History</source>
-        <translation type="unfinished">Rimuovi immagini fisicamente inesistenti dalla Cronologia</translation>
+        <translation type="obsolete">Rimuovi immagini fisicamente inesistenti dalla Cronologia</translation>
     </message>
     <message>
         <source>Clear History Display</source>
-        <translation type="unfinished">Svuota Display Cronologia</translation>
+        <translation type="obsolete">Svuota Display Cronologia</translation>
     </message>
     <message>
         <source>&amp;Restore</source>
@@ -3277,6 +3278,116 @@ Potrai tuttavia masterizzarla in un secondo momento con le funzionalità di mast
         <source>Burn ISO/TOC/CUE to CD-R/RW</source>
         <translation type="unfinished">Masterizza ISO/TOC/CUE su CD-R/RW</translation>
     </message>
+    <message>
+        <source>Clears History</source>
+        <translation type="unfinished">Pulisci Cronologia</translation>
+    </message>
+    <message>
+        <source>Clear</source>
+        <translation type="unfinished">Pulisci</translation>
+    </message>
+    <message>
+        <source>Removes all non-existant images from History</source>
+        <translation type="unfinished">Rimuove tutte le immagini dalla cronologia che sono fisicamente non più esistenti</translation>
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation type="unfinished">Rimuovi</translation>
+    </message>
+    <message>
+        <source>Torrents</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Open</source>
+        <translation type="unfinished">Apri</translation>
+    </message>
+    <message>
+        <source>Progress</source>
+        <translation type="unfinished">Progresso</translation>
+    </message>
+    <message>
+        <source>Size</source>
+        <translation type="unfinished">Dimensione</translation>
+    </message>
+    <message>
+        <source>Speed</source>
+        <translation type="unfinished">Velocità</translation>
+    </message>
+    <message>
+        <source>ETA</source>
+        <translation type="unfinished">Tempo Stimato</translation>
+    </message>
+    <message>
+        <source>Seeds</source>
+        <translation type="unfinished">Distributori</translation>
+    </message>
+    <message>
+        <source>Leechers</source>
+        <translation type="unfinished">Ricettori</translation>
+    </message>
+    <message>
+        <source>Open URL</source>
+        <translation type="unfinished">Apri URL</translation>
+    </message>
+    <message>
+        <source>Pause</source>
+        <translation type="unfinished">Pausa</translation>
+    </message>
+    <message>
+        <source>Unable to find /usr/bin/aria2c file.
+Please install aria2 package.</source>
+        <translation type="unfinished">Impossibile trovare /usr/bin/aria2c file.
+Installa il pacchetto aria2.</translation>
+    </message>
+    <message>
+        <source>AcetoneISO::Insert Torrent URL</source>
+        <translation type="unfinished">AcetoneISO::Inserisci Torrent URL</translation>
+    </message>
+    <message>
+        <source>Insert Torrent URL:</source>
+        <translation type="unfinished">Inserisci Torrent URL:</translation>
+    </message>
+    <message>
+        <source>Open Torrent</source>
+        <translation type="unfinished">Apri Torrent</translation>
+    </message>
+    <message>
+        <source>Torrent (*.torrent)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Error retrieving torrent file name.</source>
+        <translation type="unfinished">Impossibile reperire il nome del torrent.</translation>
+    </message>
+    <message>
+        <source>Calculating...</source>
+        <translation type="unfinished">In Calcolo...</translation>
+    </message>
+    <message>
+        <source> (File Alloc, Please Wait...)</source>
+        <translation type="unfinished">(File Alloc, Attendere...)</translation>
+    </message>
+    <message>
+        <source>Name</source>
+        <translation type="unfinished">Nome</translation>
+    </message>
+    <message>
+        <source>AcetoneISO::Error</source>
+        <translation type="unfinished">AcetoneISO::Errore</translation>
+    </message>
+    <message>
+        <source>Completed</source>
+        <translation type="unfinished">Completato</translation>
+    </message>
+    <message>
+        <source>Click Mount button to mount an image.</source>
+        <translation type="unfinished">Clicca su Monta per montare un&apos;immagine.</translation>
+    </message>
+    <message>
+        <source>Click Unmount button to unmount:</source>
+        <translation type="unfinished">Clicca su Smonta per smontare:</translation>
+    </message>
 </context>
 <context>
     <name>burniso2cd</name>
@@ -3352,7 +3463,7 @@ Sei sicuro?</translation>
     </message>
     <message>
         <source>Play sound notice at end</source>
-        <translation type="unfinished">Suona notifica al termine</translation>
+        <translation type="obsolete">Suona notifica al termine</translation>
     </message>
     <message>
         <source>Progress:</source>
@@ -3536,7 +3647,7 @@ Installa il programma cue2toc.</translation>
     </message>
     <message>
         <source>Play sound notice at end</source>
-        <translation type="unfinished">Suona notifica al termine</translation>
+        <translation type="obsolete">Suona notifica al termine</translation>
     </message>
     <message>
         <source>Device:</source>
@@ -3835,7 +3946,7 @@ Se pensi che questo sia un bug ti preghiamo di rendercelo noto.</translation>
     </message>
     <message>
         <source>Play sound notice at end</source>
-        <translation type="unfinished">Suona notifica al termine</translation>
+        <translation type="obsolete">Suona notifica al termine</translation>
     </message>
     <message>
         <source>This combobox shows all the cdrom CD-RW capable devices found in your system</source>
@@ -3940,7 +4051,7 @@ Sei sicuro?</translation>
     </message>
     <message>
         <source>Play sound notice at end</source>
-        <translation type="unfinished">Suona notifica al termine</translation>
+        <translation type="obsolete">Suona notifica al termine</translation>
     </message>
     <message>
         <source>No CD/DVD device found capable of writing to DVD-RW discs.

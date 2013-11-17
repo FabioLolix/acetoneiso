@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE TS>
-<TS version="2.0">
+<TS version="2.0" language="es_MX" sourcelanguage="en_US">
 <context>
     <name>about</name>
     <message>
@@ -9,27 +9,27 @@
     </message>
     <message>
         <source>Authors</source>
-        <translation type="unfinished"></translation>
+        <translation>Autores</translation>
     </message>
     <message>
         <source>Contacts</source>
-        <translation type="unfinished"></translation>
+        <translation>Contactos</translation>
     </message>
     <message>
         <source>License</source>
-        <translation type="unfinished"></translation>
+        <translation>Licencia</translation>
     </message>
     <message>
         <source>About AcetoneISO</source>
-        <translation type="unfinished"></translation>
+        <translation>Acerca de AcetoneISO</translation>
     </message>
     <message>
         <source>OK</source>
-        <translation type="unfinished"></translation>
+        <translation>OK</translation>
     </message>
     <message>
         <source>Honor &amp;&amp; Glory</source>
-        <translation type="unfinished"></translation>
+        <translation>Honor y Gloria</translation>
     </message>
     <message>
         <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
@@ -40,7 +40,14 @@ p, li { white-space: pre-wrap; }
 &lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;mailto:acetoneiso@gmail.com&quot;&gt;&lt;span style=&quot; font-size:9pt; text-decoration: underline; color:#0000ff;&quot;&gt;acetoneiso@gmail.com&lt;/span&gt;&lt;/a&gt;&lt;span style=&quot; font-size:9pt;&quot;&gt;&lt;br /&gt;&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt;&quot;&gt;Official Website:&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;http://www.acetoneteam.org/&quot;&gt;&lt;span style=&quot; font-size:9pt; text-decoration: underline; color:#0057ae;&quot;&gt;http://www.acetoneteam.org&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:8pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt;&quot;&gt;Puede contactarnos mediante correo electrónico en:&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;mailto:acetoneiso@gmail.com&quot;&gt;&lt;span style=&quot; font-size:9pt; text-decoration: underline; color:#0000ff;&quot;&gt;acetoneiso@gmail.com&lt;/span&gt;&lt;/a&gt;&lt;span style=&quot; font-size:9pt;&quot;&gt;&lt;br /&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt;&quot;&gt;Sitio Web oficial:&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;http://www.acetoneteam.org/&quot;&gt;&lt;span style=&quot; font-size:9pt; text-decoration: underline; color:#0057ae;&quot;&gt;http://www.acetoneteam.org&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message utf8="true">
         <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
@@ -197,7 +204,15 @@ p, li { white-space: pre-wrap; }
 &lt;p align=&quot;justify&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:10pt; font-style:italic;&quot;&gt;&lt;/p&gt;
 &lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Previous 2006-2009:&lt;/span&gt;&lt;span style=&quot; font-size:10pt; font-style:italic;&quot;&gt;&lt;br /&gt;Fabrizio Di Marco&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt; font-style:italic;&quot;&gt;Marco Di Antonio&lt;/span&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt; &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;El manipulador de imágenes CD/DVD para linux&lt;br /&gt;es creado por:&lt;br /&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Actualmente: &lt;/span&gt;&lt;span style=&quot; font-size:10pt; font-style:italic;&quot;&gt;Marco Di Antonio&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;justify&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:10pt; font-style:italic;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Anteriormente (2006-2009):&lt;/span&gt;&lt;span style=&quot; font-size:10pt; font-style:italic;&quot;&gt;&lt;br /&gt;Fabrizio Di Marco&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt; font-style:italic;&quot;&gt;Marco Di Antonio&lt;/span&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt; &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
@@ -207,7 +222,13 @@ p, li { white-space: pre-wrap; }
 &lt;p align=&quot;justify&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt; font-weight:600;&quot;&gt;AcetoneISO Subversion&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;xx/11/2010&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation type="obsolete">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;justify&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt; font-weight:600;&quot;&gt;AcetoneISO Subversión&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;xx/11/2010&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
@@ -222,6 +243,71 @@ p, li { white-space: pre-wrap; }
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;Romanian: Aparaschivei Florin&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;Hungarian: Sandor Lisovszki&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;German: Johannes Obermayr&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt; font-weight:600;&quot;&gt;Special Thanks goes to:&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;All the people that made a donation!&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;All package mantainers.&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;All people that submitted bug-reports, patches and suggestions.&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;Irc #qt channel on irc.freenode.net for all their help on C++ and Qt4&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;Trolltech for releasing such a wonderful framework, Qt4!&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;All the open source tools AcetoneISO uses, this includes: fuseiso, mencoder, mplayer, mencoder, dd, cdrdao, wodim, growisofs, youtube-dl, 7z, ffmpeg, gnupg, dvd+r-format and more!&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;And finally... a big thanks goes to You for using our software!&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;Thanks to all of You,&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt; font-weight:600;&quot;&gt;The AcetoneISO Team&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation type="obsolete">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt; font-weight:600;&quot;&gt;Traductores:&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;Italiano: Autores originales&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;Checo: Hanz&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;Ruso: Arseniy Muravyev&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;Polaco: Jarek&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;Rumano: Aparaschivei Florin&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;Húngaro: Sandor Lisovszki&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;Alemán: Johannes Obermayr&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt; font-weight:600;&quot;&gt;Agradecimentos especiales para:&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;Todas las personas que hicieron una donación!&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;Los que mantienen los paquetes.&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;Todas las personas que enviaron reportes de errores, parches y sugerencias&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;IRC #qt channel on irc.freenode.net por toda su ayuda con C++ y Qt4&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;Trolltech por crear un framework tan maravilloso, Qt4!&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;Todas las heramientas open source que AcetoneISO utiliza, éstas incluyen: fuseiso, mencoder, mplayer, mencoder, dd, cdrdao, wodim, growisofs, youtube-dl, 7z, ffmpeg, gnupg, dvd+r-format and more!&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;Y finalmente... muchas gracias a tí por usar nuestro software!&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;Gracias a todos.&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt; font-weight:600;&quot;&gt;El equipo de AcetoneISO&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;justify&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt; font-weight:600;&quot;&gt;AcetoneISO Subversion&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;xx/01/2011&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;justify&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt; font-weight:600;&quot;&gt;AcetoneISO Subversión&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;xx/11/2010&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt; {3C?} {4.0/?} {3.?} {40/?} {1&quot;?} {9p?} {400;?} {0p?} {0p?} {0p?} {0p?} {0;?} {0p?} {8p?} {0p?} {0p?} {0p?} {0p?} {0;?} {0p?} {10p?} {600;?} {0p?} {0p?} {0p?} {0p?} {0;?} {0p?} {10p?} {01/2011&lt;?}</translation>
+    </message>
+    <message>
+        <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt; font-weight:600;&quot;&gt;Translators:&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;Italian: Original Authors&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;Czech: Hanz&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;Russian: Arseniy Muravyev&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;Polish: Jarek&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;Romanian: Aparaschivei Florin&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;Hungarian: Sandor Lisovszki&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;German: Johannes Obermayr&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;Spanish: Otniel Watanabe&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt; font-weight:600;&quot;&gt;Special Thanks goes to:&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:8pt;&quot;&gt;All the people that made a donation!&lt;/span&gt;&lt;/p&gt;
@@ -256,11 +342,11 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>unmount</source>
-        <translation type="unfinished">Desmontar</translation>
+        <translation>Desmontar</translation>
     </message>
     <message>
         <source>database</source>
-        <translation type="unfinished">Base de datos</translation>
+        <translation>Base de datos</translation>
     </message>
     <message>
         <source>Double click to mount image</source>
@@ -460,7 +546,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Burn CUE</source>
-        <translation type="unfinished">Quemar CUE</translation>
+        <translation>Grabar CUE</translation>
     </message>
     <message>
         <source>Blank CD</source>
@@ -528,7 +614,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Burn TOC</source>
-        <translation type="unfinished">Quemar TOC</translation>
+        <translation>Grabar TOC</translation>
     </message>
     <message>
         <source>Open Image</source>
@@ -600,7 +686,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Md5 (*.md5)</source>
-        <translation type="unfinished">MD5 (*.md5)</translation>
+        <translation>MD5 (*.md5)</translation>
     </message>
     <message>
         <source>AcetoneISO2::Select Parts</source>
@@ -612,7 +698,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Open Image to be splitted</source>
-        <translation type="unfinished">Abrir imagen para dividir</translation>
+        <translation>Seleccione imagen a dividir</translation>
     </message>
     <message>
         <source>AcetoneISO2::Select Folder where the image will be splitted</source>
@@ -628,11 +714,11 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Open Compressed Image</source>
-        <translation type="unfinished">Abrir imagen comprimida</translation>
+        <translation>Abrir imagen comprimida</translation>
     </message>
     <message>
         <source>Image Files (*.7z)</source>
-        <translation type="unfinished">Imágenes (*.7z)</translation>
+        <translation>Archivos de imágenes (*.7z)</translation>
     </message>
     <message>
         <source>AcetoneISO2::Select Folder where the uncompressed Image will be saved</source>
@@ -640,7 +726,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Select DVD-Movie to Play</source>
-        <translation type="unfinished">Seleccione la película DVD a reproducir</translation>
+        <translation>Seleccione la película DVD a reproducir</translation>
     </message>
     <message>
         <source>DVD-Movie Image (*.iso *.bin *.img *.mdf)</source>
@@ -688,29 +774,29 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Select from where to extract Boot Image:</source>
-        <translation type="unfinished">Seleccione donde extraer la imagen de Boot:</translation>
+        <translation>Seleccione de donde extraer la imagen de arranque:</translation>
     </message>
     <message>
         <source>ISO File</source>
-        <translation type="unfinished">Archivo ISO</translation>
+        <translation>Archivo ISO</translation>
     </message>
     <message>
         <source>CD/DVD</source>
-        <translation type="unfinished">CD/DVD</translation>
+        <translation>CD/DVD</translation>
     </message>
     <message>
         <source>Image Files (*.iso)</source>
-        <translation type="unfinished">Archivo imagen (*.iso)</translation>
+        <translation>Archivos de imagen (*.iso)</translation>
     </message>
     <message>
         <source>AcetoneISO2::Save boot image</source>
-        <translation type="unfinished">AcetoneISO2::Guardar imagen de boot</translation>
+        <translation>AcetoneISO2::Guardar imagen arrancable</translation>
     </message>
     <message>
         <source>All Virtual Drives are busy,
 Unmount some Virtual Drive first!</source>
-        <translation type="unfinished">Todas las unidades virtuales están ocupadas.
-¡Desmonte alguna unidade virtual primero!</translation>
+        <translation>Todas las unidades virtuales están ocupadas.
+¡Primero desmonte una unidad virtual!</translation>
     </message>
     <message>
         <source>select an image to unmount</source>
@@ -722,11 +808,11 @@ Unmount some Virtual Drive first!</source>
     </message>
     <message>
         <source>no cdrdao found in /usr/bin</source>
-        <translation type="unfinished">No se encontró cdrdao en /usr/bin</translation>
+        <translation>No se encontró cdrdao en /usr/bin</translation>
     </message>
     <message>
         <source>no 7z found in /usr/bin</source>
-        <translation type="unfinished">No se encontró 7z en /usr/bin</translation>
+        <translation>No se encontró 7z en /usr/bin</translation>
     </message>
     <message>
         <source>no split file found in /usr/bin</source>
@@ -734,7 +820,7 @@ Unmount some Virtual Drive first!</source>
     </message>
     <message>
         <source>no 7z found in /usr/bin, please install p7zip-full package</source>
-        <translation type="unfinished">No se encontró 7z en /usr/bin. Por favor instale el paquete p7zip-full</translation>
+        <translation>No se encontró 7z en /usr/bin, Por favor instale el paquete p7zip-full</translation>
     </message>
     <message>
         <source> mounted</source>
@@ -746,11 +832,11 @@ Unmount some Virtual Drive first!</source>
     </message>
     <message>
         <source>The folder </source>
-        <translation type="unfinished">La carpeta</translation>
+        <translation>La carpeta</translation>
     </message>
     <message>
         <source> is not mounted!</source>
-        <translation type="unfinished">¡no está montada!</translation>
+        <translation> ¡no está montada!</translation>
     </message>
     <message>
         <source> is already mounted!</source>
@@ -794,7 +880,7 @@ De otra manera tomará mucho tiempo pero se borrarán físicamente los archivos 
     </message>
     <message>
         <source>Process Succesfully Finished!</source>
-        <translation type="unfinished">¡Proceso terminado exitosamente!</translation>
+        <translation>¡Proceso terminado exitosamente!</translation>
     </message>
     <message>
         <source>DVD-Movie </source>
@@ -806,11 +892,11 @@ De otra manera tomará mucho tiempo pero se borrarán físicamente los archivos 
     </message>
     <message>
         <source>Poweriso downloaded and extracted!</source>
-        <translation type="unfinished">¡Poweriso ha sido descargado y extraido!</translation>
+        <translation>¡Poweriso ha sido descargado y extraído!</translation>
     </message>
     <message>
         <source>select an image to delete</source>
-        <translation type="unfinished">Seleccione una imagen para borrar</translation>
+        <translation>Seleccione la imagen a borrar</translation>
     </message>
     <message>
         <source>DMG image mounted</source>
@@ -822,7 +908,7 @@ De otra manera tomará mucho tiempo pero se borrarán físicamente los archivos 
     </message>
     <message>
         <source>Image succesfully merged</source>
-        <translation type="unfinished">Imagen unida exitosamente</translation>
+        <translation>Imagen unida exitosamente</translation>
     </message>
     <message>
         <source>Please note that this tool only works for normal DATA CD/DVD.
@@ -844,612 +930,640 @@ Remember: this tool won&apos;t run on 64-bit Operating System. Download IAT soft
     </message>
     <message>
         <source>Convert MacOs Image</source>
-        <translation type="unfinished"></translation>
+        <translation>Convertir imagen MacOs</translation>
     </message>
     <message>
         <source>Encrypted Image ( *.gpg)</source>
-        <translation type="unfinished"></translation>
+        <translation>Imagen encriptada (*.gpg)</translation>
     </message>
     <message>
         <source>ISO ID</source>
-        <translation type="unfinished"></translation>
+        <translation>ID de ISO</translation>
     </message>
     <message>
         <source>Please insert an ID for the ISO</source>
-        <translation type="unfinished"></translation>
+        <translation>Porfavor seleccione un ID para el ISO</translation>
     </message>
     <message>
         <source>Image Files (*.bin *.img)</source>
-        <translation type="unfinished"></translation>
+        <translation>Archivos de Imagen (*.bin *.img)</translation>
     </message>
     <message>
         <source> can&apos;t be mounted</source>
-        <translation type="unfinished"></translation>
+        <translation> no puede ser montado</translation>
     </message>
     <message>
         <source>Operation succesfully finished!
 To mount the converted file, open a terminal and run as root:
 modprobe hfsplus
 mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
-        <translation type="unfinished"></translation>
+        <translation>Operación completada satisfactiriamente!
+Para montar la imagen convertida, abra una terminal y ejecute como root:
+modprobe hfsplus
+mount -t hfsplus -o loop &lt;imagen-convertida.img&gt; /folder_deseado</translation>
     </message>
     <message>
         <source>DVD-Movie Image (*.iso *.bin *.img *.mdf *.nrg)</source>
-        <translation type="unfinished"></translation>
+        <translation>Imagen de Película-DVD (*.iso *.bin *.img *.mdf *.nrg)</translation>
     </message>
     <message>
         <source>select an image to unmount from the virtual-drives display</source>
-        <translation type="unfinished"></translation>
+        <translation>seleccione una imagen a desmontar del visualizador de dispositivos virtuales</translation>
     </message>
     <message>
         <source>Manual Umount</source>
-        <translation type="unfinished"></translation>
+        <translation>Umont manual</translation>
     </message>
     <message>
         <source>Encrypt Image</source>
-        <translation type="unfinished"></translation>
+        <translation>Encriptar imagen</translation>
     </message>
     <message>
         <source>Mount in a specified folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Montar en la carpeta especificada</translation>
     </message>
     <message>
         <source>Compress Image</source>
-        <translation type="unfinished"></translation>
+        <translation>Comprimir imagen</translation>
     </message>
     <message>
         <source>MS-DOS Boot</source>
-        <translation type="unfinished"></translation>
+        <translation>Arranque de MS-DOS</translation>
     </message>
     <message>
         <source>Convert Image to ISO</source>
-        <translation type="unfinished"></translation>
+        <translation>Convertir imagen a ISO</translation>
     </message>
     <message>
         <source>Generate ISO from folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Generar ISO desde carpeta</translation>
     </message>
     <message>
         <source>Rip a PSX1 game for epsxe/psx emulators</source>
-        <translation type="unfinished"></translation>
+        <translation>Ripear un juego de PSX1 para los emuladores epsxe/psx</translation>
     </message>
     <message>
         <source>Split</source>
-        <translation type="unfinished"></translation>
+        <translation>Dividir</translation>
     </message>
     <message>
         <source>Merge Splitted Image</source>
-        <translation type="unfinished"></translation>
+        <translation>Unir imagen dividia</translation>
     </message>
     <message>
         <source>Encrypt</source>
-        <translation type="unfinished"></translation>
+        <translation>Encriptar</translation>
     </message>
     <message>
         <source>Decrypt</source>
-        <translation type="unfinished"></translation>
+        <translation>Desencriptar</translation>
     </message>
     <message>
         <source>Mount</source>
-        <translation type="unfinished"></translation>
+        <translation>Montar</translation>
     </message>
     <message>
         <source>Unmount</source>
-        <translation type="unfinished"></translation>
+        <translation>Desmontar</translation>
     </message>
     <message>
         <source>Extract Image Content to a folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Extrar el contenido de la imagen a una carpeta</translation>
     </message>
     <message>
         <source>Compress</source>
-        <translation type="unfinished"></translation>
+        <translation>Comprimir</translation>
     </message>
     <message>
         <source>Uncompress</source>
-        <translation type="unfinished"></translation>
+        <translation>Descomprimir</translation>
     </message>
     <message>
         <source>Generate Cue for BIN/IMG images</source>
-        <translation type="unfinished"></translation>
+        <translation>Generar CUE desde imagenes BIN/IMG</translation>
     </message>
     <message>
         <source>Image Files (*.iso *.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d *.dmg)</source>
-        <translation type="unfinished"></translation>
+        <translation>Archivos de imagen (*.iso *.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d *.dmg)</translation>
     </message>
     <message>
         <source>Image Files (*.dmg)</source>
-        <translation type="unfinished"></translation>
+        <translation>Archivos de imagen (*.dmg)</translation>
     </message>
     <message>
         <source>Boot</source>
-        <translation type="unfinished"></translation>
+        <translation>Arranque</translation>
     </message>
     <message>
         <source>Please Unmount the movie first</source>
-        <translation type="unfinished"></translation>
+        <translation>Por favor desmonte la película primero</translation>
     </message>
     <message>
         <source>Choose a method to play the movie.
 Method 1 generally works, if it doesn&apos;t try Method 2.</source>
-        <translation type="unfinished"></translation>
+        <translation>Escoga un método para reproducir la película.
+El Método 1 generalmente funciona, si no, intente con el Método 2.</translation>
     </message>
     <message>
         <source>Method 1</source>
-        <translation type="unfinished"></translation>
+        <translation>Método 1</translation>
     </message>
     <message>
         <source>Method 2</source>
-        <translation type="unfinished"></translation>
+        <translation>Método 2</translation>
     </message>
     <message>
         <source>Mount UDF ISO</source>
-        <translation type="unfinished"></translation>
+        <translation>Montar ISO UDF</translation>
     </message>
     <message>
         <source>Convert FLV 2 AVI</source>
-        <translation type="unfinished"></translation>
+        <translation>Convertir FLV a AVI</translation>
     </message>
     <message>
         <source>Please be sure the DVD disc is inserted in device and then press OK.</source>
-        <translation type="unfinished"></translation>
+        <translation>Por favor asegúrese de que el DVD está dentro del dispositivo y presione OK.</translation>
     </message>
     <message>
         <source>Encoding Pass 1 has succesfully finished.
 Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
-        <translation type="unfinished"></translation>
+        <translation>La pasada 1 ha concluido exitosamente.
+Ahora se procederá con la pasada 1. Por favor eliga el bitrate en el siguiente cuadro de diálogo y escoga donde guardar el video.</translation>
     </message>
     <message>
         <source>Please insert Bitrate. Higher bitrate means more quality but will generate a bigger file.</source>
-        <translation type="unfinished"></translation>
+        <translation>Por favor inserte un bitrate. Un bitrate alto significa más calidad pero generará un archivo mas grande.</translation>
     </message>
     <message>
         <source>Video (*.avi)</source>
-        <translation type="unfinished"></translation>
+        <translation>Video (*.avi)</translation>
     </message>
     <message>
         <source>Select Video</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleccione video</translation>
     </message>
     <message>
         <source>Please insert the Fixed Quant number.
 Lowering the number will result in a higher quality video.</source>
-        <translation type="unfinished"></translation>
+        <translatorcomment>I don&apos;t know what &quot;Fixed Quant number&quot; means</translatorcomment>
+        <translation type="unfinished">Por favor inserte el Fixed Quant number.
+Reducir el numero se traducirá en un video de mayor calidad.</translation>
     </message>
     <message>
         <source>Convert generic video 2 Xvid AVI</source>
-        <translation type="unfinished"></translation>
+        <translation></translation>
     </message>
     <message>
         <source>Rip DVD 2 Xvid AVI</source>
-        <translation type="unfinished"></translation>
+        <translation>Ripear DVD a AVI Xvid</translation>
     </message>
     <message>
         <source>Select FLV Video</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleccionar video FLV</translation>
     </message>
     <message>
         <source>Video Files (*.flv )</source>
-        <translation type="unfinished"></translation>
+        <translation>Archivos de video (*.flv)</translation>
     </message>
     <message>
         <source>An error has occured.
 Please try converting the FLV video with Convert generic video to Xvid AVI feature</source>
-        <translation type="unfinished"></translation>
+        <translation>Ha ocurrido un error.
+Por favor intente convertir el video FLV con la opción Convertir video genérico a AVI Xvid</translation>
     </message>
     <message>
         <source>YouTube Download Video</source>
-        <translation type="unfinished"></translation>
+        <translatorcomment>Is YouTube Download a service or should it be translated as &quot;Download a Youtube Video&quot;?</translatorcomment>
+        <translation>Video de YouTube Download</translation>
     </message>
     <message>
         <source>Insert YouTube&apos;s URL:
 Note: YouTube&apos;s server is often very slow, big files can require a lot of time to download!</source>
-        <translation type="unfinished"></translation>
+        <translation>Inserta URL de YouTube:
+Nota: Los servidores de YouTube por lo general son muy lentos, ¡archivos grandes pueden requerir mucho tiempo para descargarse!</translation>
     </message>
     <message>
         <source>Video (*.flv)</source>
-        <translation type="unfinished"></translation>
+        <translation>Video (*.flv)</translation>
     </message>
     <message>
         <source>&amp;File</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Archivo</translation>
     </message>
     <message>
         <source>&amp;Utilities</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Utilidades</translation>
     </message>
     <message>
         <source>&amp;Help</source>
-        <translation type="unfinished"></translation>
+        <translation>A&amp;yuda</translation>
     </message>
     <message>
         <source>Generate ISO from CD/DVD and it is:</source>
-        <translation type="unfinished"></translation>
+        <translation>Generar ISO desde CD/DVD</translation>
     </message>
     <message>
         <source>Play DVD image</source>
-        <translation type="unfinished"></translation>
+        <translation>Reproducir imagen de DVD</translation>
     </message>
     <message>
         <source>O&amp;ptions</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Opciones</translation>
     </message>
     <message>
         <source>&amp;Open</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Abrir</translation>
     </message>
     <message>
         <source>Play</source>
-        <translation type="unfinished"></translation>
+        <translation>Reproducir</translation>
     </message>
     <message>
         <source>Donate</source>
-        <translation type="unfinished"></translation>
+        <translation>Donar</translation>
     </message>
     <message>
         <source>Anonymous Login</source>
-        <translation type="unfinished"></translation>
+        <translation>Inicio de sesión anónima</translation>
     </message>
     <message>
         <source>User Account Login</source>
-        <translation type="unfinished"></translation>
+        <translation>Inicio de sesión de usuario</translation>
     </message>
     <message>
         <source>CD</source>
-        <translation type="unfinished"></translation>
+        <translation>CD</translation>
     </message>
     <message>
         <source>DVD</source>
-        <translation type="unfinished"></translation>
+        <translation>DVD</translation>
     </message>
     <message>
         <source>to CD</source>
-        <translation type="unfinished"></translation>
+        <translation>a CD</translation>
     </message>
     <message>
         <source>to DVD</source>
-        <translation type="unfinished"></translation>
+        <translation>a DVD</translation>
     </message>
     <message>
         <source>Copy a normal CD/DVD data</source>
-        <translation type="unfinished"></translation>
+        <translation>Copiar un CD/DVD de datos</translation>
     </message>
     <message>
         <source>Copy a CD Audio</source>
-        <translation type="unfinished"></translation>
+        <translation>Copiar un CD de audio</translation>
     </message>
     <message>
         <source>Copy a protected PC Game CD/DVD</source>
-        <translation type="unfinished"></translation>
+        <translation>Copiar un juego CD/DVD de PC protegido</translation>
     </message>
     <message>
         <source>a standard data CD/DVD</source>
-        <translation type="unfinished"></translation>
+        <translation>CD/DVD de datos estándar</translation>
     </message>
     <message>
         <source>a CD Audio</source>
-        <translation type="unfinished"></translation>
+        <translation>CD de audio</translation>
     </message>
     <message>
         <source>a Playstation 1 Game</source>
-        <translation type="unfinished"></translation>
+        <translation>Juego de Playstation 1</translation>
     </message>
     <message>
         <source>a protected PC Game CD/DVD</source>
-        <translation type="unfinished"></translation>
+        <translation>Juego CD/DVD de PC protegido</translation>
     </message>
     <message>
         <source>a DVD Video</source>
-        <translation type="unfinished"></translation>
+        <translation>DVD de video</translation>
     </message>
     <message>
         <source>Copy a DVD Video</source>
-        <translation type="unfinished"></translation>
+        <translation>Copiar un DVD de video</translation>
     </message>
     <message>
         <source>Copy a Playstation 1 Game</source>
-        <translation type="unfinished"></translation>
+        <translation>Copiar un juego de Playstation 1</translation>
     </message>
     <message>
         <source>
 Did you insert correct CD/DVD device?</source>
-        <translation type="unfinished"></translation>
+        <translation>
+Insertó el dispositivo de CD/DVD correcto?</translation>
     </message>
     <message>
         <source>Without Poweriso you won&apos;t be able to convert and extract images to ISO or folders!</source>
-        <translation type="unfinished"></translation>
+        <translation>Sin Poweriso no sera capaz de convertir y extraer imagenes a ISO o a carpetas!</translation>
     </message>
     <message>
         <source>
 Please see the log file in   </source>
-        <translation type="unfinished"></translation>
+        <translation>
+Por favor vea el archivo de registro en   </translation>
     </message>
     <message>
         <source>You are about to delete </source>
-        <translation type="unfinished"></translation>
+        <translation>Está a punto de borrar</translation>
     </message>
     <message>
         <source>
 Are You sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>
+Está seguro?</translation>
     </message>
     <message>
         <source>Yes</source>
-        <translation type="unfinished"></translation>
+        <translation>Sí</translation>
     </message>
     <message>
         <source>No way!</source>
-        <translation type="unfinished"></translation>
+        <translation>De ninguna manera!</translation>
     </message>
     <message>
         <source>no genisoimage found in /usr/bin</source>
-        <translation type="unfinished"></translation>
+        <translation>No se encontró genisoimage en /usr/bin</translation>
     </message>
     <message>
         <source>The image </source>
-        <translation type="unfinished"></translation>
+        <translation>La imagen</translation>
     </message>
     <message>
         <source> can&apos;t be mounted. You must convert it to ISO or extract content to a folder.
 Please choose what to do:</source>
-        <translation type="unfinished"></translation>
+        <translation>no puede ser montada. Debe convertirla a ISO o extraer el contenido a una carpeta.
+Por favor eliga lo que desea hacer:</translation>
     </message>
     <message>
         <source> Convert to ISO </source>
-        <translation type="unfinished"></translation>
+        <translation> Convertir a ISO</translation>
     </message>
     <message>
         <source> Extract image to a folder </source>
-        <translation type="unfinished"></translation>
+        <translation> Extraer imagen a una carpeta </translation>
     </message>
     <message>
         <source>Please insert the Byte Size.
 Leaving default is the best solution!</source>
-        <translation type="unfinished"></translation>
+        <translatorcomment>Didn&apos;t know how to to translate &quot;Byte Size&quot;</translatorcomment>
+        <translation>Por favor seleccione el Byte Size.
+Dejar el valor por defecto es la mejor solución!</translation>
     </message>
     <message>
         <source>Please insert your YouTube&apos;s username</source>
-        <translation type="unfinished"></translation>
+        <translation>Por favor inserte su nombre de usuario de YouTube</translation>
     </message>
     <message>
         <source>your username</source>
-        <translation type="unfinished"></translation>
+        <translation>su nombre de usuario</translation>
     </message>
     <message>
         <source>Please insert your YouTube&apos;s password</source>
-        <translation type="unfinished"></translation>
+        <translation>Por favor inserte su contraseña de YouTube</translation>
     </message>
     <message>
         <source>Select a format type:
 Fast method is recommended.</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleccione el tipo de formateo:
+El método rápido es recomendado.</translation>
     </message>
     <message>
         <source>Fast</source>
-        <translation type="unfinished"></translation>
+        <translation>Rápido</translation>
     </message>
     <message>
         <source>Complete</source>
-        <translation type="unfinished"></translation>
+        <translation>Completo</translation>
     </message>
     <message>
         <source>No</source>
-        <translation type="unfinished"></translation>
+        <translation>No</translation>
     </message>
     <message>
         <source>Please insert the erasing speed:</source>
-        <translation type="unfinished"></translation>
+        <translation>Por favor seleccione la velocidad de borrado:</translation>
     </message>
     <message>
         <source>Unable to unmount the CD/DVD device.
 Be sure there is no process that is locking the device.
 Please click on Cancel button in the next dialog.</source>
-        <translation type="unfinished"></translation>
+        <translation>Incapaz desmontar el dispositivo CD/DVD.
+Asegúrese de que no hay un proceso bloqueando el dispositivo.
+Por favor haga click en el botón de cancelar en el siguiente diálogo.</translation>
     </message>
     <message>
         <source>This utility will not do a 1:1 copy of your game! It will simply skip copyprotection errors.
 You will need a no-cd fix cd/dvd to make the game work also known as crack.
 Note: if the game is very old and uses a mixed data/audio file system, this utility won&apos;t work. Sorry :(</source>
-        <translation type="unfinished"></translation>
+        <translation>Ésta utilidad no haŕa una copia 1:1 de su juego! Simplemente omitirá los errores de copia por protección.
+Necesitará un no-cd fix(también conocido como crack) para hacer funcionar el juego.
+Nota: si el juego es muy viejo y usa un sistema de archivos de datos/audio mixto, esta utilidad no funcionará. Disculpas :(</translation>
     </message>
     <message>
         <source>Please specify your CD/DVD mount point. If you aren&apos;t sure just leave default.
 Typical mount points are:
 /media/cdrom or /media/cdrom0 or /media/cdrom1 and follow this symbolism.</source>
-        <translation type="unfinished"></translation>
+        <translation>Por favor especifique el punto de montaje de su CD/DVD. Si no está seguro deje el valor por defecto.
+Los puntos de montaje típicos son:
+/media/cdrom o /media/cdrom0 o /media/cdrom1, siga éste simbolismo.</translation>
     </message>
     <message>
         <source>AcetoneISO</source>
-        <translation type="unfinished"></translation>
+        <translation>AcentoneISO</translation>
     </message>
     <message>
         <source>Real time updates from the net</source>
-        <translation type="unfinished"></translation>
+        <translation>Actualizaciones en tiempo real desde la red</translation>
     </message>
     <message>
         <source>http://www.acetoneteam.org/clients.html</source>
-        <translation type="unfinished"></translation>
+        <translation>http://www.acetoneteam.org/clients.html</translation>
     </message>
     <message>
         <source>Click to mount an image</source>
-        <translation type="unfinished"></translation>
+        <translation>De clic para desmontar una imagen</translation>
     </message>
     <message>
         <source>Click a mounted image on the display to unmount it</source>
-        <translation type="unfinished"></translation>
+        <translation>De clic a una imagen montada para desmontarla</translation>
     </message>
     <message>
         <source>&amp;Image Conversion</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Conversión de imágenes</translation>
     </message>
     <message>
         <source>&amp;Video</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Video</translation>
     </message>
     <message>
         <source>&amp;Audio</source>
-        <translation type="unfinished"></translation>
+        <translation>A&amp;udio</translation>
     </message>
     <message>
         <source>Split Image in Volumes</source>
-        <translation type="unfinished"></translation>
+        <translation>Dividir imagen en volúmenes</translation>
     </message>
     <message>
         <source>search:</source>
-        <translation type="unfinished"></translation>
+        <translation>buscar:</translation>
     </message>
     <message>
         <source>type a letter/s to filter the search</source>
-        <translation type="unfinished"></translation>
+        <translation>tecleé las letras a filtrar de la búsqueda</translation>
     </message>
     <message>
         <source>Double click to mount. Right click for context menu</source>
-        <translation type="unfinished"></translation>
+        <translation>Doble clic para montar. Clic derecho para el menú contextual</translation>
     </message>
     <message>
         <source>select an image on display to delete</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleccione una imagen para borrar</translation>
     </message>
     <message>
         <source>Click to update  database&apos;s display</source>
-        <translation type="unfinished"></translation>
+        <translation>De clic para actualizar la base de datos</translation>
     </message>
     <message>
         <source>PornoTube Download Video</source>
-        <translation type="unfinished"></translation>
+        <translation>Video de PornoTube Download</translation>
     </message>
     <message>
         <source>MetaCafe Download Video</source>
-        <translation type="unfinished"></translation>
+        <translation>Video de MetaCafe Download</translation>
     </message>
     <message>
         <source>Rip CD Audio 2 MP3</source>
-        <translation type="unfinished"></translation>
+        <translation>Ripear Cd de audio a MP3</translation>
     </message>
     <message>
         <source>Convert WMA 2 MP3</source>
-        <translation type="unfinished"></translation>
+        <translation>Convertir WMA a MP3</translation>
     </message>
     <message>
         <source>Convert WAV 2 MP3</source>
-        <translation type="unfinished"></translation>
+        <translation>Convertir WAV a MP3</translation>
     </message>
     <message>
         <source>Extract</source>
-        <translation type="unfinished"></translation>
+        <translation>Extraer</translation>
     </message>
     <message>
         <source>Extract a RAR password protected</source>
-        <translation type="unfinished"></translation>
+        <translation>Extraer un RAR protegido por contraseña</translation>
     </message>
     <message>
         <source>ISO 2 CSO</source>
-        <translation type="unfinished"></translation>
+        <translation>ISO a CSO</translation>
     </message>
     <message>
         <source>CSO 2 ISO</source>
-        <translation type="unfinished"></translation>
+        <translation>CSO a ISO</translation>
     </message>
     <message>
         <source>Extract Audio from a Video file</source>
-        <translation type="unfinished"></translation>
+        <translation>Extraer audio desde archivo de video</translation>
     </message>
     <message>
         <source>AcetoneISO::Insert cd/dvd device</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Insertar dispositivo CD/DVD</translation>
     </message>
     <message>
         <source>AcetoneISO::Save BIN Audio file</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Guardar archivo BIN de audio</translation>
     </message>
     <message>
         <source>AcetoneISO::Select Image to compress</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Seleccionar imagen a comprimir</translation>
     </message>
     <message>
         <source>Image Files (*.iso *.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d *.gpg)</source>
-        <translation type="unfinished"></translation>
+        <translation>Archivos de imagen (*.iso *.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d *.gpg)</translation>
     </message>
     <message>
         <source>AcetoneISO::Save Compressed Image</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Guardar imagen comprimida</translation>
     </message>
     <message>
         <source>AcetoneISO::Select Folder where the uncompressed Image will be saved</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Seleccionar carpeta donde la imagen descomprimida será guardada</translation>
     </message>
     <message>
         <source>Open RAR password protected</source>
-        <translation type="unfinished"></translation>
+        <translation>Abrir RAR protegido por contraseña</translation>
     </message>
     <message>
         <source>RAR File (*.rar *.rev *.r00)</source>
-        <translation type="unfinished"></translation>
+        <translation>Archivo RAR (*-.rar *.rev *.r00)</translation>
     </message>
     <message>
         <source>AcetoneISO::Insert password</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Insertar contraseña</translation>
     </message>
     <message>
         <source>Please insert the password of the RAR archive</source>
-        <translation type="unfinished"></translation>
+        <translation>Por favor inserte la contraseña del archivo RAR</translation>
     </message>
     <message>
         <source>AcetoneISO::Select Folder where the uncompressed RAR will be extracted</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Seleccionar carpeta donde el RAR descomprimido será extraído</translation>
     </message>
     <message>
         <source>no unrar-nonfree found in /usr/bin. Please install unrar-nonfree package.</source>
-        <translation type="unfinished"></translation>
+        <translation>No se encotroó unrar-nonfree en /usr/bin. Por favor instale el paquete unrar-nonfree.</translation>
     </message>
     <message>
         <source>AcetoneISO::Save ISO file</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Guardar archivo ISO</translation>
     </message>
     <message>
         <source>It is highly recommended to use &quot;Extract to folder&quot; feature.
 This is because the converted ISO image is not a true ISO-9660 filesystem and requires to be mounted from terminal. A loaded hfsplus module is also needed.
 Extracting the image contents to a folder is way easier and faster, and if you need you can always convert the folder to ISO in a second moment with AcetoneISO!
 Choose what to do:  </source>
-        <translation type="unfinished"></translation>
+        <translation>Es altamente recomendable utilizar la opción &quot;Extraer a carpeta&quot;.
+Esto es porque la imagen ISO convertida no es un verdadero sistema de archivos ISO-9660 y requiere ser montado desde una terminal. Un módulo hfsplus cargado es también necesario.
+Extraer el contenido de la imagen a una carpeta es mucho más fácil y rápido, y si lo necesitas siempre puedes convertir la carpeta a ISO con AcetoneISO!.
+Seleccione que hacer:  </translation>
     </message>
     <message>
         <source> Extract to folder (best solution) </source>
-        <translation type="unfinished"></translation>
+        <translation> Extraer a una carpeta (mejor solución)</translation>
     </message>
     <message>
         <source> Convert to ISO (worst solution) </source>
-        <translation type="unfinished"></translation>
+        <translation> Convertir a ISO (peor solución) </translation>
     </message>
     <message>
         <source>AcetoneISO::Select where to extract image</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Seleccione donde quiere extraer la imagen</translation>
     </message>
     <message>
         <source>Do you want to download Poweriso?
 If you click yes you accept PowerISO&apos;s Freeware(proprietary but gratis) License.
 Remember: if you are running a 64-bit OS, you need ia32-libs package installed and maybe others.</source>
-        <translation type="unfinished"></translation>
+        <translation>Quiere descargar Poweriso?
+Si da clic sí used esta aceptando la licencia Freeware de PoweISO(Propetario pero gratis).
+Recuerde: si esta utilizando un SO de 64 bits, necesitará tener instalado el paquete ia32-libs y quizás otros.</translation>
     </message>
     <message>
         <source>to donate go here: http://www.acetoneteam.org/</source>
-        <translation type="unfinished"></translation>
+        <translation>para donar vaya aquí: http://www.acetoneteam.org/</translation>
     </message>
     <message>
         <source>AcetoneISO::Select Image to encrypt</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Seleccionar imagen a encriptar</translation>
     </message>
     <message>
         <source>AcetoneISO::Select Image to decrypt</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Seleccionar imagen a desencriptar</translation>
     </message>
     <message>
         <source>AcetoneISO::Select Folder to be Converted</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Seleccionar carpeta a ser convertida</translation>
     </message>
     <message>
         <source>AcetoneISO::Save ISO</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Guardar ISO</translation>
     </message>
     <message>
         <source>This tool doesn&apos;t do anything special.
@@ -1458,49 +1572,57 @@ FILE  + $image_file + BINARY
 TRACK 01 MODE1/2352
 INDEX 01 00:00:00
 note: it doesn&apos;t make sense to use this feature with multisector images.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ésta herramienta no hace nada especial.
+Solo creara un archivo con las siguientes lineas refiriendose al BIN/IMG que seleccione:
+FILE  + $image_file + BINARY
+TRACK 01 MODE1/2352
+INDEX 01 00:00:00
+Nota: no tiene sentido usar ésta opción con imágenes multisector.</translation>
     </message>
     <message>
         <source>AcetoneISO::Select *bin or *img</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Seccionar *bin o *img</translation>
     </message>
     <message>
         <source>NOTE: If you want to mount an image in a root folder like /media/cdrom, please launch AcetoneISO as root user. </source>
-        <translation type="unfinished"></translation>
+        <translation>NOTA: Si desea montar una imagen en un directorio root como /media/cdrom, por favor inicie AcetoneISO como superusuario.</translation>
     </message>
     <message>
         <source>AcetoneISO::Select where to mount image</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Seleccione donde montar la imagen</translation>
     </message>
     <message>
         <source>AcetoneISO::Select folder to unmount</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Seleccione carpeta a desmontar</translation>
     </message>
     <message>
         <source>AcetoneISO::Inser cd/dvd device</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Insertar dispositivo CD/DVD</translation>
     </message>
     <message>
         <source>AcetoneISO::Byte Size</source>
-        <translation type="unfinished"></translation>
+        <translatorcomment>Didn&apos;t know how to translate the term</translatorcomment>
+        <translation type="unfinished">AcetoneISO::Byte Size</translation>
     </message>
     <message>
         <source>AcetoneISO::Select Image</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Seleccione imagen</translation>
     </message>
     <message>
         <source>AcetoneISO::Save Md5 text file</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Guardar archivo de texto MD5</translation>
     </message>
     <message>
         <source>Operation succesfully finished!
 Find the file in </source>
-        <translation type="unfinished"></translation>
+        <translation>Operacion terminada exitosamente!
+Encuentre el archivo en </translation>
     </message>
     <message>
         <source>An error occurred while unmounting.
 The image has been unmounted but it is highly recommended to close and reopen AcetoneISO to mount a new image.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ocurrió un error mientras se desmontaba.
+La imagen ha sido desmontada pero es altamente recomendable que cierre y reabre AcetoneISO para montar una nueva imagen.</translation>
     </message>
     <message>
         <source>Error, could not mount image.
@@ -1509,470 +1631,507 @@ Solution:
 Try converting the image to ISO or extract the content to a folder from the upper menu &quot;Image Conversion.&quot;
 NOTE: it is NOT possible to mount multi-sector images.
 For more information, please visit official website: http://www.acetoneteam.org</source>
-        <translation type="unfinished"></translation>
+        <translation>Error, no se pudo montar la imagen.
+
+Solución:
+Intente convertir la imagen a ISO o extraiga el contenido a una carpeta desde el menu superior &quot;Convertir imagen.&quot;
+NOTA: NO es posible montar imagenes multisector.
+Para mas información, porfavor visite el sitio web oficial: http://www.acetoneteam.org</translation>
     </message>
     <message>
         <source>AcetoneISO::Save BIN file</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO:: Guardar archivo BIN</translation>
     </message>
     <message>
         <source>Image Files (*.iso *.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d *.dmg *.gpg)</source>
-        <translation type="unfinished"></translation>
+        <translation>Archivos de imagen (*.iso *.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d *.dmg *.gpg)</translation>
     </message>
     <message>
         <source>AcetoneISO::Insert volume name</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Inserte el nombre del volumen</translation>
     </message>
     <message>
         <source>AcetoneISO::Split number</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Dividir número</translation>
     </message>
     <message>
         <source>Please insert the volume number in MegaByte:</source>
-        <translation type="unfinished"></translation>
+        <translation>Por favor inserte el número del volumen en MegaBytes:</translation>
     </message>
     <message>
         <source>Select first volume part</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleccione la primera parte del volumen</translation>
     </message>
     <message>
         <source>7Z 001 (*.001)</source>
-        <translation type="unfinished"></translation>
+        <translation>7Z 001 (*.001)</translation>
     </message>
     <message>
         <source>to be done</source>
-        <translation type="unfinished"></translation>
+        <translation>a hacer</translation>
     </message>
     <message>
         <source>Video Files (*.avi *.mpg *.mpeg *.mov *.wmv *.flv *.asf *.rm )</source>
-        <translation type="unfinished"></translation>
+        <translation>Archivos de video (*.avi *.mpg *.mpeg *.mov *.wmv *.flv *.asf *.rm)</translation>
     </message>
     <message>
         <source>AcetoneISO::Save Video file</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Guardar archivo de video</translation>
     </message>
     <message>
         <source>AcetoneISO::Fixed Quant</source>
-        <translation type="unfinished"></translation>
+        <translatorcomment>Didn&apos;t know how to translate the term</translatorcomment>
+        <translation type="unfinished">AcetoneISO::Fixed Quant</translation>
     </message>
     <message>
         <source>AcetoneISO::Bitrate</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Bitrate</translation>
     </message>
     <message>
         <source>AcetoneISO::YouTube</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::YouTube</translation>
     </message>
     <message>
         <source>AcetoneISO::MetaCafe</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::MetaCafe</translation>
     </message>
     <message>
         <source>Insert MetaCafe&apos;s URL:
 </source>
-        <translation type="unfinished"></translation>
+        <translation>Insertar ULR de MetaCafe:
+</translation>
     </message>
     <message>
         <source>We highly recommend to NOT erase a DVD.
 AcetoneISO can simply overwrite existing data so there is no need to erase it.
 Also remember that erasing a lot of times a dvd will damage the media.
 Do You want to continue anyways?</source>
-        <translation type="unfinished"></translation>
+        <translation>Recomendamos encarecidamente no borrar un DVD.
+AcetoneISO puede simplemente sobreescribir la información existente así que no hay necesidad de borrarla.
+También recuerde que borrar demasiadas veces un dvd dañara el medio.
+Está seguro de que desea continuar?</translation>
     </message>
     <message>
         <source>AcetoneISO::Erase Speed</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Velocidad de borrado</translation>
     </message>
     <message>
         <source>AcetoneISO::Select WMA Audio File</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Seleccione un archivo de audio WMA</translation>
     </message>
     <message>
         <source>Audio WMA (*.wma)</source>
-        <translation type="unfinished"></translation>
+        <translation>Audio WMA (*.wma)</translation>
     </message>
     <message>
         <source>AcetoneISO::Save MP3</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Guardar MP3</translation>
     </message>
     <message>
         <source>Audio MP3 (*.mp3)</source>
-        <translation type="unfinished"></translation>
+        <translation>Audio MPE (*.mp3)</translation>
     </message>
     <message>
         <source>AcetoneISO::Select where to Save ripped CD-Audio</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Seleccione donde guardar el CD de audio ripeado</translation>
     </message>
     <message>
         <source>AcetoneISO::Select Video File</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Seleccione archivo de video</translation>
     </message>
     <message>
         <source>AcetoneISO::Save WAV</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Guardar WAV</translation>
     </message>
     <message>
         <source>Audio WAV (*.wav)</source>
-        <translation type="unfinished"></translation>
+        <translation>Audio WAV (*.wav)</translation>
     </message>
     <message>
         <source>AcetoneISO::Select Wav File</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Seleccionar archivo WAV</translation>
     </message>
     <message>
         <source>WAV (*.wav)</source>
-        <translation type="unfinished"></translation>
+        <translation>WAV (*.wav)</translation>
     </message>
     <message>
         <source>AcetoneISO::Insert cd/dvd mount point</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Inserte punto de montaje del CD/DVD</translation>
     </message>
     <message>
         <source>delete</source>
-        <translation type="unfinished"></translation>
+        <translation>borrar</translation>
     </message>
     <message>
         <source>extract</source>
-        <translation type="unfinished"></translation>
+        <translation>extraer</translation>
     </message>
     <message>
         <source>Please specify your CD/DVD device. If you aren&apos;t sure just leave default.
 Typical devices are:
 /dev/cdrom or /dev/cdrom0 or /dev/cdrom1 or /dev/dvd and follow this symbolism.</source>
-        <translation type="unfinished"></translation>
+        <translation>Por favor especifíque su dispositivo CD/DVD. Si no está seguro deje el valor por defecto.
+Dispisitivos típicos son:
+/dev/cdrom o /dev/cdrom0 o /dev/cdrom1 o /dev/dvd, siga este simbolismo.</translation>
     </message>
     <message>
         <source>Note:
 ISO-9660 filesystem does not support multisector images, this means you will loose all sectors above first sector. Generally speaking, the first sector holds data file.
 If it&apos;s a video game image in MDF/IMG/CCD format, you will probably loose sectors that hold copyprotection files.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nota:
+El sistema de archivos ISO-9660 no soporta imagenes multisector, esto significa que perfera todos los sectores después del primer sector. Generalmente hablando, el primer sector contiene la informacion de los archivos.
+Si es una imagen de video juego en formato MDF/IMG/CCD, probablemente perdera los sectores que contienen los archivos de protección de copia.</translation>
     </message>
     <message>
         <source>&amp;Archive Manager</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Manejador de archivos</translation>
     </message>
     <message>
         <source>Options</source>
-        <translation type="unfinished"></translation>
+        <translation>Opciones</translation>
     </message>
     <message>
         <source>Mount Images</source>
-        <translation type="unfinished"></translation>
+        <translation>Montar imágenes</translation>
     </message>
     <message>
         <source>Reached maximum allowed drives to mount.</source>
-        <translation type="unfinished"></translation>
+        <translation>Se alcanzó el máximo número de dispositivos a montar.</translation>
     </message>
     <message>
         <source>Unmount Image</source>
-        <translation type="unfinished"></translation>
+        <translation>Desmontar imagen</translation>
     </message>
     <message>
         <source>Video Files (*.avi *.mpg *.mpeg *.mov *.wmv *.flv *.asf *.rm *.mp4)</source>
-        <translation type="unfinished"></translation>
+        <translation>Archivos de video (*.avi *.mpg *.mpeg *.mov *.wmv *.flv *.asf *.rm *.mp4)</translation>
     </message>
     <message>
         <source>Video (*.mp4)</source>
-        <translation type="unfinished"></translation>
+        <translation>Video (*.mp4)</translation>
     </message>
     <message utf8="true">
         <source>Convert video for PSP™</source>
-        <translation type="unfinished"></translation>
+        <translation>Convertir video para PSP™</translation>
     </message>
     <message>
         <source>You decided to unmount:
 </source>
-        <translation type="unfinished"></translation>
+        <translation>Decidió desmontar:
+</translation>
     </message>
     <message>
         <source>
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>
+¿Está seguro?</translation>
     </message>
     <message>
         <source>Refresh</source>
-        <translation type="unfinished"></translation>
+        <translation>Actualizar</translation>
     </message>
     <message>
         <source>Rip CD-Audio to WAV</source>
-        <translation type="unfinished"></translation>
+        <translation>Ripear CD de audio a WAV</translation>
     </message>
     <message>
         <source>This is the first time you launch AcetoneISO software.
 In the next dialog you can set your default file manager, set database and some other things.
 Happy AcetoneISO usage from the team:)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ésta es la primera vez que inicia AcetoneISO.
+En el siguiente diálogo puede seleccionar su manejador de archivos por defecto, seleccionar su base de datos y algunas otras cosas.
+Feliz uso de AcetoneISO por parte del equipo:)</translation>
     </message>
     <message>
         <source>AcetoneISO I love You!</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO ¡Te amo!</translation>
     </message>
     <message>
         <source> doesn&apos;t exist.
 I&apos;ll remove it from database display.</source>
-        <translation type="unfinished"></translation>
+        <translation> no existe.
+Lo removere del cuadro de base de datos.</translation>
     </message>
     <message>
         <source>The History display is already empty!</source>
-        <translation type="unfinished"></translation>
+        <translation>El historial ya está vacío!</translation>
     </message>
     <message>
         <source>You are about to clear the History display.
 This won&apos;t delete the images from hard disk.
 Clear History?</source>
-        <translation type="unfinished"></translation>
+        <translation>Está a punto de borrar el historial.
+Ésto no borrará las imágenes del disco duro.
+¿Borrar el historial?</translation>
     </message>
     <message>
         <source>All images that don&apos;t exist have been removed from History</source>
-        <translation type="unfinished"></translation>
+        <translation>Todas las imágenes que no existían han sido borradas del historial</translation>
     </message>
     <message>
         <source>History:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Remove non-existant images from History</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Clear History Display</source>
-        <translation type="unfinished"></translation>
+        <translation>Historial:</translation>
     </message>
     <message>
         <source>&amp;Restore</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Restaurar</translation>
     </message>
     <message>
         <source>&amp;Quit</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Salir</translation>
     </message>
     <message>
         <source>About AcetoneISO</source>
-        <translation type="unfinished"></translation>
+        <translation>Acerca de AcetoneISO</translation>
     </message>
     <message>
         <source>Mount Image</source>
-        <translation type="unfinished"></translation>
+        <translation>Montar imagen</translation>
     </message>
     <message>
         <source>Quit</source>
-        <translation type="unfinished"></translation>
+        <translation>Salir</translation>
     </message>
     <message>
         <source>Do the action specified in the combobox</source>
-        <translation type="unfinished"></translation>
+        <translatorcomment>didn&apos;t know how to translate combobox</translatorcomment>
+        <translation type="unfinished">Realizar la acción específicada en el combobox</translation>
     </message>
     <message>
         <source>Database set to:  (flag recursive:ON)</source>
-        <translation type="unfinished"></translation>
+        <translatorcomment>Not sure if this is how it is supposed to be translated</translatorcomment>
+        <translation type="unfinished">Base de datos puesta como:  (Recursividad:Encendida)</translation>
     </message>
     <message>
         <source>Database set to:  (flag recursive:OFF)</source>
-        <translation type="unfinished"></translation>
+        <translatorcomment>Same as last one</translatorcomment>
+        <translation type="unfinished">Base de datos puesta como:  (Recursividad:Encendida)</translation>
     </message>
     <message>
         <source>Database set to:</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Base de datos puesta como:</translation>
     </message>
     <message>
         <source>All images in History fisically exist!</source>
-        <translation type="unfinished"></translation>
+        <translation>¡Todas las imágenes en el historial existen físicamente!</translation>
     </message>
     <message>
         <source> doesn&apos;t exist.
 I&apos;ll remove it from history display.</source>
-        <translation type="unfinished"></translation>
+        <translation> no existe.
+La removeŕe del historial.</translation>
     </message>
     <message>
         <source>
 This will remove it from history and fisically delete it.</source>
-        <translation type="unfinished"></translation>
+        <translation>
+Ésto la removera del historial y la borrará físicamente.</translation>
     </message>
     <message>
         <source>background-color: rgb(250, 248, 255);
 selection-background-color: rgb(248, 146, 255);
 selection-color: rgb(82, 1, 93);</source>
-        <translation type="unfinished"></translation>
+        <translatorcomment>didn&apos;t know if i should modify this</translatorcomment>
+        <translation type="unfinished">background-color: rgb(250, 248, 255);
+selection-background-color: rgb(248, 146, 255);
+selection-color: rgb(82, 1, 93);</translation>
     </message>
     <message>
         <source>background-color: rgb(244, 251, 255);
 selection-background-color: rgb(121, 123, 255);
 selection-color: rgb(1, 10, 134);</source>
-        <translation type="unfinished"></translation>
+        <translatorcomment>and this</translatorcomment>
+        <translation type="unfinished">background-color: rgb(244, 251, 255);
+selection-background-color: rgb(121, 123, 255);
+selection-color: rgb(1, 10, 134);</translation>
     </message>
     <message>
         <source>background-color: rgb(244, 251, 255);
 selection-color: rgb(197, 24, 212);</source>
-        <translation type="unfinished"></translation>
+        <translatorcomment>and this...</translatorcomment>
+        <translation type="unfinished">background-color: rgb(244, 251, 255);
+selection-color: rgb(197, 24, 212);</translation>
     </message>
     <message>
         <source>background-color: rgb(246, 255, 248);
 selection-color: rgb(19, 89, 0);
 selection-background-color: rgb(147, 255, 151);</source>
-        <translation type="unfinished"></translation>
+        <translatorcomment>and this too!</translatorcomment>
+        <translation type="unfinished">background-color: rgb(246, 255, 248);
+selection-color: rgb(19, 89, 0);
+selection-background-color: rgb(147, 255, 151);</translation>
     </message>
     <message>
         <source>open image in file manager</source>
-        <translation type="unfinished"></translation>
+        <translation>abrir imagen en el manejador de archivos</translation>
     </message>
     <message>
         <source>mount </source>
-        <translation type="unfinished"></translation>
+        <translation>montar </translation>
     </message>
     <message>
         <source>delete </source>
-        <translation type="unfinished"></translation>
+        <translation>borrar </translation>
     </message>
     <message>
         <source>extract </source>
-        <translation type="unfinished"></translation>
+        <translation>extraer </translation>
     </message>
     <message>
         <source>open </source>
-        <translation type="unfinished"></translation>
+        <translation>abrir </translation>
     </message>
     <message>
         <source> in file manager</source>
-        <translation type="unfinished"></translation>
+        <translation> en el manejador de archivos</translation>
     </message>
     <message>
         <source>unmount </source>
-        <translation type="unfinished"></translation>
+        <translation>desmontar </translation>
     </message>
     <message>
         <source>Double click an image to open in file manager.
 Right click for Context Menu.</source>
-        <translation type="unfinished"></translation>
+        <translation>Doble clic en la imagen para abrirla en el manejador de archivos.
+Clic derecho para abrir el menú contextual.</translation>
     </message>
     <message>
         <source>Unable to find</source>
-        <translation type="unfinished"></translation>
+        <translation>Incapaz de encontrar</translation>
     </message>
     <message>
         <source>in /usr/bin.
 Please install it and be sure it&apos;s linked to /usr/bin folder.</source>
-        <translation type="unfinished"></translation>
+        <translation>en /usr/bin.
+Por favor instalel&apos;y asegúrese de que esta unido a la carpeta /usr/bin.</translation>
     </message>
     <message>
         <source>Process Progress:</source>
-        <translation type="unfinished"></translation>
+        <translation>Progreso del proceso:</translation>
     </message>
     <message>
         <source>Hides the Process Display</source>
-        <translation type="unfinished"></translation>
+        <translation>Esconde el mostrador del proceso</translation>
     </message>
     <message>
         <source>Hide Process display</source>
-        <translation type="unfinished"></translation>
+        <translation>Esconde el mostrador de proceso</translation>
     </message>
     <message>
         <source>This display shows you the current progress of the process in action</source>
-        <translation type="unfinished"></translation>
+        <translation>Este mostrador muestra el progreso actual del proceso ejecutándose</translation>
     </message>
     <message>
         <source>Make a small donation</source>
-        <translation type="unfinished"></translation>
+        <translation>Hacer una pequeña donación</translation>
     </message>
     <message>
         <source>Image Files (*.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d *.cue)</source>
-        <translation type="unfinished"></translation>
+        <translation>Archivos de imagen (*.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d *.cue)</translation>
     </message>
     <message>
         <source>Image Files (*.iso *.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d *.dmg *.cue)</source>
-        <translation type="unfinished"></translation>
+        <translation>Archivos de imagen (*.iso *.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d *.dmg *.cue)</translation>
     </message>
     <message>
         <source>background-color: rgb(255, 255, 238);
 selection-background-color: rgb(85, 0, 255);</source>
-        <translation type="unfinished"></translation>
+        <translatorcomment>do i have to translate this stuff?</translatorcomment>
+        <translation>background-color: rgb(255, 255, 238);
+selection-background-color: rgb(85, 0, 255);</translation>
     </message>
     <message>
         <source>Operation succesfully finished!</source>
-        <translation type="unfinished"></translation>
+        <translation>Operación terminada exitosamente!</translation>
     </message>
     <message>
         <source>Choose if you want the audio to be in mp3 format or if
 it should be the same of the dvd (for example dolby 5.1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Escoga si quiere que el audio este en formato mp3 o
+si debería ser el mismo que el del DVD (por ejemplo dolby 5.1)</translation>
     </message>
     <message>
         <source>Mp3</source>
-        <translation type="unfinished"></translation>
+        <translation>MP3</translation>
     </message>
     <message>
         <source>Original Audio</source>
-        <translation type="unfinished"></translation>
+        <translation>Audio original</translation>
     </message>
     <message>
         <source>Burn CD/DVD</source>
-        <translation type="unfinished"></translation>
+        <translation>Grabar CD/DVD</translation>
     </message>
     <message>
         <source>Updates</source>
-        <translation type="unfinished"></translation>
+        <translation>Actualizaciones</translation>
     </message>
     <message>
         <source>Unable to find wodim in /usr/bin.
 Please install wodim package.</source>
-        <translation type="unfinished"></translation>
+        <translation>Incapaz de encontrar wodim en /usr/bin.
+Por favor instale el paquete wodim.</translation>
     </message>
     <message>
         <source>Erase CD-RW</source>
-        <translation type="unfinished"></translation>
+        <translation>Borrar CD-RW</translation>
     </message>
     <message utf8="true">
         <source>Erase DVD±RW</source>
-        <translation type="unfinished"></translation>
+        <translation>Borrar DVD±RW</translation>
     </message>
     <message>
         <source>Unable to find dvd+rw-format in /usr/bin.
 Please install dvd+rw-tools package.</source>
-        <translation type="unfinished"></translation>
+        <translation>Incapaz de encontrar dvd+rw-format en /usr/bin.
+Por favor instale el paquete dvd+rw-tools.</translation>
     </message>
     <message>
         <source>Video (*.avi *.mpg *.mpeg *.wmv *.flv *.mov *.asf *.rm *.mp4)</source>
-        <translation type="unfinished"></translation>
+        <translation>Video (*.avi *.mpg *.mpeg *.wmv *.flv *.mov *.asf *.rm *.mp4)</translation>
     </message>
     <message>
         <source>Calculate Md5-Sum</source>
-        <translation type="unfinished"></translation>
+        <translation></translation>
     </message>
     <message>
         <source>Calculate Sha-Sum</source>
-        <translation type="unfinished"></translation>
+        <translation>Calcular Sha-Sum</translation>
     </message>
     <message>
         <source>Sha1</source>
-        <translation type="unfinished"></translation>
+        <translation>Sha1</translation>
     </message>
     <message>
         <source>Sha256</source>
-        <translation type="unfinished"></translation>
+        <translation>Sha256</translation>
     </message>
     <message>
         <source>Image Files (*.iso *.bin *.mdf *.nrg *.img)</source>
-        <translation type="unfinished"></translation>
+        <translation>Archivos de imagen (*.iso *.bin *.mdf *.nrg *.img)</translation>
     </message>
     <message>
         <source>Sha384</source>
-        <translation type="unfinished"></translation>
+        <translation>Sha384</translation>
     </message>
     <message utf8="true">
         <source>Erase CD-RW or DVD±RW :</source>
-        <translation type="unfinished"></translation>
+        <translation>Borrar CD-RW or DVD±RW :</translation>
     </message>
     <message>
         <source>Select where to Save the Youtube Video</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleccionde donde quiere guardar el video de YouTube</translation>
     </message>
     <message utf8="true">
         <source>Burn ISO image to DVD±R/RW</source>
-        <translation type="unfinished"></translation>
+        <translation></translation>
     </message>
     <message>
         <source>Unable to find growisofs in /usr/bin.
 Please install growisofs package.</source>
-        <translation type="unfinished"></translation>
+        <translation>Incapaz de encontrar growisofs en /usr/bin.
+Por favor instale el paquete growisofs.</translation>
     </message>
     <message>
         <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
@@ -1980,34 +2139,161 @@ Please install growisofs package.</source>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;DejaVu Sans&apos;;&quot;&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translatorcomment>nothing to translate?</translatorcomment>
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;DejaVu Sans&apos;;&quot;&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>This Image appears to have an UDF filesystem.
 To correctly mount this image, open a terminal as root user and type:</source>
-        <translation type="unfinished"></translation>
+        <translation>Ésta imagen parece tener un sistema de archivos UDF.
+Para montar ésta imagen correctamente, abra una terminal como root y escriba:</translation>
     </message>
     <message>
         <source>Unable to download youtube-dl.
 Please try again and be sure your internet connection is alive.
 If the problem persists please contact us at acetoneiso@gmail.com .</source>
-        <translation type="unfinished"></translation>
+        <translation>Incapaz de descargar youtube-dl.
+Por favor instnte de nuevo y asegúrese de que su conexión a internet funciona correctamente.
+Si el problema persiste por favor contáctenos en acetoneiso@gmail.com.</translation>
     </message>
     <message>
         <source>Delete</source>
-        <translation type="unfinished"></translation>
+        <translation>Borrar</translation>
     </message>
     <message utf8="true">
         <source>Burn Image ISO/CUE/TOC to CD-R/RW or DVD±R/RW :</source>
-        <translation type="unfinished"></translation>
+        <translation>Grabar imagen ISO/CUE/TOC a CD-R/RW o DVD±R/RW :</translation>
     </message>
     <message>
         <source>Please note this utility will generate a TOC/BIN image which could not be mounted or read in any way.
 However You can burn it later with AcetoneISO burning tools!</source>
-        <translation type="unfinished"></translation>
+        <translation>Por favor note que ésta utilidad generará una imagen TOC/BIN que no podrá ser montada o leída de ninguna manera.
+Sin embargo, ¡puede grabarla despues con AcetoneISO!</translation>
     </message>
     <message>
         <source>Burn ISO/TOC/CUE to CD-R/RW</source>
+        <translation>Grabar ISO/TOC/CUE a CD-R/RW</translation>
+    </message>
+    <message>
+        <source>Clears History</source>
+        <translation>Limpia el historial</translation>
+    </message>
+    <message>
+        <source>Clear</source>
+        <translation>Limpiar</translation>
+    </message>
+    <message>
+        <source>Removes all non-existant images from History</source>
+        <translation>Remueve todas las imágenes no existentes del historial</translation>
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation>Remover</translation>
+    </message>
+    <message>
+        <source>Torrents</source>
+        <translation>Torrents</translation>
+    </message>
+    <message>
+        <source>Open</source>
+        <translation>Abrir</translation>
+    </message>
+    <message>
+        <source>Progress</source>
+        <translation>Progreso</translation>
+    </message>
+    <message>
+        <source>Size</source>
+        <translation>Tamaño</translation>
+    </message>
+    <message>
+        <source>Speed</source>
+        <translation>Velocidad</translation>
+    </message>
+    <message>
+        <source>ETA</source>
+        <translation>Tiempo estimado</translation>
+    </message>
+    <message>
+        <source>Seeds</source>
+        <translation>Semillas</translation>
+    </message>
+    <message>
+        <source>Leechers</source>
+        <translation>Clientes</translation>
+    </message>
+    <message>
+        <source>Open URL</source>
+        <translation>Abrir URL</translation>
+    </message>
+    <message>
+        <source>Pause</source>
+        <translation>Pausar</translation>
+    </message>
+    <message>
+        <source>Loading GUI...</source>
+        <translation>Cargando GUI...</translation>
+    </message>
+    <message>
+        <source>Loading Options...</source>
+        <translation>Cargando Opciones...</translation>
+    </message>
+    <message>
+        <source>Unable to find /usr/bin/aria2c file.
+Please install aria2 package.</source>
+        <translation>Incapaz de encontrar el archivo /usr/bin/aria2c.
+Por favor instale el paquete aria2.</translation>
+    </message>
+    <message>
+        <source>AcetoneISO::Insert Torrent URL</source>
+        <translation>AcetoneISO::Insertar URL del torrent</translation>
+    </message>
+    <message>
+        <source>Insert Torrent URL:</source>
+        <translation>Insertar URL del torrent</translation>
+    </message>
+    <message>
+        <source>Open Torrent</source>
+        <translation>Abrir torrent</translation>
+    </message>
+    <message>
+        <source>Torrent (*.torrent)</source>
+        <translation>Torrent (*.torrent)</translation>
+    </message>
+    <message>
+        <source>Error retrieving torrent file name.</source>
+        <translation></translation>
+    </message>
+    <message>
+        <source>Calculating...</source>
+        <translation>Calculando...</translation>
+    </message>
+    <message>
+        <source> (File Alloc, Please Wait...)</source>
+        <translation> (Haciendo espacio para el archivo, favor de esperar...)</translation>
+    </message>
+    <message>
+        <source>Name</source>
+        <translation>Nombre</translation>
+    </message>
+    <message>
+        <source>AcetoneISO::Error</source>
+        <translation>AcetoneISO::Error</translation>
+    </message>
+    <message>
+        <source>Completed</source>
+        <translation>Completado</translation>
+    </message>
+    <message>
+        <source>Click Mount button to mount an image.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Click Unmount button to unmount:</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -2016,318 +2302,331 @@ However You can burn it later with AcetoneISO burning tools!</source>
     <message>
         <source>No CD/DVD device found.
 If you think this is a bug please report it.</source>
-        <translation type="unfinished"></translation>
+        <translation>No se encontró un dispositivo CD/DVD.
+Si cree que esto es un bug por favor repórtelo.</translation>
     </message>
     <message>
         <source>No CD/DVD device found</source>
-        <translation type="unfinished"></translation>
+        <translation>No se encontró un dispositivo CD/DVD</translation>
     </message>
     <message>
         <source>Process Succesfully Finished!</source>
-        <translation type="unfinished">¡Proceso terminado exitosamente!</translation>
+        <translation>¡Proceso terminado exitosamente!</translation>
     </message>
     <message>
         <source>Device:</source>
-        <translation type="unfinished"></translation>
+        <translation>Dispositivo:</translation>
     </message>
     <message>
         <source>This combobox shows all the cdrom CD-RW capable devices found in your system</source>
-        <translation type="unfinished"></translation>
+        <translation>Esta caja muestra todo los dispositivos cdrom con capacidades de CD-RW encontrados en su sistema</translation>
     </message>
     <message>
         <source>Speed:</source>
-        <translation type="unfinished"></translation>
+        <translation>Velocidad:</translation>
     </message>
     <message>
         <source>Start</source>
-        <translation type="unfinished"></translation>
+        <translation>Comenzar</translation>
     </message>
     <message>
         <source>This will eject your disc when the blank process ends</source>
-        <translation type="unfinished"></translation>
+        <translation>Esto expulsará su disco cuando el proceso de vaciado termine</translation>
     </message>
     <message>
         <source>Eject the disk after doing the work</source>
-        <translation type="unfinished"></translation>
+        <translation>Expulsar el disco después de terminar el trabajo</translation>
     </message>
     <message>
         <source>Play sound notice at end</source>
-        <translation type="unfinished"></translation>
+        <translation type="obsolete">Reproducir notificación de sonido al final</translation>
     </message>
     <message>
         <source>Progress:</source>
-        <translation type="unfinished"></translation>
+        <translation>Progreso:</translation>
     </message>
     <message>
         <source>No CD/DVD device found capable of writing to CD-R/RW discs.
 If you think this is a bug please report it.</source>
-        <translation type="unfinished"></translation>
+        <translation>No se encontró ningún dispositivo capaz de escribir a discos CD-R/RW.
+Si cree que esto es un bug por favor repórtelo.</translation>
     </message>
     <message>
         <source>Insert a CD-R/RW disc.</source>
-        <translation type="unfinished"></translation>
+        <translation>Inserte un disco CD-R/RW.</translation>
     </message>
     <message>
         <source>The disc isn&apos;t a CD-R/RW. Please insert a CD-R/RW disc.</source>
-        <translation type="unfinished"></translation>
+        <translation>El disco no es un CD-R/RW. Por favor inserte un disco CD-R/RW.</translation>
     </message>
     <message>
         <source>You inserted a CD-RW disc, however your CD/DVD device is uncapable of writing to CD-RW discs.</source>
-        <translation type="unfinished"></translation>
+        <translation>Insertó un disco CD-RW, sin embargo, su dispositivo CD/DVD es incapaz de escribir en discos CD-RW.</translation>
     </message>
     <message>
         <source>The CD-R isn&apos;t empty. Please insert an empty CD-R/RW disc.</source>
-        <translation type="unfinished"></translation>
+        <translation>El CD-R no está vacío. Por favor inserte un disco CD-R/RW vacío.</translation>
     </message>
     <message>
         <source>The CD-RW isn&apos;t empty.
 Please insert an empty CD-R/RW disc or blank the CD-RW with the appropriate AcetoneISO&apos;s blanking tool.</source>
-        <translation type="unfinished"></translation>
+        <translation>El CD-RW no está vacío.
+Por favor inserte un disco CD-R/RW vacio o borre el CD-RW con la herramienta de borrado apropiada de AcetoneISO.</translation>
     </message>
     <message>
         <source>succesfully found in device.</source>
-        <translation type="unfinished"></translation>
+        <translation>satisfactoriamente encontrado en el dispositivo.</translation>
     </message>
     <message>
         <source>
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>
+¿Está seguro?</translation>
     </message>
     <message>
         <source>Choose writing speed. When putting high values, be sure to have a good optical medium quality.</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleccione la velocidad de grabado. Si selecciona valores altos, asegúrese de tener un medio óptico de buena calidad.</translation>
     </message>
     <message>
         <source>Click here to browse and choose what image to burn to your optical medium</source>
-        <translation type="unfinished"></translation>
+        <translation>De clic aquí para buscar y seleccionar que imagen quiere grabar en su medio óptico</translation>
     </message>
     <message>
         <source>Start burning your image.</source>
-        <translation type="unfinished"></translation>
+        <translation>Empezar a grabar su imagen.</translation>
     </message>
     <message>
         <source>Does a burning simulation. This means it will not do a real burn and write data on your CD-R/RW disc.</source>
-        <translation type="unfinished"></translation>
+        <translation>Hace una simulación de la grabación. Ésto significa que no hara un grabado real y no escribirá datos en su disco CD-R/RW.</translation>
     </message>
     <message>
         <source>Simulation</source>
-        <translation type="unfinished"></translation>
+        <translation>Simulación</translation>
     </message>
     <message>
         <source>Select Image to Burn</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleccione imagen a grabar</translation>
     </message>
     <message>
         <source> seconds</source>
-        <translation type="unfinished"></translation>
+        <translation> segundos</translation>
     </message>
     <message>
         <source> minutes</source>
-        <translation type="unfinished"></translation>
+        <translation> minutos</translation>
     </message>
     <message>
         <source>Estimated time to burn </source>
-        <translation type="unfinished"></translation>
+        <translation>Tiempo estimado de grabación </translation>
     </message>
     <message>
         <source>Select ISO/CUE/TOC image to burn to CD-R/RW :</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleccionar imagen /ISO/CUE/TOC a grabar en CD-R/RW:</translation>
     </message>
     <message>
         <source>This display shows the progress of the burning process.</source>
-        <translation type="unfinished"></translation>
+        <translation>Esta sección muestra el progreso del proceso de grabado.</translation>
     </message>
     <message>
         <source>AcetoneISO is burning your image to the</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO esta grabando su imagen al</translation>
     </message>
     <message>
         <source>You decided to burn the image on the</source>
-        <translation type="unfinished"></translation>
+        <translation>Decidió grabar la imagen en el</translation>
     </message>
     <message>
         <source>Burn Image to CD-R/RW</source>
-        <translation type="unfinished"></translation>
+        <translation>grabar imagen a CD-R/RW</translation>
     </message>
     <message>
         <source>The Image you selected is too big to fit into a CD-R/RW.</source>
-        <translation type="unfinished"></translation>
+        <translation>La imagen que seleccionó es demasiado grande para caber en un CD-R/RW.</translation>
     </message>
     <message>
         <source>Image Files ISO/CUE/TOC (*.iso *.cue *.toc)</source>
-        <translation type="unfinished"></translation>
+        <translation>Archivos de imagen ISO/CUE/TOC (*.iso *.cue *.toc)</translation>
     </message>
     <message>
         <source>The Image you selected is unsupported from AcetoneISO.</source>
-        <translation type="unfinished"></translation>
+        <translation>La imagen que seleccionó no esta soportada por AcetoneISO.</translation>
     </message>
     <message>
         <source>The Image you selected does not exist.
 If trying to burn a CUE/TOC image, be sure the image file is in the exact folder where the CUE/TOC file is.
 Be also sure they have same name except the CUE/TOC file ending with .toc extension.</source>
-        <translation type="unfinished"></translation>
+        <translation>La imagen que seleccionó no existe.
+Si esta intentando grabar una imagen CUE/TOC, asegúrese de que la imagen esta en la misma carpeta donde el archivo CUE/TOC está.
+También asegúrese de que tienen el mismo nombre excepto el final CUE/TOC con extensión .toc.</translation>
     </message>
     <message>
         <source>Program cue2toc not found in /usr/bin
 Please install cue2toc package.</source>
-        <translation type="unfinished"></translation>
+        <translation>El programa cue2toc no se encontró en /usr/bin
+Por favor instale el paquete cue2toc.</translation>
     </message>
     <message>
         <source>Unable to generate toc file from the cue file you selected.</source>
-        <translation type="unfinished"></translation>
+        <translation>Incapaz de generar un archivo toc desde el archivo cue que seleccionó.</translation>
     </message>
 </context>
 <context>
     <name>burniso2dvd</name>
     <message>
         <source>Progress:</source>
-        <translation type="unfinished"></translation>
+        <translation>Progreso:</translation>
     </message>
     <message>
         <source>This display shows the progress of the blanking process</source>
-        <translation type="unfinished"></translation>
+        <translation>Ésta sección muestra el progreso del proceso de vaciado</translation>
     </message>
     <message>
         <source>Play sound notice at end</source>
-        <translation type="unfinished"></translation>
+        <translation type="obsolete">Reproducir notificación de sonido al final</translation>
     </message>
     <message>
         <source>Device:</source>
-        <translation type="unfinished"></translation>
+        <translation>Dispositivo:</translation>
     </message>
     <message>
         <source>Start</source>
-        <translation type="unfinished"></translation>
+        <translation>Comenzar</translation>
     </message>
     <message>
         <source>No CD/DVD device found.
 If you think this is a bug please report it.</source>
-        <translation type="unfinished"></translation>
+        <translation>No se encontró un dispositivo CD/DVD.
+Si cree que esto es un bug por favor repórtelo.</translation>
     </message>
     <message>
         <source>No CD/DVD device found</source>
-        <translation type="unfinished"></translation>
+        <translation>No se encontró un dispositivo CD/DVD</translation>
     </message>
     <message>
         <source>No CD/DVD device found capable of writing to DVD-RW discs.
 If you think this is a bug please report it.</source>
-        <translation type="unfinished"></translation>
+        <translation>No se encontró ningún dispositivo capaz de escribir a discos DVD-RW.
+Si cree que esto es un bug por favor repórtelo.</translation>
     </message>
     <message>
         <source>Insert a DVD</source>
-        <translation type="unfinished"></translation>
+        <translation>Insertar un DVD</translation>
     </message>
     <message>
         <source>disc.</source>
-        <translation type="unfinished"></translation>
+        <translation>disco.</translation>
     </message>
     <message>
         <source>The disc isn&apos;t a DVD</source>
-        <translation type="unfinished"></translation>
+        <translation>El disco no es un DVD</translation>
     </message>
     <message>
         <source>Please insert a DVD</source>
-        <translation type="unfinished"></translation>
+        <translation>Por favor inserte un DVD</translation>
     </message>
     <message>
         <source>You inserted a </source>
-        <translation type="unfinished"></translation>
+        <translation>Usted insertó un </translation>
     </message>
     <message>
         <source>succesfully found in device.</source>
-        <translation type="unfinished"></translation>
+        <translation>satisfactoriamente encontrado en el dispositivo.</translation>
     </message>
     <message>
         <source>
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>
+¿Está seguro?</translation>
     </message>
     <message>
         <source>Process Succesfully Finished!</source>
-        <translation type="unfinished">¡Proceso terminado exitosamente!</translation>
+        <translation>¡Proceso terminado exitosamente!</translation>
     </message>
     <message>
         <source> that is not Empty. Please put an empty DVD</source>
-        <translation type="unfinished"></translation>
+        <translation> que no está vacío. Por favor inserte un DVD vacío</translation>
     </message>
     <message>
         <source>Speed:</source>
-        <translation type="unfinished"></translation>
+        <translation>Velocidad:</translation>
     </message>
     <message>
         <source>Choose writing speed. When putting high values, be sure to have a good optical medium quality.</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleccione la velocidad de grabado. Si selecciona valores altos, asegúrese de tener un medio óptico de buena calidad.</translation>
     </message>
     <message>
         <source>Click here to browse and choose what image to burn to your optical medium</source>
-        <translation type="unfinished"></translation>
+        <translation>De clic aquí para buscar y seleccionar que imagen quiere grabar en su medio óptico</translation>
     </message>
     <message>
         <source>Start burning your image.</source>
-        <translation type="unfinished"></translation>
+        <translation>Empezar a grabar su imagen.</translation>
     </message>
     <message utf8="true">
         <source>This combobox shows all the dvd DVD±R/RW capable devices found in your system</source>
-        <translation type="unfinished"></translation>
+        <translation>Esta caja muestra todo los dispositivos dvd con capacidades de DVD±R/RW encontrados en su sistema</translation>
     </message>
     <message utf8="true">
         <source>Select ISO image to burn to DVD±R/RW :</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleccionar imagen ISO a grabar en el DVD±R/RW:</translation>
     </message>
     <message utf8="true">
         <source>Burn ISO to DVD±R/RW</source>
-        <translation type="unfinished"></translation>
+        <translation>Grabar ISO a DVD±R/RW</translation>
     </message>
     <message>
         <source> disc, however your CD/DVD device is uncapable of writing to such discs.</source>
-        <translation type="unfinished"></translation>
+        <translation> disco, sin embargo, su dispositivo CD/DVD es incapaz de grabar en esos discos.</translation>
     </message>
     <message>
         <source>The Image you selected does not exist.</source>
-        <translation type="unfinished"></translation>
+        <translation>La imagen que seleccionó no existe.</translation>
     </message>
     <message>
         <source> seconds</source>
-        <translation type="unfinished"></translation>
+        <translation> segundos</translation>
     </message>
     <message>
         <source> minutes</source>
-        <translation type="unfinished"></translation>
+        <translation> minutos</translation>
     </message>
     <message>
         <source>Estimated time to burn </source>
-        <translation type="unfinished"></translation>
+        <translation>Tiempo estimado de grabación </translation>
     </message>
     <message>
         <source> that is not Empty. If you continue, AcetoneISO will overwrite your disc!</source>
-        <translation type="unfinished"></translation>
+        <translation> que no esta vacío. Si desea continuar, ¡AcetoneISO sobreescribira su disco!</translation>
     </message>
     <message>
         <source>You decided to burn the image on the</source>
-        <translation type="unfinished"></translation>
+        <translation>Decidió grabar la imagen en el</translation>
     </message>
     <message>
         <source>.
 The disc is NOT empty so if you continue,
 AcetoneISO will overwrite all your data.
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>.
+El disco NO esta vacío y si continúa,
+AcetoneISO sobreescribirá toda su información.
+¿Está seguro?</translation>
     </message>
     <message>
         <source>AcetoneISO is burning your image to the</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO esta grabando su imagen al</translation>
     </message>
     <message>
         <source>Select ISO Image to Burn</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleccione imagen ISO a grabar</translation>
     </message>
     <message>
         <source>ISO Image Files (*.iso)</source>
-        <translation type="unfinished"></translation>
+        <translation>Archivos de imagene ISO (*.iso)</translation>
     </message>
     <message>
         <source>The Image you selected is unsupported from AcetoneISO.</source>
-        <translation type="unfinished"></translation>
+        <translation>La imagen que seleccionó no está soportada por AcetoneISO.</translation>
     </message>
 </context>
 <context>
@@ -2335,97 +2634,100 @@ Are you sure?</source>
     <message>
         <source>No CD/DVD device found.
 If you think this is a bug please report it.</source>
-        <translation type="unfinished"></translation>
+        <translation>No se encontró un dispositivo CD/DVD.
+Si cree que ésto es un bug por favor repórtelo.</translation>
     </message>
     <message>
         <source>No CD/DVD device found</source>
-        <translation type="unfinished"></translation>
+        <translation>No se encontró un dispositivo CD/DVD</translation>
     </message>
     <message>
         <source>The CD-RW is getting blanked...</source>
-        <translation type="unfinished"></translation>
+        <translation>El CD-RW está siendo vaciado...</translation>
     </message>
     <message>
         <source>Insert a CD-RW disc.</source>
-        <translation type="unfinished"></translation>
+        <translation>Inserte un disco CD-RW.</translation>
     </message>
     <message>
         <source>The disc isn&apos;t a CD-RW. Please insert a CD-RW disc.</source>
-        <translation type="unfinished"></translation>
+        <translation>El disco no es un CD-RW. Por favor inserte un disco CD-RW.</translation>
     </message>
     <message>
         <source>CD-RW succesfully found in device.</source>
-        <translation type="unfinished"></translation>
+        <translation>CD-RW satisfactoriamente encontrado en el dispositivo.</translation>
     </message>
     <message>
         <source>You decided to blank the CD-RW.
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>Decidió vaciar el CD-RW.
+¿Está seguro?</translation>
     </message>
     <message>
         <source>Process Succesfully Finished!</source>
-        <translation type="unfinished">¡Proceso terminado exitosamente!</translation>
+        <translation>¡Proceso terminado exitosamente!</translation>
     </message>
     <message>
         <source>Erase CD</source>
-        <translation type="unfinished"></translation>
+        <translation>Borrar CD</translation>
     </message>
     <message>
         <source>Device:</source>
-        <translation type="unfinished"></translation>
+        <translation>Dispositivo:</translation>
     </message>
     <message>
         <source>Selecting this will completely blank your CD-RW</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleccionar esta opción vaciará completamente su CD-RW</translation>
     </message>
     <message>
         <source>Blank  the entire disk</source>
-        <translation type="unfinished"></translation>
+        <translation>Vaciar el disco entero</translation>
     </message>
     <message>
         <source>This will not delete files but only PMA, TOC and the pregap</source>
-        <translation type="unfinished"></translation>
+        <translation>Esto no borrará archivos, sólo el PMA, TOC y el pregap</translation>
     </message>
     <message>
         <source>Minimally blank the entire disk (PMA, TOC, pregap)</source>
-        <translation type="unfinished"></translation>
+        <translation>Mínimamente vaciar el disco entero (PMA, TOC, pregap)</translation>
     </message>
     <message>
         <source>This will eject your disc when the blank process ends</source>
-        <translation type="unfinished"></translation>
+        <translation>Esto expulsará su disco cuando el proceso de vaciado termine</translation>
     </message>
     <message>
         <source>Eject the disk after doing the work</source>
-        <translation type="unfinished"></translation>
+        <translation>Expulsar el disco después de terminar el trabajo</translation>
     </message>
     <message>
         <source>Progress:</source>
-        <translation type="unfinished"></translation>
+        <translation>Progreso:</translation>
     </message>
     <message>
         <source>This display shows the progress of the blanking process</source>
-        <translation type="unfinished"></translation>
+        <translation>Ésta sección muestra el progreso del proceso de vaciado</translation>
     </message>
     <message>
         <source>Start blanking your disc</source>
-        <translation type="unfinished"></translation>
+        <translation>Empezar a vaciar su disco</translation>
     </message>
     <message>
         <source>Start</source>
-        <translation type="unfinished"></translation>
+        <translation>Comenzar</translation>
     </message>
     <message>
         <source>No CD/DVD device found capable of writing to CD-RW discs.
 If you think this is a bug please report it.</source>
-        <translation type="unfinished"></translation>
+        <translation>No se encontró ningún dispositivo capaz de escribir a discos CD-RW.
+Si cree que esto es un bug por favor repórtelo.</translation>
     </message>
     <message>
         <source>Play sound notice at end</source>
-        <translation type="unfinished"></translation>
+        <translation type="obsolete">Reproducir notificación de sonido al final</translation>
     </message>
     <message>
         <source>This combobox shows all the cdrom CD-RW capable devices found in your system</source>
-        <translation type="unfinished"></translation>
+        <translation>Esta caja muestra todo los dispositivos cdrom con capacidades de CD-RW encontrados en su sistema</translation>
     </message>
 </context>
 <context>
@@ -2433,124 +2735,130 @@ If you think this is a bug please report it.</source>
     <message>
         <source>No CD/DVD device found.
 If you think this is a bug please report it.</source>
-        <translation type="unfinished"></translation>
+        <translation>No se encontró un dispositivo CD/DVD.
+Si cree que esto es un bug por favor repórtelo.</translation>
     </message>
     <message>
         <source>No CD/DVD device found</source>
-        <translation type="unfinished"></translation>
+        <translation>No se encontró un dispositivo CD/DVD</translation>
     </message>
     <message>
         <source>Process Succesfully Finished!</source>
-        <translation type="unfinished">¡Proceso terminado exitosamente!</translation>
+        <translation>¡Proceso terminado exitosamente!</translation>
     </message>
     <message utf8="true">
         <source>Erase DVD±RW</source>
-        <translation type="unfinished"></translation>
+        <translation>Borrar DVD±RW</translation>
     </message>
     <message>
         <source>Device:</source>
-        <translation type="unfinished"></translation>
+        <translation>Dispositivo:</translation>
     </message>
     <message>
         <source>This will eject your disc when the blank process ends</source>
-        <translation type="unfinished"></translation>
+        <translation>Esto expulsará su disco cuando el proceso de vaciado termine</translation>
     </message>
     <message>
         <source>Eject the disk after doing the work</source>
-        <translation type="unfinished"></translation>
+        <translation>Expulsar el disco después de terminar el trabajo</translation>
     </message>
     <message>
         <source>Progress:</source>
-        <translation type="unfinished"></translation>
+        <translation>Progreso:</translation>
     </message>
     <message>
         <source>This display shows the progress of the blanking process</source>
-        <translation type="unfinished"></translation>
+        <translation>Ésta sección muestra el progreso del proceso de vaciado</translation>
     </message>
     <message>
         <source>Start blanking your disc</source>
-        <translation type="unfinished"></translation>
+        <translation>Empezar a vaciar su disco</translation>
     </message>
     <message>
         <source>Start</source>
-        <translation type="unfinished"></translation>
+        <translation>Comenzar</translation>
     </message>
     <message>
         <source>Play sound notice at end</source>
-        <translation type="unfinished"></translation>
+        <translation type="obsolete">Reproducir notificación de sonido al final</translation>
     </message>
     <message>
         <source>No CD/DVD device found capable of writing to DVD-RW discs.
 If you think this is a bug please report it.</source>
-        <translation type="unfinished"></translation>
+        <translation>No se encontró ningún dispositivo capaz de escribir a discos DVD-RW.
+Si cree que esto es un bug por favor repórtelo.</translation>
     </message>
     <message>
         <source>Insert a DVD</source>
-        <translation type="unfinished"></translation>
+        <translation>Insertar un DVD</translation>
     </message>
     <message>
         <source>disc.</source>
-        <translation type="unfinished"></translation>
+        <translation>disco.</translation>
     </message>
     <message>
         <source>The disc isn&apos;t a DVD</source>
-        <translation type="unfinished"></translation>
+        <translation>El disco no es un DVD</translation>
     </message>
     <message>
         <source>Please insert a DVD</source>
-        <translation type="unfinished"></translation>
+        <translation>Por favor inserte un DVD</translation>
     </message>
     <message>
         <source>You inserted a DVD+RW disc, however your CD/DVD device is uncapable of writing to DVD+RW discs.</source>
-        <translation type="unfinished"></translation>
+        <translation>Insertó un disco DVD+RW, sin embargo, su dispositivo CD/DVD es incapaz de escribir en discos DVD+RW.</translation>
     </message>
     <message>
         <source>succesfully found in device.</source>
-        <translation type="unfinished"></translation>
+        <translation>satisfactoriamente encontrado en el dispositivo.</translation>
     </message>
     <message utf8="true">
         <source>This combobox shows all the DVD±RW capable devices found in your system</source>
-        <translation type="unfinished"></translation>
+        <translation>Esta caja muestra todo los dispositivos con capacidades de DVD±RW encontrados en su sistema</translation>
     </message>
     <message>
         <source>The</source>
-        <translation type="unfinished"></translation>
+        <translation>El</translation>
     </message>
     <message>
         <source>is getting blanked...</source>
-        <translation type="unfinished"></translation>
+        <translation>está siendo vaciado...</translation>
     </message>
     <message>
         <source>You decided to blank the</source>
-        <translation type="unfinished"></translation>
+        <translation>Decidió vaciar el</translation>
     </message>
     <message>
         <source>
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>
+¿Está seguro?</translation>
     </message>
     <message utf8="true">
         <source>Selecting this will completely blank your DVD±RW. This is not recommended and may damage your media on if used several times</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleccionar esta opcíon vaciará completamente su DVD±RW. Ésto no es recomendado y podría dañar su medio si se usa muchas veces</translation>
     </message>
     <message>
         <source>Blank  the entire disk (not recommended)</source>
-        <translation type="unfinished"></translation>
+        <translation>Borrar el disco entero (no recomendado)</translation>
     </message>
     <message>
         <source>Quick Blank</source>
-        <translation type="unfinished"></translation>
+        <translation>Vaciado rápido</translation>
     </message>
     <message>
         <source>is already formatted.
 There is no need to format it because you can simply overwrite the media.
 If you really want to blank it, choose Blank the Entire disc in the below window but we highly discourage you from doing so.
 Overwriting the</source>
-        <translation type="unfinished"></translation>
+        <translation>ya tiene formato.
+No hay necesidad de formatear porque puede simplemente sobreescribir el medio.
+Si de verdad desea vaciarlo, seleccione la opción Borrar el disco entero en la ventana de abajo pero le recomendamos altamente no hacerlo.
+Sobreescribir el</translation>
     </message>
     <message>
         <source>is the simplest and safest thing to do.</source>
-        <translation type="unfinished"></translation>
+        <translation>es la cosa mas simple y segura de hacer.</translation>
     </message>
 </context>
 <context>
@@ -2561,150 +2869,150 @@ Overwriting the</source>
     </message>
     <message>
         <source>AcetoneISO::Manual</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Manual</translation>
     </message>
     <message>
         <source>OK</source>
-        <translation type="unfinished"></translation>
+        <translation>OK</translation>
     </message>
 </context>
 <context>
     <name>options</name>
     <message>
         <source>Iso from folder</source>
-        <translation type="unfinished"></translation>
+        <translation>ISO desde carpeta</translation>
     </message>
     <message>
         <source>Standard Settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Ajustes estándar</translation>
     </message>
     <message>
         <source>will let you add an ID to the ISO</source>
-        <translation type="unfinished"></translation>
+        <translation>le permitirá añadir un ID al ISO</translation>
     </message>
     <message>
         <source>User Settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Ajustes de usuario</translation>
     </message>
     <message>
         <source>Media player</source>
-        <translation type="unfinished"></translation>
+        <translation>Reproductor multimedia</translation>
     </message>
     <message>
         <source>Kaffeine</source>
-        <translation type="unfinished">Kaffeine</translation>
+        <translation>Kaffeine</translation>
     </message>
     <message>
         <source>Vlc</source>
-        <translation type="unfinished">VLC</translation>
+        <translation>VLC</translation>
     </message>
     <message>
         <source>SMPlayer</source>
-        <translation type="unfinished"></translation>
+        <translation>SMPlayer</translation>
     </message>
     <message>
         <source>File manager</source>
-        <translation type="unfinished"></translation>
+        <translation>Manejador de archivos</translation>
     </message>
     <message>
         <source>it will use kde&apos;s default file manager</source>
-        <translation type="unfinished"></translation>
+        <translation>usará el manejador de archivos por defecto de KDE</translation>
     </message>
     <message>
         <source>Kde</source>
-        <translation type="unfinished"></translation>
+        <translation>KDE</translation>
     </message>
     <message>
         <source>it will use Nautilus file manager</source>
-        <translation type="unfinished"></translation>
+        <translation>usará el manejador de archivos Nautilus</translation>
     </message>
     <message>
         <source>Nautilus</source>
-        <translation type="unfinished"></translation>
+        <translation>Nautilus</translation>
     </message>
     <message>
         <source>Database</source>
-        <translation type="unfinished"></translation>
+        <translation>Base de datos</translation>
     </message>
     <message>
         <source>Reset options to default values.</source>
-        <translation type="unfinished"></translation>
+        <translation>Regresar las opciones a sus valores por defecto.</translation>
     </message>
     <message>
         <source>Defaults</source>
-        <translation type="unfinished"></translation>
+        <translation>Valores por defecto</translation>
     </message>
     <message>
         <source>OK</source>
-        <translation type="unfinished"></translation>
+        <translation>OK</translation>
     </message>
     <message>
         <source>Apply</source>
-        <translation type="unfinished"></translation>
+        <translation>Aplicar</translation>
     </message>
     <message>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>Cancelar</translation>
     </message>
     <message>
         <source>Thunar</source>
-        <translation type="unfinished"></translation>
+        <translation>Thunar</translation>
     </message>
     <message>
         <source>Don&apos;t Open a file manager</source>
-        <translation type="unfinished"></translation>
+        <translation>No abrir un manejador de archivos</translation>
     </message>
     <message>
         <source>What is Database?</source>
-        <translation type="unfinished"></translation>
+        <translation>Qué es la base de datos?</translation>
     </message>
     <message>
         <source>Set database root folder:</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleccionar el directorio raíz para la base de datos:</translation>
     </message>
     <message>
         <source>Scan Subdirectories (read below)</source>
-        <translation type="unfinished"></translation>
+        <translation>Escanear subdirectorios (leer abajo)</translation>
     </message>
     <message>
         <source>General Options</source>
-        <translation type="unfinished"></translation>
+        <translation>Opciones generales</translation>
     </message>
     <message>
         <source>Advanced Options</source>
-        <translation type="unfinished"></translation>
+        <translation>Opciones avanzadas</translation>
     </message>
     <message>
         <source>AcetoneISO::Options</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Opciones</translation>
     </message>
     <message>
         <source>Enable Tray Icon (requires application restart)</source>
-        <translation type="unfinished"></translation>
+        <translation>Habilitar icono de bandeja (requiere reiniciar la aplicación)</translation>
     </message>
     <message>
         <source>Close in Tray Icon</source>
-        <translation type="unfinished"></translation>
+        <translation>Cerrar al icono de bandeja</translation>
     </message>
     <message>
         <source>Automatically clean History display on restart</source>
-        <translation type="unfinished"></translation>
+        <translation>Limpiar el historial automáticamente al reiniciar</translation>
     </message>
     <message>
         <source>Tray Icon:</source>
-        <translation type="unfinished"></translation>
+        <translation>Icono de bandeja:</translation>
     </message>
     <message>
         <source>History:</source>
-        <translation type="unfinished"></translation>
+        <translation>Historial:</translation>
     </message>
     <message>
         <source>Automatically remove non-existant images from History display on restart</source>
-        <translation type="unfinished"></translation>
+        <translation>Remover automáticamente al reiniciar las imágenes no existentes del historial</translation>
     </message>
     <message>
         <source>Lxde</source>
-        <translation type="unfinished"></translation>
+        <translation>LXDE</translation>
     </message>
     <message>
         <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
@@ -2712,31 +3020,37 @@ Overwriting the</source>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;;&quot;&gt;If you activate Scan Subdirectories checkbox, avoid setting database root folder directly to your ~home folder or system folders.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;DejaVu Sans&apos;;&quot;&gt;Si activa la opción Escanear subdirectorios, evite seleccionar el directorio raíz de la base de datos como su directio ~/home o directorios de sistema.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
     <name>optionsDiag</name>
     <message>
         <source>AcetoneISO::Select Database Folder</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Selecionar directorio de base de datos</translation>
     </message>
     <message>
         <source>Database is a quick and easy feature for managing your images.
 Place them all in a folder and set the Database path to it, you will see all the images in the database display.
 You can quickly mount them by simply clicking on them or right click for more options.</source>
-        <translation type="unfinished"></translation>
+        <translation>La base de datos es una opción fácil y rápida para manejar sus imágenes.
+Colóquelas todas en la msima carpeta y seleccione su dirección de base de datos a ella, verá todas las imágenes en el cuadro Base de datos.
+Puede montarlas rápidamente simplemente cliquendo sobre ellas o dar clic derecho para ver más opciones.</translation>
     </message>
 </context>
 <context>
     <name>progress</name>
     <message>
         <source>Please wait... work in progress</source>
-        <translation type="unfinished"></translation>
+        <translation>Por favor espere... trabajo en progreso</translation>
     </message>
     <message>
         <source>AcetoneISO::Progress</source>
-        <translation type="unfinished"></translation>
+        <translation>AcetoneISO::Progreso</translation>
     </message>
 </context>
 </TS>

@@ -16,6 +16,7 @@
 
 #include <QtGui>
 #include <QTabWidget>
+#include <QThread>
 #include <QWebView>
 #include "acetoneiso.h"
 #include "connections.h"
@@ -62,6 +63,7 @@
 #include"erase_dvd.h"
 #include"burn_iso_2_cd.h"
 #include"burn_iso_2_dvd.h"
+#include"torrent.h" 
 #include"global_functions.h"
 
 
@@ -111,12 +113,24 @@ database_label();
 hide_process_display();
 
 splash->finish(this);
+
+  //set torrent widge coloum spaces
+  QHeaderView *header = torrentWidget->header();
+  QFontMetrics fm = fontMetrics();
+  header->resizeSection(0, fm.width("typical-name-for-a-torrent.torrent_helloWorld_"));
+  header->resizeSection(1, fm.width("Progress_100"));
+  header->resizeSection(2, fm.width("999.9MiB/999.9Mib_999.9"));//size
+  header->resizeSection(3, fm.width("999.9KiBs_999.9"));//speed
+  //load torrents
+  readTorrentList() ;
+
 }
 
 
 //cattura segnale di chiusura per mandarlo in tray
 void acetoneiso::closeEvent(QCloseEvent *event)
 {
+ 
 QDir HomeT = QDir::home();
 QFile fileT(HomeT.path() + "/.acetoneiso/acetoneiso_advanced.conf");
 fileT.open(QIODevice::ReadOnly | QIODevice::Text);
@@ -124,14 +138,16 @@ QString tray = fileT.readAll();
 
 //se false significa che lutente non ha la tray icon abilitato
   if(!tray.contains("enabletrayicon", Qt::CaseInsensitive)) {
+    closeAllTorrents();
     remove_virtual_drives();
     return;
   }
 
 //evita segfault se l'utente abilita la tray icon con close in tray icon abilitato senza ancora aver riavviato per attivare la tray
 if (tray_has_loaded == false) {
+    closeAllTorrents();
    remove_virtual_drives();
- return; 
+  return; 
 }
 
 //se true significa che lutente ha la tray icon abilitato e in piu vuole che si chiude in tray icon
@@ -142,9 +158,11 @@ if (tray_has_loaded == false) {
 	}
   }
   else {
-   remove_virtual_drives(); //se qui significa che l'utente ha la tray icon abilitato ma che non deve chiudersi in trayicon
+    closeAllTorrents();
+    remove_virtual_drives(); //se qui significa che l'utente ha la tray icon abilitato ma che non deve chiudersi in trayicon
   }
 fileT.close();
+ 
 }
 
 
@@ -209,6 +227,8 @@ void acetoneiso::iconActivated(QSystemTrayIcon::ActivationReason reason)
     default:
         ;
     }
+    
+
 }
 
 

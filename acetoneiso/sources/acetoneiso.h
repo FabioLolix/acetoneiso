@@ -24,6 +24,7 @@
 #include <QtWebKit>
 #include <QWebView>
 #include <QProcess>
+#include <QThread>
 #include"progress.h"
 #include"QFileSystemModel"
 #include"QFileSystemWatcher"
@@ -59,6 +60,21 @@ public:
     QString immagine_con_percorso;
     QByteArray process_output;
     QString ripdvd_audiotype;
+    
+    //torrent
+    int indexTorrentIs; //globally know current item torrent selected
+    QString global_torrent_file; //global current torrent file full path
+    QString  RealTorrentName; // global current torrent real name
+    QByteArray aria2RealNameOutput;
+    QByteArray aria2RealNameOutput_temp;
+    QByteArray aria2_output;
+    QByteArray aria2_output_real;
+    QList<QProcess*> process_list;
+    QList<QTreeWidgetItem*> item_list;
+    QHash<QProcess*,QString>  processId_torrentName;
+    
+    
+
     
 protected:
     void closeEvent(QCloseEvent *event);
@@ -209,6 +225,22 @@ private slots:
     void mountdisplayClicked();
     void burniso2_cd();
     int utubedownload();
+    void removeHistory();
+    
+    //torrent
+    void mainTabChanged(int);
+    void itemTorrentChanged();
+    void readTorrentList();
+    void openTorrent();
+    void openUrlTorrent() ;
+    void handleTorrentName(QString);
+    void AriaName();
+    void ariaGotName(int, QProcess::ExitStatus);
+    void saveTorrentListCFG();
+    void AriaDisplay() ;
+    void runTorrent(QString, QString);
+    void closeAllTorrents();
+   
     
 private:
     QProcess *MKisofs;
@@ -265,7 +297,14 @@ private:
     QProcess GEnisoimage;
     QProcess *RAR;
     QProcess SHA;
-  
+
+    
+    //torrent
+    QProcess *aria2cTorrentName;
+    QProcess *aria2c;
+    QTreeWidgetItem *item_file; 
+    QIcon *icon_downloading; 
+    QIcon *icon_completed;
     
 };
 

@@ -45,6 +45,7 @@ HEADERS += sources/acetoneiso.h \
 	   sources/erase_dvd.h \
 	   sources/burn_iso_2_cd.h \
 	   sources/burn_iso_2_dvd.h \
+	   sources/torrent.h \
 
 
 OBJECTS_DIR = build
@@ -56,7 +57,7 @@ SOURCES += sources/acetoneiso.cpp sources/main.cpp sources/options.cpp sources/a
 
 RESOURCES = acetoneiso.qrc
 
-QT += phonon
+#QT += phonon
 QT += dbus
 #QT += svg
 QT += webkit

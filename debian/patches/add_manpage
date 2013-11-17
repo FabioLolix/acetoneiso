@@ -1,8 +1,10 @@
 Include a manpage for the command line usage of the program.
 
 Author: Nick Andrik <nick.andrik@gmail.com>
+Index: b/acetoneiso/manual/acetoneiso.1
+===================================================================
 --- /dev/null
-+++ acetoneiso_2.2.2/acetoneiso/manual/acetoneiso.1
++++ b/acetoneiso/manual/acetoneiso.1
 @@ -0,0 +1,56 @@
 +.\"                                      Hey, EMACS: -*- nroff -*-
 +.\" First parameter, NAME, should be all caps

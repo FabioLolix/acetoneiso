@@ -12,23 +12,23 @@
 //
 //    You should have received a copy of the GNU General Public License
 //    along with AcetoneISO.  If not, see <http://www.gnu.org/licenses/>.
-void acetoneiso::gmount()
-{
-QMessageBox::warning(this, "AcetoneISO::Warning!",tr("NOTE: If you want to mount an image in a root folder like /media/cdrom, please launch AcetoneISO as root user. "));
-QDir Home = QDir::home();
-QFile file(Home.path() + "/.acetoneiso/acetoneiso.conf");
-   file.open(QIODevice::ReadOnly);//lo apro in sola lettura
-   QTextStream in(&file);
-   QString stra = in.readLine();
-   QString strb = in.readLine();
-   QString strc = in.readLine();
 
-   QFile Mtab("/etc/mtab");//dichiaro un file Mtab che sarebbe /etc/mtab
-   Mtab.open(QIODevice::ReadOnly);//lo apro in sola lettura
-   QString str1 = (Mtab.readAll());//leggo il contenuto del file mtab
-QString isodamontare;
+void acetoneiso::gmount() {
+  QMessageBox::warning(this, "AcetoneISO::Warning!",tr("NOTE: If you want to mount an image in a root folder like /media/cdrom, please launch AcetoneISO as root user. "));
+  QDir Home = QDir::home();
+  QFile file(Home.path() + "/.acetoneiso/acetoneiso.conf");
+  file.open(QIODevice::ReadOnly);//lo apro in sola lettura
+  QTextStream in(&file);
+  QString stra = in.readLine();
+  QString strb = in.readLine();
+  QString strc = in.readLine();
 
-isodamontare = QFileDialog::getOpenFileName(this,tr("Open Image"), Home.path() , tr("Image Files (*.iso *.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d)"));
+  QFile Mtab("/etc/mtab");//dichiaro un file Mtab che sarebbe /etc/mtab
+  Mtab.open(QIODevice::ReadOnly);//lo apro in sola lettura
+  QString str1 = (Mtab.readAll());//leggo il contenuto del file mtab
+  QString isodamontare;
+
+  isodamontare = QFileDialog::getOpenFileName(this,tr("Open Image"), Home.path() , tr("Image Files (*.iso *.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d)"));
 
 if ( !isodamontare.isNull() ) {
 //mi ricavo l'estensione dell'immagine
@@ -50,40 +50,52 @@ if ( !isodamontare.isNull() ) {
  	 }
          else {
             QString folder = QFileDialog::getExistingDirectory( this, tr("AcetoneISO::Select where to mount image"), Home.path() );
-            if (!folder.isNull()) {
-               folder.chop(1);//casini del qt...il chop serve per togliere l'ultimo slash (/) dal percorso altrimenti in mtab non troverà mai il percorso con lo slash finale..
+            if (folder.isNull()) {
+	      return;
+	    }
+               //folder.chop(1);//casini del qt...il chop serve per togliere l'ultimo slash (/) dal percorso altrimenti in mtab non troverà mai il percorso con lo slash finale..
                if(!str1.contains( folder ) ) {
                    FUse.start("fuseiso",QStringList()  << isodamontare << folder << "-o" << "nonempty"  );
-		   if(strc.contains("kde", Qt::CaseInsensitive)) {
-		      BRowser.startDetached("kfmclient",QStringList() << "exec" << folder );
-		    }
-		else {
-		BRowser.startDetached("nautilus",QStringList() << folder );
+		    QString vd = folder;
+		if(strc.contains("kde", Qt::CaseInsensitive)) { 	// se nelle impostazioni ho come browser kde 
+		  BRowser.startDetached("dolphin",QStringList() << vd );
+		}
+		if(strc.contains("gnome", Qt::CaseInsensitive)) { 
+		  BRowser.startDetached("nautilus",QStringList() << vd );
+		}
+		if(strc.contains("thunar", Qt::CaseInsensitive)) { 
+		  BRowser.startDetached("thunar",QStringList() << vd );
+		}
+		if(strc.contains("lxde", Qt::CaseInsensitive)) {
+		  BRowser.startDetached("pcmanfm",QStringList() << vd );
 		}
                }
-              else
+              else {
 	       QMessageBox::warning(this, "AcetoneISO::Warning!",tr("The folder ") + folder + tr(" can't be mounted"));
-             }
+	      }
            }
    }
    file.close();
    Mtab.close();
 }
 
-void acetoneiso::gumount()
-{
-QDir Home = QDir::home();
-QFile Mtab("/etc/mtab");//dichiaro un file Mtab che sarebbe /etc/mtab
-Mtab.open(QIODevice::ReadOnly);//lo apro in sola lettura
-QString str1 = (Mtab.readAll());//leggo il contenuto del file mtab
-QString folder = QFileDialog::getExistingDirectory( this, tr("AcetoneISO::Select folder to unmount"), Home.path() );
-folder.chop(1);
-if(str1.contains( folder ) ) {
-   FUsermount.start("fusermount",QStringList() << "-u" << "-z" << folder );
- }
-else {
-   QMessageBox::warning(this, "AcetoneISO::Warning!",tr("The folder ") + folder + tr(" is not mounted!"));
- }
- Mtab.close();
-}
+void acetoneiso::gumount() {
+  QDir Home = QDir::home();
+  QFile Mtab("/etc/mtab");//dichiaro un file Mtab che sarebbe /etc/mtab
+  Mtab.open(QIODevice::ReadOnly);//lo apro in sola lettura
+  QString str1 = (Mtab.readAll());//leggo il contenuto del file mtab
+  QString folder = QFileDialog::getExistingDirectory( this, tr("AcetoneISO::Select folder to unmount"), Home.path() );
+//folder.chop(1);
+  if(str1.contains( folder ) ) {
+    FUsermount.start("fusermount",QStringList() << "-u" << "-z" << folder );
+  }
+  else {
+    QMessageBox::warning(this, "AcetoneISO::Warning!",tr("The folder ") + folder + tr(" is not mounted!"));
+  }
+    Mtab.close();
+  }
+
+
+
+
 
