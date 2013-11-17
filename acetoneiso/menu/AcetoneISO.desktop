@@ -4,6 +4,7 @@ Exec=acetoneiso %f
 Icon=Acetino2
 MimeType=application/x-iso;
 Name=AcetoneISO
+Categories=Utility;
 GenericName=CD/DVD image manipulator
 GenericName[it]=Strumenti per immagini CD/DVD
 GenericName[de]=CD/DVD-Abbildmanager

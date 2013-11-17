@@ -1,5 +1,6 @@
 //This file is part of AcetoneISO. Copyright 2006,2007,2008,2009 Fabrizio Di Marco and Marco Di Antonio  (acetoneiso@gmail.com)
-//
+//Copyright 2010/2011 Marco Di Antonio
+
 //    AcetoneISO is free software: you can redistribute it and/or modify
 //    it under the terms of the GNU General Public License as published by
 //    the Free Software Foundation, either version 3 of the License, or
@@ -13,14 +14,11 @@
 //    You should have received a copy of the GNU General Public License
 //    along with AcetoneISO.  If not, see <http://www.gnu.org/licenses/>.
 
+
 void acetoneiso::clear_history() {  
   
-  int a;
-  a = comboBox->currentIndex();
   QDir Home = QDir::home();
   QFile history_conf(Home.path() + "/.acetoneiso/history.conf");
-
-  if (a == 0) { 
     
  int items = history->count();   
 // qDebug() << items;
@@ -52,13 +50,14 @@ msgBox.setText(tr("You are about to clear the History display.\nThis won't delet
  
     history->clear();
     history_conf.remove();
-  }
+  
  
-  if (a == 1) {    
+ 
+}
+
+void acetoneiso::removeHistory() {
     int boot = 1;
-    remove_non_images_history(boot);
-  }
- 
+    remove_non_images_history(boot); 
 }
 
 

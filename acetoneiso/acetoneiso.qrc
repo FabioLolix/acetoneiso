@@ -70,17 +70,32 @@
     <file>images/burn_media_dvd.png</file>
     <file>images/format_media.png</file>
     <file>images/drive-optical.png</file>
-    <file>locale/acetoneiso_de.qm</file>
-    <file>locale/acetoneiso_es.qm</file>
-    <file>locale/acetoneiso_fr.qm</file>
-    <file>locale/acetoneiso_it.qm</file>
-    <file>locale/acetoneiso_pl.qm</file>
-    <file>locale/acetoneiso_hu.qm</file>
-    <file>locale/acetoneiso_ru.qm</file>
-    <file>locale/acetoneiso_ro.qm</file>
-    <file>locale/acetoneiso_zh.qm</file>
+    <file>locale/acetoneiso_ca.qm</file>
     <file>locale/acetoneiso_cs.qm</file>
+    <file>locale/acetoneiso_da.qm</file>
+    <file>locale/acetoneiso_de.qm</file>
+    <file>locale/acetoneiso_el.qm</file>
+    <file>locale/acetoneiso_en_GB.qm</file>
+    <file>locale/acetoneiso_es.qm</file>
+    <file>locale/acetoneiso_eu.qm</file>
+    <file>locale/acetoneiso_fr.qm</file>
+    <file>locale/acetoneiso_he.qm</file>
+    <file>locale/acetoneiso_hu.qm</file>
+    <file>locale/acetoneiso_it.qm</file>
+    <file>locale/acetoneiso_ky.qm</file>
+    <file>locale/acetoneiso_ms.qm</file>
+    <file>locale/acetoneiso_pl.qm</file>
+    <file>locale/acetoneiso_pt.qm</file>
+    <file>locale/acetoneiso_pt_BR.qm</file>
+    <file>locale/acetoneiso_ro.qm</file>
+    <file>locale/acetoneiso_ru.qm</file>
+    <file>locale/acetoneiso_si.qm</file>
     <file>locale/acetoneiso_ta.qm</file>
+    <file>locale/acetoneiso_tr.qm</file>
+    <file>locale/acetoneiso_ug.qm</file>
+    <file>locale/acetoneiso_uk.qm</file>
+    <file>locale/acetoneiso_zh.qm</file>
+    <file>locale/acetoneiso_zh_TW.qm</file>
     <file>manual/acetino2.png</file>
     <file>manual/manual.html</file>
     <file>manual/page2.html</file>
@@ -93,7 +108,15 @@
     <file>images/document-revert.png</file>
     <file>images/edit-delete.png</file>
     <file>images/application-exit.png</file>
-    <file>audio/success.ogg</file>
-    <file>audio/error.ogg</file>
+
+
+
+    <file>images/downloading.png</file>
+    <file>images/document-open.png</file>
+    <file>images/document-open-remote.png</file>
+    <file>images/pause.png</file>
+    <file>images/go-down.png</file>
+
+
   </qresource>
 </RCC>

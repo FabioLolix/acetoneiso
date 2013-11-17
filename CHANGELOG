@@ -1,5 +1,17 @@
 
-Version 2.3
+Version 2.4 25/10/2013
+- converted genisoimage to xorriso for "Folder to ISO" feature
+- default kde file manager now set to dolphin, removed kmfclient usage
+- fixed youtube-dl "-b" option not working anymore
+- fixed issue when mounting in an a generic folder (reported from JackBauer)
+- ensure gpg2 is installed, bug ticket about gpg2 https://bugs.launchpad.net/ubuntu/+source/gnupg2/+bug/659509
+- removed phonon dependency
+- updated Russian translation, thanks to Oleg Koptev 
+- added spanish translation thanks to Otniel Watanabe
+- ui changes, disabled all uncomplete features (burning,torrent) and disabled updates tab
+
+
+Version 2.3 15/11/2010
 - added utility to burn ISO/TOC/CUE images to CD-R/RW optical discs
 - added utility to burn ISO images to DVD-+R/RW optical discs (including DL)
 - AcetoneISO can now burn the raw images it generates when creating an image from CD-Audio (toc support)

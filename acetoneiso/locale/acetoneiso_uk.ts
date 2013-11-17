@@ -5,43 +5,35 @@
         <name>about</name>
         <message>
             <source>About AcetoneISO2</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Про програму AcetoneISO2</translation>
         </message>
         <message>
             <source>Authors</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Автори</translation>
         </message>
         <message>
             <source>Contacts</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Контакти</translation>
         </message>
         <message>
             <source>License</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Ліцензія</translation>
         </message>
         <message>
             <source>ok</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">гаразд</translation>
         </message>
         <message>
             <source>About AcetoneISO</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Про програму AcetoneISO</translation>
         </message>
         <message>
             <source>OK</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Гаразд</translation>
         </message>
         <message>
             <source>Honor &amp;&amp; Glory</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Подяки</translation>
         </message>
         <message>
             <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
@@ -70,8 +62,7 @@ p, li { white-space: pre-wrap; }
 &lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Thanks to all of You,&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;The AcetoneISO Team&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
@@ -82,8 +73,14 @@ p, li { white-space: pre-wrap; }
 &lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;mailto:acetoneiso@gmail.com&quot;&gt;&lt;span style=&quot; font-size:9pt; text-decoration: underline; color:#0000ff;&quot;&gt;acetoneiso@gmail.com&lt;/span&gt;&lt;/a&gt;&lt;span style=&quot; font-size:9pt;&quot;&gt;&lt;br /&gt;&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt;&quot;&gt;Official Website:&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;http://www.acetoneteam.org/&quot;&gt;&lt;span style=&quot; font-size:9pt; text-decoration: underline; color:#0057ae;&quot;&gt;http://www.acetoneteam.org&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Sans Serif'; font-size:8pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt;&quot;&gt;Ви можете зв’язатися з нами по email:&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;mailto:acetoneiso@gmail.com&quot;&gt;&lt;span style=&quot; font-size:9pt; text-decoration: underline; color:#0000ff;&quot;&gt;acetoneiso@gmail.com&lt;/span&gt;&lt;/a&gt;&lt;span style=&quot; font-size:9pt;&quot;&gt;&lt;br /&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt;&quot;&gt;Офіційний вебсайт:&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;http://www.acetoneteam.org/&quot;&gt;&lt;span style=&quot; font-size:9pt; text-decoration: underline; color:#0057ae;&quot;&gt;http://www.acetoneteam.org&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
         </message>
         <message>
             <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
@@ -228,8 +225,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;The hypothetical commands `show w' and `show c' should show the appropriate parts of the General Public License. Of course, your program's commands might be different; for a GUI interface, you would use an “about box”. &lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;You should also get your employer (if you work as a programmer) or school, if any, to sign a “copyright disclaimer” for the program, if necessary. For more information on this, and how to apply and follow the GNU GPL, see &amp;lt;http://www.gnu.org/licenses/&amp;gt;. &lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;The GNU General Public License does not permit incorporating your program into proprietary programs. If your program is a subroutine library, you may consider it more useful to permit linking proprietary applications with the library. If this is what you want to do, use the GNU Lesser General Public License instead of this License. But first, please read &amp;lt;http://www.gnu.org/philosophy/why-not-lgpl.htm&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
@@ -241,8 +237,15 @@ p, li { white-space: pre-wrap; }
 &lt;p align=&quot;justify&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:10pt; font-style:italic;&quot;&gt;&lt;/p&gt;
 &lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Previous 2006-2009:&lt;/span&gt;&lt;span style=&quot; font-size:10pt; font-style:italic;&quot;&gt;&lt;br /&gt;Fabrizio Di Marco&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt; font-style:italic;&quot;&gt;Marco Di Antonio&lt;/span&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt; &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Менеджер образів cd/dvd для Linux&lt;br /&gt;створено:&lt;br /&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Current: &lt;/span&gt;&lt;span style=&quot; font-size:10pt; font-style:italic;&quot;&gt;Marco Di Antonio&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;justify&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:10pt; font-style:italic;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;2006-2009:&lt;/span&gt;&lt;span style=&quot; font-size:10pt; font-style:italic;&quot;&gt;&lt;br /&gt;Fabrizio Di Marco&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt; font-style:italic;&quot;&gt;Marco Di Antonio&lt;/span&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt; &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
         </message>
         <message>
             <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
@@ -251,9 +254,8 @@ p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p align=&quot;justify&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt; font-weight:600;&quot;&gt;AcetoneISO Subversion&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;xx/11/2010&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-            <translation type="unfinished">
-            </translation>
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;xx/01/2011&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
@@ -268,6 +270,7 @@ p, li { white-space: pre-wrap; }
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Romanian: Aparaschivei Florin&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Hungarian: Sandor Lisovszki&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;German: Johannes Obermayr&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Spanish: Otniel Watanabe&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt; font-weight:600;&quot;&gt;Special Thanks goes to:&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;All the people that made a donation!&lt;/span&gt;&lt;/p&gt;
@@ -279,1452 +282,1196 @@ p, li { white-space: pre-wrap; }
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;And finally... a big thanks goes to You for using our software!&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Thanks to all of You,&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt; font-weight:600;&quot;&gt;The AcetoneISO Team&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
     </context>
     <context>
         <name>acetoneiso</name>
         <message>
             <source>AcetoneISO2</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2</translation>
         </message>
         <message>
             <source>mount</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>монтувати</translation>
         </message>
         <message>
             <source>Double click an image to browse</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Натисніть на образ для перегляду</translation>
         </message>
         <message>
             <source>Click a mounted iso on the Display and then unmount</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Натисніть на змонтований образ на экрані й демонтувати</translation>
         </message>
         <message>
             <source>unmount</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>демонтувати</translation>
         </message>
         <message>
             <source>database</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>база даних</translation>
         </message>
         <message>
             <source>Double click to mount image</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Натисніть на монтований образ</translation>
         </message>
         <message>
             <source>set database</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">вибір бази даних</translation>
         </message>
         <message>
             <source>Click an image on the DB and then &quot;delete image&quot;</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Натисніть на образі у базі даних й потім &quot;вилучити образ&quot;</translation>
         </message>
         <message>
             <source>delete image</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">вилучити образ</translation>
         </message>
         <message>
             <source>Click here to update  your Database</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Натисніть сюди для оновлення Вашої бази даних</translation>
         </message>
         <message>
             <source>update DB</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">оновлення бази даних</translation>
         </message>
         <message>
             <source>play</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">відтворити</translation>
         </message>
         <message>
             <source>Play DVD-Movie ISO</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Відтворити DVD-Movie ISO</translation>
         </message>
         <message>
             <source>umount DVD-Movie</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">демонтувати DVD-Movie</translation>
         </message>
         <message>
             <source>Backup CD-Audio</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Створити резервну копію CD-Audio</translation>
         </message>
         <message>
             <source>Md5-Sum</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Md5-Sum</translation>
         </message>
         <message>
             <source>help</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">допомога</translation>
         </message>
         <message>
             <source>Exit</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Вийти</translation>
         </message>
         <message>
             <source>Set Database</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Вибір бази даних</translation>
         </message>
         <message>
             <source>Image Info</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Інформація про образ</translation>
         </message>
         <message>
             <source>Extract Boot Image</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Розпакувати завантажувальний образ</translation>
         </message>
         <message>
             <source>Generate to file</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Генерувати в файл</translation>
         </message>
         <message>
             <source>Check</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Перевірка</translation>
         </message>
         <message>
             <source>DOS Boot</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Завантажувальний DOS</translation>
         </message>
         <message>
             <source>Generic Floppy-Emulation</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Емуляція флоппі</translation>
         </message>
         <message>
             <source>Generic No-Emulation</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Вимкнути емуляцію</translation>
         </message>
         <message>
             <source>Manual</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Керівництво</translation>
         </message>
         <message>
             <source>About</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Про програму</translation>
         </message>
         <message>
             <source>umount</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>демонтувати</translation>
         </message>
         <message>
             <source>To CD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Для CD</translation>
         </message>
         <message>
             <source>To DvD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Для DvD</translation>
         </message>
         <message>
             <source>Click to mount an ISO MDF NRG BIN IMG image</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Натисніть змонтувати на ISO MDF NRG BIN IMG - образі</translation>
         </message>
         <message>
             <source>please make a small donation for development!</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Будь ласка зробіть маленьку пожертву на розробку!</translation>
         </message>
         <message>
             <source>play your DVD image of a film</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Відтворити Ваш DVD-образ з фільмом</translation>
         </message>
         <message>
             <source>Convert MacOs Image</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Перетворити образ MacOS</translation>
         </message>
         <message>
             <source>Loading GUI...</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Завантаження GUI...</translation>
         </message>
         <message>
             <source>Loading Options...</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Завантаження налаштувань...</translation>
         </message>
         <message>
             <source>AcetoneISO2::Save BIN Audio file</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2::Збереження звукового файлу BIN</translation>
         </message>
         <message>
             <source>Images (*.bin)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Образи (*.bin)</translation>
         </message>
         <message>
             <source>no cdrdao found in /usr/bin</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>cdrdao не знайдено у /usr/bin</translation>
         </message>
         <message>
             <source>AcetoneISO2::Select Image to compress</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2::Вибір образу для стиснення</translation>
         </message>
         <message>
             <source>Image Files (*.iso *.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Файли образів (*.iso *.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d)</translation>
         </message>
         <message>
             <source>AcetoneISO2::Save Compressed Image</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2::Збереження стисненого образу</translation>
         </message>
         <message>
             <source>Images (*.7z)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Образи (*.7z)</translation>
         </message>
         <message>
             <source>Do You want to compress in Ultra High mode? (very slow)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Ви бажаєте застосувати режим надвисокого стиснення? (дуже повільно)</translation>
         </message>
         <message>
             <source>no 7z found in /usr/bin</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>7z не знайдено у /usr/bin</translation>
         </message>
         <message>
             <source>Open Image</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Відкрити образ</translation>
         </message>
         <message>
             <source>Image Files (*.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Файли образів (*.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d)</translation>
         </message>
         <message>
             <source>AcetoneISO2::Save ISO file</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2::Збереження ISO файлу</translation>
         </message>
         <message>
             <source>Images (*.iso)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Образи (*.iso)</translation>
         </message>
         <message>
             <source>AcetoneISO2::Select Database Folder</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2::Вибір теки з базою даних</translation>
         </message>
         <message>
             <source>AcetoneISO2::Select Image to decrypt</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2::Вибір образу для розшифрування</translation>
         </message>
         <message>
             <source>Encrypted Image ( *.gpg)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Зашифрований образ ( *.gpg)</translation>
         </message>
         <message>
             <source>Please be sure to have mkisofs installed in /usr/bin </source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Будь ласка переконайтеся, що mkisofs встановлено у /usr/bin </translation>
         </message>
         <message>
             <source>AcetoneISO2::Select Folder to transform in a bootable ISO</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2::Оберіть теку для зміни у завантажувальному ISO</translation>
         </message>
         <message>
             <source>Select Boot File</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Вибір завантажувального файлу</translation>
         </message>
         <message>
             <source>Select Boot File Type:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Вибір типу завантажувального файлу:</translation>
         </message>
         <message>
             <source>GRUB</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">GRUB</translation>
         </message>
         <message>
             <source>AcetoneISO2::Select Image to encrypt</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2::Оберіть образ для шифрування</translation>
         </message>
         <message>
             <source>AcetoneISO2::Select where to extract image</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2::Оберіть, куди розпакувати образ</translation>
         </message>
         <message>
             <source>AcetoneISO2::Select Folder to be Converted</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2::Оберіть теку, яка буде перетворена</translation>
         </message>
         <message>
             <source>AcetoneISO2::Save ISO</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2::Зберегти ISO</translation>
         </message>
         <message>
             <source>ISO ID</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>ISO ID</translation>
         </message>
         <message>
             <source>Please insert an ID for the ISO</source>
-            <translation type="unfinished">
-            </translation>
-        </message>
-        <message>
-            <source>
-            </source>
-            <comment>Ukrainian translation for acetoneiso
-Copyright (c) 2013 Rosetta Contributors and Canonical Ltd 2013
-This file is distributed under the same license as the acetoneiso package.
-FIRST AUTHOR &lt;EMAIL@ADDRESS&gt;, 2013.</comment>
-            <translation type="unfinished">Project-Id-Version: acetoneiso
-Report-Msgid-Bugs-To: FULL NAME &lt;EMAIL@ADDRESS&gt;
-POT-Creation-Date: 2013-01-04 21:55+0300
-PO-Revision-Date: 2013-01-04 16:32+0000
-Last-Translator: FULL NAME &lt;EMAIL@ADDRESS&gt;
-Language-Team: Ukrainian &lt;uk@li.org&gt;
-MIME-Version: 1.0
-Content-Type: text/plain; charset=UTF-8
-Content-Transfer-Encoding: 8bit
-X-Launchpad-Export-Date: 2013-01-06 05:28+0000
-X-Generator: Launchpad (build 16393)
-</translation>
+            <translation>Введіть ID для ISO</translation>
         </message>
         <message>
             <source>no mkisofs found in /usr/bin</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Не знайдено mkisofs у /usr/bin</translation>
         </message>
         <message>
             <source>AcetoneISO2::Select *bin or *img</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2::Оберіть *bin або *img</translation>
         </message>
         <message>
             <source>Image Files (*.bin *.img)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Файли образів (*.bin *.img)</translation>
         </message>
         <message>
             <source>Select from where to extract Boot Image:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Оберіть звідки розпакувати завантажувальний образ:</translation>
         </message>
         <message>
             <source>ISO File</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Файл ISO</translation>
         </message>
         <message>
             <source>CD/DVD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>CD/DVD</translation>
         </message>
         <message>
             <source>Image Files (*.iso)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Файли образів (*.iso)</translation>
         </message>
         <message>
             <source>AcetoneISO2::Save boot image</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO2::Зберегти завантажувальний образ</translation>
         </message>
         <message>
             <source>Image Files (*.iso *.nrg *.bin *.img *.mdf)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Файлы образів (*.iso *.nrg *.bin *.img *.mdf)</translation>
         </message>
         <message>
             <source>AcetoneISO2::Select where to mount image</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2::Оберіть звідки монтувати образи</translation>
         </message>
         <message>
             <source>The folder </source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Каталог </translation>
         </message>
         <message>
             <source> can't be mounted</source>
-            <translation type="unfinished">
-            </translation>
+            <translation> неможливо змонтувати</translation>
         </message>
         <message>
             <source>AcetoneISO2::Select folder to unmount</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2::Оберіть теку для демонтування</translation>
         </message>
         <message>
             <source> is not mounted!</source>
-            <translation type="unfinished">
-            </translation>
+            <translation> не змонтовано!</translation>
         </message>
         <message>
             <source>Please note that this tool only works for normal DATA CD/DVD.
  It won't work with Audio CD and Game CopyProtected cd's</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Будь ласка зверніть увагу, що цей інструмент працює лише для нормального цифрового CD/DVD,
+Це не буде працювати з Audio CD та ігровим захищеним від копіювання CD</translation>
         </message>
         <message>
             <source>AcetoneISO2::Select Image</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2::Оберіть образ</translation>
         </message>
         <message>
             <source>AcetoneISO2::Save Md5 text file</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2::Зберегти Md5 текстовий файл</translation>
         </message>
         <message>
             <source>Md5 (*.md5)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Md5 (*.md5)</translation>
         </message>
         <message>
             <source>All Virtual Drives are busy,
 Unmount some Virtual Drive first!</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Усі віртуальні диски зайняті.
+Демонтуйте які-небудь з віртуальних дисків!</translation>
         </message>
         <message>
             <source>AcetoneISO2::Select Parts</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2::Оберіть частини</translation>
         </message>
         <message>
             <source>AcetoneISO2::Save merged image</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2::Зберегти об’єднаний образ</translation>
         </message>
         <message>
             <source>Process Successfully Finished!</source>
-            <translation>Proces zdárně dokončen!</translation>
+            <translation>Процес вдало завершено!</translation>
         </message>
         <message>
             <source>Operation successfully finished!</source>
-            <translation>Operace zdárně dokončena!</translation>
+            <translation>Операцію успішно завершено!</translation>
         </message>
         <message>
             <source>Operation successfully finished!
 To mount the converted file, open a terminal and run as root:
 modprobe hfsplus
 mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
-            <translation>Operace zdárně dokončena!
-Pro připojení převedeného souboru, spusťte terminál pod root:
+            <translation>Операцію успішно завершено!
+Для того, щоб змонтувати перетворений файл, відкрийте
+термінал та запустіть від root:
 modprobe hfsplus
-mount -t hfsplus -o loop &lt;prevedeny_soubor.img&gt; /adresar_kam_pripojit</translation>
+mount -t hfsplus -o loop &lt;файл_образу.img&gt; /потрібний_шлях</translation>
         </message>
         <message>
             <source>Image successfully merged</source>
-            <translation>Image zdárně spojen</translation>
+            <translation>Образ успішно об’єднано</translation>
         </message>
         <message>
             <source>Select DVD-Movie to Play</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Оберіть DVD-Movie для відтворення</translation>
         </message>
         <message>
             <source>DVD-Movie Image (*.iso *.bin *.img *.mdf *.nrg)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Образ DVD-Movie (*.iso *.bin *.img *.mdf *.nrg)</translation>
         </message>
         <message>
             <source> mounted</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete"> змонтовано</translation>
         </message>
         <message>
             <source>Without Poweriso some functions will be unavailable!</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Без Poweriso деякі функції будуть не доступні!</translation>
         </message>
         <message>
             <source>Poweriso downloaded and extracted!</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Poweriso завантажено та розпаковано!</translation>
         </message>
         <message>
             <source>AcetoneISO2::Save BIN file</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2::Зберегти BIN-файл</translation>
         </message>
         <message>
             <source>select an image to delete</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>оберіть образ для вилучення</translation>
         </message>
         <message>
             <source>Open Image to be split</source>
-            <translation>Otevřít Image pro rozdělení</translation>
+            <translation>Відкрити образ для розбиття</translation>
         </message>
         <message>
             <source>AcetoneISO2::Select Folder where the image will be split</source>
-            <translation type="obsolete">AcetoneISO::Určete kam rozdělit Image</translation>
+            <translation type="obsolete">AcetoneISO2::Оберіть теку куди буде розділений образ</translation>
         </message>
         <message>
             <source>AcetoneISO2::Split number</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2::Розмір розділів</translation>
         </message>
         <message>
             <source>Please insert the split number in MegaByte:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Будь ласка введіть розмір розділу у Mb:</translation>
         </message>
         <message>
             <source>no split file found in /usr/bin</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">не знайдено розділений файл у /usr/bin</translation>
         </message>
         <message>
             <source>DVD-Movie </source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">DVD-Movie </translation>
         </message>
         <message>
             <source>select an image to unmount from the virtual-drives display</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Оберіть образ, для відмонтування від віртуальних дисків</translation>
         </message>
         <message>
             <source>Open Compressed Image</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Відкрити стиснутий образ</translation>
         </message>
         <message>
             <source>Image Files (*.7z)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Файли образів (*.7z)</translation>
         </message>
         <message>
             <source>AcetoneISO2::Select Folder where the uncompressed Image will be saved</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Оберіть теку куди буде збережено розпакований образ</translation>
         </message>
         <message>
             <source>no 7z found in /usr/bin, please install p7zip-full package</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>7z не знайдено у /usr/bin, будь ласка встановіть пакунок p7zip-full</translation>
         </message>
         <message>
             <source>to donate go here: http://www.acetoneiso.netsons.org/viewpage.php?page_id=10</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">для пожертв йти сюди: http://www.acetoneiso.netsons.org/viewpage.php?page_id=10</translation>
         </message>
         <message>
             <source>for the manual go here: http://www.acetoneiso.netsons.org/viewpage.php?page_id=4</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">керівництво тут: http://www.acetoneiso.netsons.org/viewpage.php?page_id=4</translation>
         </message>
         <message>
             <source>Manual Umount</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Ручне демонтування</translation>
         </message>
         <message>
             <source>Click to save the dvd cover</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Натисніть щоб зберегти обкладинку DVD</translation>
         </message>
         <message>
             <source>File</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Файл</translation>
         </message>
         <message>
             <source>Utilities</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Утиліти</translation>
         </message>
         <message>
             <source>Split Image</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Розділити образ</translation>
         </message>
         <message>
             <source>Encrypt Image</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Зашифрувати образ</translation>
         </message>
         <message>
             <source>Mount in a specified folder</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Змонтувати у вказану теку</translation>
         </message>
         <message>
             <source>Compress Image</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Стиснути образ</translation>
         </message>
         <message>
             <source>Conversion</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Перетворення</translation>
         </message>
         <message>
             <source>MS-DOS Boot</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Завантажувальний диск MS-DOS</translation>
         </message>
         <message>
             <source>Convert Image to ISO</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Перетворити образ в ISO</translation>
         </message>
         <message>
             <source>Generate ISO from CD/DVD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Створити ISO з CD/DVD</translation>
         </message>
         <message>
             <source>Generate ISO from folder</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Створити ISO з теки</translation>
         </message>
         <message>
             <source>Rip a PSX1 game for epsxe/psx emulators</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Ріппінг гри PSX1 для емуляторів epsxe/psx</translation>
         </message>
         <message>
             <source>Split</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Розділити</translation>
         </message>
         <message>
             <source>Merge Split Image</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Об’єднати розділений образ</translation>
         </message>
         <message>
             <source>Encrypt</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Зашифрувати</translation>
         </message>
         <message>
             <source>Decrypt</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Розшифрувати</translation>
         </message>
         <message>
             <source>Mount</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Монтувати</translation>
         </message>
         <message>
             <source>Unmount</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Демонтувати</translation>
         </message>
         <message>
             <source>Extract Image Content to a folder</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Розпакувати вміст образу у теку</translation>
         </message>
         <message>
             <source>Compress</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Стиснути</translation>
         </message>
         <message>
             <source>Uncompress</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Розпакувати</translation>
         </message>
         <message>
             <source>Generate Cue for BIN/IMG images</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Створити Cue з BIN/IMG образів</translation>
         </message>
         <message>
             <source>Options</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Параметри</translation>
         </message>
         <message>
             <source>Image Files (*.iso *.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d *.dmg)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Файли образів (*.iso *.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d *.dmg)</translation>
         </message>
         <message>
             <source>Image Files (*.dmg)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Файли образів (*.dmg)</translation>
         </message>
         <message>
             <source>AcetoneISO2::Save DVD Cover</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2::Зберегти обкладинку DVD</translation>
         </message>
         <message>
             <source>Images (*.jpg)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Образи (*.jpg)</translation>
         </message>
         <message>
             <source>Boot</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Завантажувальний</translation>
         </message>
         <message>
             <source>Please note this utility will generate a BIN image which could not be mounted or read in any way . 
 However You can burn it later with cdrdao command from terminal.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Зверніть увагу, що ця утиліта створить образ BIN, який неможна змонтувати або прочитати.
+Але його можна буде потім записати на диск командою cdrdao у терміналі.</translation>
         </message>
         <message>
             <source>NOTE: If you want to mount an image in a root folder like /media/cdrom, please launch AcetoneISO2 as root user. </source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">ПРИМІТКА: Якщо ви бажаєте під’єднати образ до кореневої теки, наприклад у /media/cdrom, будь-ласка, запустіть програму AcetoneISO2 від імені адміністратора. </translation>
         </message>
         <message>
             <source>Error, could not mount image.
 Solution:
 http://acetoneiso2.svn.sourceforge.net/viewvc/*checkout*/acetoneiso2/src/manual/manual.html</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Помилка, не вдалося змонтувати образ.
+Рішення:
+http://acetoneiso2.svn.sourceforge.net/viewvc/*checkout*/acetoneiso2/src/manual/manual.html</translation>
         </message>
         <message>
             <source>Do you want to download Poweriso?
 If you click yes you accept PowerISO's Freeware Licence.
 Remember: if you are running a 64-bit OS, you need libc6-i386 package and maybe others installed.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Ви справді бажаєте завантажити Poweriso?
+Якщо ви клацнете Так, ви погоджуєтеся з умовами ліцензії вільного ПЗ PowerISO.
+Пам’ятайте: Якщо ви використовуєте 64-розрядну операційну систему, вам необхідно встановити пакунок libc6-i386 й можливо додаткові компоненти.</translation>
         </message>
         <message>
             <source>Please Unmount the movie first</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Перш розмонтуйте диск з фільмом</translation>
         </message>
         <message>
             <source>Choose a method to play the movie.
 Method 1 generally works, if it doesn't try Method 2.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Оберіть спосіб відтворення фільму.
+Як правило працює спосіб №1 , якщо він не працює, спробуйте спосіб №2.</translation>
         </message>
         <message>
             <source>Method 1</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Спосіб 1</translation>
         </message>
         <message>
             <source>Method 2</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Спосіб 2</translation>
         </message>
         <message>
             <source>
 This is error is mostly because the image you are trying to convert is already ISO-9660.
 To check, open a terminal and type: file nameimage.xxx
 If it is already ISO-9660, there is no need to convert it. Simply Extract it or Mount with AcetoneISO2.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">
+Причина цієї помилки найчастіше у тому, що перетворюваний образ вже у форматі ISO-9660.
+Щоб перевірити це, відкрийте термінал та наберіть: file і’мя_образу.xxx
+Якщо це вже ISO-9660, перетворювати його не потрібно. Просто витягніть та змонтуйте його у AcetoneISO2.</translation>
         </message>
         <message>
             <source>Mount UDF ISO</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Монтувати UDF ISO</translation>
         </message>
         <message>
             <source>UDF ISO are particular images that hold files bigger than 2GB.
 This utility will load the udf module and mount the ISO.
 Please note that administrator password is required.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">UDF ISO — особливі образи, які можуть містити файли розміром більше 2 ГБ.
+Ця утиліта завантажить модуль udf й змонтує ISO.
+Зверніть увагу, що потрібен пароль адміністратора.</translation>
         </message>
         <message>
             <source>Video!</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Відео!</translation>
         </message>
         <message>
             <source>Convert FLV 2 AVI</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Конвертувати FLV у AVI</translation>
         </message>
         <message>
             <source>Please be sure the DVD disc is inserted in device and then press OK.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Будь ласка переконайтеся, що диск DVD вставлено у пристрій й потім натисніть кнопку Гаразд.</translation>
         </message>
         <message>
             <source>Encoding Pass 1 has successfully finished.
 Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
-            <translation>Kódování Pass 1 dokončeno.
-Pass 2 bude následně dokončeno. Vybete datový tok videa a poté kam uložit video.</translation>
+            <translation>Перший прохід кодування успішно завершено.
+Зараз буде виконано другий прохід. Оберіть бітрейт та шлях збереження відео.</translation>
         </message>
         <message>
             <source>AcetoneISO2::Bitrate</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2::Якість</translation>
         </message>
         <message>
             <source>Please insert Bitrate. Higher bitrate means more quality but will generate a bigger file.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Введіть значення бітрейту. Високий бітрейт означає кращу якість, але більший за розміром файл.</translation>
         </message>
         <message>
             <source>AcetoneISO2::Save Video file</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2::Зберегти відеофайл</translation>
         </message>
         <message>
             <source>Video (*.avi)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Відео (*.avi)</translation>
         </message>
         <message>
             <source>Select Video</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Оберіть відео</translation>
         </message>
         <message>
             <source>AcetoneISO2::Fixed Quant</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Please insert the Fixed Quant number.
 Lowering the number will result in a higher quality video.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Введіть фіксоване число квантування.
+Більш низьке значення збільшить якість відео.</translation>
         </message>
         <message>
             <source>Video Files (*.avi *.mpg *.mpeg *.mov *.wmv *.flv *.asf )</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Відеофайли (*.avi *.mpg *.mpeg *.mov *.wmv *.flv *.asf )</translation>
         </message>
         <message>
             <source>Convert generic video 2 Xvid AVI</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Перетворити стандартне відео у Xvid AVI</translation>
         </message>
         <message>
             <source>Rip DVD 2 Xvid AVI</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Ріппінг DVD у XviD AVI</translation>
         </message>
         <message>
             <source>Select FLV Video</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Оберіть відео FLV</translation>
         </message>
         <message>
             <source>Video Files (*.flv )</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Відеофайли (*.flv)</translation>
         </message>
         <message>
             <source>An error has occured.
 Please try converting the FLV video with Convert generic video to Xvid AVI feature</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Трапилася помилка.
+Будь ласка спробуйте перетворити FLV відео за допомогою &quot;перетворити стандартне відео у Xvid AVI&quot;</translation>
         </message>
         <message>
             <source>YouTube Download Video</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Стягнути відео YouTube</translation>
         </message>
         <message>
             <source>AcetoneISO2::YouTube</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2::YouTube</translation>
         </message>
         <message>
             <source>Insert YouTube's URL:
 Note: YouTube's server is often very slow, big files can require a lot of time to download!</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Вставте URL-адресу YouTube:
+Примітка: сервер YouTube часто працює дуже повільно, завантаження великих файлів може зажадати багато часу!</translation>
         </message>
         <message>
             <source>Video (*.flv)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Відео (*.flv)</translation>
         </message>
         <message>
             <source>An error occurred while unmounting.
 The image has been unmounted but you must close and reopen AcetoneISO2 to mount a new image.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Виникла помилка при демонтуванні.
+Образ демонтовано, але для монтування нового образу потрібно буде перезапустити AcetoneISO2.</translation>
         </message>
         <message>
             <source>&amp;File</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>&amp;Файл</translation>
         </message>
         <message>
             <source>&amp;Utilities</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>&amp;Інструменти</translation>
         </message>
         <message>
             <source>&amp;Help</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>&amp;Довідка</translation>
         </message>
         <message>
             <source>Generate ISO from CD/DVD and it is:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Створити образ ISO з CD/DVD, та виконати:</translation>
         </message>
         <message>
             <source>Play DVD image</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Відтворити DVD-образ</translation>
         </message>
         <message>
             <source>&amp;Exit</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">&amp;Вийти</translation>
         </message>
         <message>
             <source>O&amp;ptions</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>&amp;Параметри</translation>
         </message>
         <message>
             <source>&amp;Open</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>&amp;Відкрити</translation>
         </message>
         <message>
             <source>Play</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Відтворити</translation>
         </message>
         <message>
             <source>Umount</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Демонтувати</translation>
         </message>
         <message>
             <source>Donate</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Пожертвувати</translation>
         </message>
         <message>
             <source>Anonymous Login</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Анонімний доступ</translation>
         </message>
         <message>
             <source>User Account Login</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Вхід користувача у систему за допомогою облікового запису</translation>
         </message>
         <message>
             <source>Burn CUE</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Запис CUE</translation>
         </message>
         <message>
             <source>CD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>CD</translation>
         </message>
         <message>
             <source>DVD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>DVD</translation>
         </message>
         <message>
             <source>to CD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>на CD</translation>
         </message>
         <message>
             <source>to DVD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>на DVD</translation>
         </message>
         <message>
             <source>Burn TOC</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Запис TOC</translation>
         </message>
         <message>
             <source>Copy a normal CD/DVD data</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Копіювання звичайних даних CD/DVD</translation>
         </message>
         <message>
             <source>Copy a CD Audio</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Копіювання CD Audio</translation>
         </message>
         <message>
             <source>Copy a protected PC Game CD/DVD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Копіювання CD/DVD захищеної PC гри</translation>
         </message>
         <message>
             <source>a standard data CD/DVD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>стандартні дані CD/DVD</translation>
         </message>
         <message>
             <source>a CD Audio</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Аудіо CD</translation>
         </message>
         <message>
             <source>a Playstation 1 Game</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>гра Playstation 1</translation>
         </message>
         <message>
             <source>a protected PC Game CD/DVD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>захищений CD/DVD з грою для PC</translation>
         </message>
         <message>
             <source>a DVD Video</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>DVD-відео</translation>
         </message>
         <message>
             <source>Copy a DVD Video</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Копіювання DVD-відео</translation>
         </message>
         <message>
             <source>Copy a Playstation 1 Game</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Копіювати гру Playstation 1</translation>
         </message>
         <message>
             <source>
 Did you insert correct CD/DVD device?</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>
+Ви вставили правильний носій?</translation>
         </message>
         <message>
             <source>Without Poweriso you won't be able to convert and extract images to ISO or folders!</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Без PowerISO ви не зможете конвертувати та витягувати образи ISO/каталоги!</translation>
         </message>
         <message>
             <source>
 Please see the log file in   </source>
-            <translation type="unfinished">
-            </translation>
+            <translation>
+Дивіться файл журналу у   </translation>
         </message>
         <message>
             <source>
 If the log file says:&quot;No conversion is needed.&quot; then just rename the image to *.iso to mount, extract or burn it .</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">
+Якщо файл журналу повідомляє: &quot;Перетворення не потрібне.&quot;, тоді просто змініть назву образу на *.iso, щоб змотувати, витягти або записати його.</translation>
         </message>
         <message>
             <source>You are about to delete </source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Ви збираєтеся вилучити </translation>
         </message>
         <message>
             <source>
 Are You sure?</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>
+Ви впевнені?</translation>
         </message>
         <message>
             <source>Yes</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Так</translation>
         </message>
         <message>
             <source>No way!</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Ні в якому разі!</translation>
         </message>
         <message>
             <source>no genisoimage found in /usr/bin</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>не знайдено genisoimage у /usr/bin</translation>
         </message>
         <message>
             <source>The image </source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Образ </translation>
         </message>
         <message>
             <source> can't be mounted. You must convert it to ISO or extract content to a folder.
 Please choose what to do:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation> не може бути змонтовано. Ви повинні перетворити його у ISO або витягти вміст у теку. Будь ласка, оберіть дію:</translation>
         </message>
         <message>
             <source> Convert to ISO </source>
-            <translation type="unfinished">
-            </translation>
+            <translation> Перетворити у ISO </translation>
         </message>
         <message>
             <source> Extract image to a folder </source>
-            <translation type="unfinished">
-            </translation>
+            <translation> Витягти образ у каталог </translation>
         </message>
         <message>
             <source>Please insert the Byte Size.
 Leaving default is the best solution!</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Будь ласка, введіть розмір у байтах.
+Залишити типове значення-краще рішення!</translation>
         </message>
         <message>
             <source>Please insert your YouTube's username</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Будь ласка, введіть ваше ім’я користувача YouTube</translation>
         </message>
         <message>
             <source>your username</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>ім’я користувача</translation>
         </message>
         <message>
             <source>Please insert your YouTube's password</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Будь ласка, введіть свій пароль YouTube</translation>
         </message>
         <message>
             <source>Select a format type:
 Fast method is recommended.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Оберіть тип форматування:
+Рекомендується швидкий спосіб.</translation>
         </message>
         <message>
             <source>Fast</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Швидко</translation>
         </message>
         <message>
             <source>Complete</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Повністю</translation>
         </message>
         <message>
             <source>No</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Ні</translation>
         </message>
         <message>
             <source>Please insert the erasing speed:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Будь ласка, введіть швидкість стирання:</translation>
         </message>
         <message>
             <source>Unable to unmount the CD/DVD device.
 Be sure there is no process that is locking the device.
 Please click on Cancel button in the next dialog.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Не вдається демонтувати пристрій CD/DVD.
+Переконайтеся, що не існує процесу, що блокує пристрій.
+Натисніть на кнопку Скасувати у наступному діалоговому вікні.</translation>
         </message>
         <message>
             <source>This utility will not do a 1:1 copy of your game! It will simply skip copyprotection errors.
 You will need a no-cd fix cd/dvd to make the game work also known as crack.
 Note: if the game is very old and uses a mixed data/audio file system, this utility won't work. Sorry :(</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Ця утиліта не зможе зробити повну копію вашої гри! Вона просто пропустить помилки захисту від копіювання. Для запуску гри вам знадобиться виправлення &quot;no-cd&quot;, також відоме як &quot;crack&quot;. Примітка: якщо гра дуже стара та використовує змішану файлову систему (дані/аудіо), ця утиліта не буде працювати. Нажаль :(</translation>
         </message>
         <message>
             <source>Please specify your CD/DVD mount point. If you aren't sure just leave default.
 Typical mount points are:
 /media/cdrom or /media/cdrom0 or /media/cdrom1 and follow this symbolism.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Вкажіть точку монтування пристрою CD/DVD. Якщо ви не впевнені, залиште типове значення.
+За звичай, точки монтування мають вигляд:
+/media/cdrom або /media/cdrom0 або /media/cdrom1, або подібний</translation>
         </message>
         <message>
             <source>AcetoneISO</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO</translation>
         </message>
         <message>
             <source>Real time updates from the net</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Оновлення у реальному часі з інтеренету</translation>
         </message>
         <message>
             <source>http://www.acetoneteam.org/clients.html</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>http://www.acetoneteam.org/clients.html</translation>
         </message>
         <message>
             <source>Double click an image to open in file manager</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Виконайте подвійне клацання на образі, щоб відкрити його у файловому менеджері</translation>
         </message>
         <message>
             <source>Click to mount an image</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Натисніть, щоб змонтувати образ</translation>
         </message>
         <message>
             <source>Click a mounted image on the display to unmount it</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Натисніть на змонтований образ, щоб демонтувати його</translation>
         </message>
         <message>
             <source>&amp;Image Conversion</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>&amp;Перетворення образів</translation>
         </message>
         <message>
             <source>&amp;Video</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>&amp;Відео</translation>
         </message>
         <message>
             <source>&amp;Audio</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>&amp;Аудіо</translation>
         </message>
         <message>
             <source>Archive Manager</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Менеджер архівів</translation>
         </message>
         <message>
             <source>Split Image in Volumes</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Розбити образ на томи</translation>
         </message>
         <message>
             <source>search:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>пошук:</translation>
         </message>
         <message>
             <source>type a letter/s to filter the search</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>вводьте літери для фільтрації пошуку</translation>
         </message>
         <message>
             <source>Double click to mount. Right click for context menu</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Двічі клацніть для монтування. Клацніть правою кнопкою миші для контекстного меню</translation>
         </message>
         <message>
             <source>select an image on display to delete</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>оберіть образ для вилучення</translation>
         </message>
         <message>
             <source>Click to update  database's display</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Натисніть для оновлення показу бази даних</translation>
         </message>
         <message>
             <source>PornoTube Download Video</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Скачати відео PornoTube</translation>
         </message>
         <message>
             <source>MetaCafe Download Video</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Скачати відео MetaCafe</translation>
         </message>
         <message>
             <source>Rip CD Audio 2 MP3</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Копіювання аудіо CD у MP3</translation>
         </message>
         <message>
             <source>Convert WMA 2 MP3</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Перетворити WMA у MP3</translation>
         </message>
         <message>
             <source>Convert WAV 2 MP3</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Перетворити WAV у MP3</translation>
         </message>
         <message>
             <source>Extract</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Витягти</translation>
         </message>
         <message>
             <source>Extract a RAR password protected</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Розпакувати захищений паролем архів RAR</translation>
         </message>
         <message>
             <source>ISO 2 CSO</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>ISO 2 CSO</translation>
         </message>
         <message>
             <source>CSO 2 ISO</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>CSO 2 ISO</translation>
         </message>
         <message>
             <source>Extract Audio from a Video file</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Витягнення аудіо з відеофайлу</translation>
         </message>
         <message>
             <source>AcetoneISO::Insert cd/dvd device</source>
-            <translation>AcetoneISO::Vložte CD/DVD</translation>
+            <translation>AcetoneISO::Вставити cd/dvd пристрій</translation>
         </message>
         <message>
             <source>AcetoneISO::Save BIN Audio file</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Збереження аудіо файлу BIN</translation>
         </message>
         <message>
             <source>AcetoneISO::Select Image to compress</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Вибір образу для стиснення</translation>
         </message>
         <message>
             <source>Image Files (*.iso *.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d *.gpg)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Файли образів (*.iso *.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d *.gpg)</translation>
         </message>
         <message>
             <source>AcetoneISO::Save Compressed Image</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Збереження стиснутого образу</translation>
         </message>
         <message>
             <source>AcetoneISO::Select Folder where the uncompressed Image will be saved</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Оберіть каталог, куди буде збережено розпакований образ</translation>
         </message>
         <message>
             <source>Open RAR password protected</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Відкрити захищений паролем архів RAR</translation>
         </message>
         <message>
             <source>RAR File (*.rar *.rev *.r00)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Архів RAR (*.rar *.rev *.r00)</translation>
         </message>
         <message>
             <source>AcetoneISO::Insert password</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Введіть пароль</translation>
         </message>
         <message>
             <source>Please insert the password of the RAR archive</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Введіть пароль RAR архіву</translation>
         </message>
         <message>
             <source>AcetoneISO::Select Folder where the uncompressed RAR will be extracted</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Оберіть каталог, куди буде збережено розпакований архів</translation>
         </message>
         <message>
             <source>no unrar-nonfree found in /usr/bin. Please install unrar-nonfree package.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>програму unrar-nonfree не знайдено у /usr/bin. Встановіть пакунок unrar-nonfree.</translation>
         </message>
         <message>
             <source>AcetoneISO::Save ISO file</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Збереження ISO файлу</translation>
         </message>
         <message>
             <source>It is highly recommended to use &quot;Extract to folder&quot; feature.
 This is because the converted ISO image is not a true ISO-9660 filesystem and requires to be mounted from terminal. A loaded hfsplus module is also needed.
 Extracting the image contents to a folder is way easier and faster, and if you need you can always convert the folder to ISO in a second moment with AcetoneISO!
 Choose what to do:  </source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Настійно рекомендується використовувати функцію «Витягти у теку».
+Це рекомендовано по причині того, що перетворений ISO-образ має некоректну файлову систему ISO-9660 й потребує монтування з терміналу. Також потрібен завантажений модуль hfsplus.
+Витягнення вмісту образу у теку, набагато простіше та швидше, й якщо вам потрібно ви завжди можете швидко перетворити теку у ISO з AcetoneISO!
+Вибір дія:  </translation>
         </message>
         <message>
             <source> Extract to folder (best solution) </source>
-            <translation type="unfinished">
-            </translation>
+            <translation> Витягти у теку (краще рішення) </translation>
         </message>
         <message>
             <source> Convert to ISO (worst solution) </source>
-            <translation type="unfinished">
-            </translation>
+            <translation> Перетворити у ISO (гірше рішення) </translation>
         </message>
         <message>
             <source>AcetoneISO::Select where to extract image</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Оберіть куди розпакувати образ</translation>
         </message>
         <message>
             <source>Do you want to download Poweriso?
 If you click yes you accept PowerISO's Freeware(proprietary but gratis) License.
 Remember: if you are running a 64-bit OS, you need ia32-libs package installed and maybe others.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Ви бажаєте стягнути Poweriso?
+Натискаючи кнопку &quot;Так&quot; ви приймаєте ліцензію PowerISO (невільну, але безкоштовну).
+Пам’ятайте: Якщо ви використовуєте 64-розрядну ОС, потрібно буде встановити пакунок ia32-libs й, можливо, інших.</translation>
         </message>
         <message>
             <source>to donate go here: http://www.acetoneteam.org/</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>щоб зробити пожертву перейдіть сюди: http://www.acetoneteam.org/</translation>
         </message>
         <message>
             <source>This feature is untested, we can't guarantee it will work.
 Sorry.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Ця функція не тестувалася, ми не гарантуємо її роботу.
+Вибачте.</translation>
         </message>
         <message>
             <source>AcetoneISO::Select Image to encrypt</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Оберіть образ для шифрування</translation>
         </message>
         <message>
             <source>AcetoneISO::Select Image to decrypt</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Оберіть образ для дешифрування</translation>
         </message>
         <message>
             <source>AcetoneISO::Select Folder to be Converted</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Оберіть каталог для перетворення</translation>
         </message>
         <message>
             <source>AcetoneISO::Save ISO</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Зберегти ISO</translation>
         </message>
         <message>
             <source>This tool doesn't do anything special.
@@ -1733,66 +1480,64 @@ FILE  + $image_file + BINARY
 TRACK 01 MODE1/2352
 INDEX 01 00:00:00
 note: it doesn't make sense to use this feature with multisector images.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Ця утиліта не робить нічого особливого.
+Вона лише створює файл, що містить наступні рядки, що відносяться до образу BIN/IMG, який ви обрали:
+FILE + $image_file + BINARY
+TRACK 01 MODE1/2352
+INDEX 01 00:00:00
+Примітка: не має сенсу використовувати цю функцію з мультисекторними образами.</translation>
         </message>
         <message>
             <source>AcetoneISO::Select *bin or *img</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Оберіть *bin або *img</translation>
         </message>
         <message>
             <source>NOTE: If you want to mount an image in a root folder like /media/cdrom, please launch AcetoneISO as root user. </source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Примітка: Якщо ви бажаєте змонтувати образ у кореневій теці як /media/cdrom, запустіть AcetoneISO від ім’я користувача root. </translation>
         </message>
         <message>
             <source>AcetoneISO::Select where to mount image</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Оберіть точку монтування образу</translation>
         </message>
         <message>
             <source>AcetoneISO::Select folder to unmount</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Оберіть теку для демонтування</translation>
         </message>
         <message>
             <source>AcetoneISO::Insert cd/dvd device</source>
-            <translation>AcetoneISO::Vložte CD/DVD</translation>
+            <translation>AcetoneISO::Вставити cd/dvd пристрій</translation>
         </message>
         <message>
             <source>AcetoneISO::Byte Size</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Розмір у байтах</translation>
         </message>
         <message>
             <source>AcetoneISO::Select Image</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Оберіть образ</translation>
         </message>
         <message>
             <source>AcetoneISO::Save Md5 text file</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Зберегти MD5 у текстовий файл</translation>
         </message>
         <message>
             <source>Operation successfully finished!
 Find the file in </source>
-            <translation>Operace zdárně dokončena!
-Soubor naleznete v </translation>
+            <translation>Операцію успішно закінчено!
+Знайти файл у </translation>
         </message>
         <message>
             <source> can't be mounted. You must convert it to ISO or extract content to a folder.
 Please choose what to do:
 note: in the next dialog, you will have to select again the image. Sorry about this.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete"> не вдалося змонтувати. Потрібно перетворити його у ISO або витягти вміст у теку.
+Будь ласка, оберіть потрібну дію:
+Примітка: у наступному діалозі вам потрібно буде знову обрати образ. Вибачте за незручність.</translation>
         </message>
         <message>
             <source>An error occurred while unmounting.
 The image has been unmounted but it is highly recommended to close and reopen AcetoneISO to mount a new image.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>При демонтуванні трапилася помилка.
+Образ було демонтовано, однак настійно рекомендується перезапустити AcetoneISO для монтування нового образу.</translation>
         </message>
         <message>
             <source>Error, could not mount image.
@@ -1800,97 +1545,86 @@ Solution:
 Try converting the image to ISO or extract the content to a folder from the upper menu &quot;Image Conversion.&quot;
 NOTE: it is NOT possible to mount multi-sector images.
 For more information, please visit official website: http://www.acetoneteam.org</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Помилка, не вдається змонтувати образ.
+Рішення: Спробуйте перетворити образ у формат ISO або витягти його вміст у теку з верхнього меню &quot;Перетворення образу&quot;.
+ПРИМІТКА: монтування мультисекторних образів не підтримується.
+Для отримання додаткової інформації, відвідайте наш офіційний сайт: http://www.acetoneteam.org</translation>
         </message>
         <message>
             <source>AcetoneISO::Save BIN file</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Зберегти BIN файл</translation>
         </message>
         <message>
             <source>Image Files (*.iso *.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d *.dmg *.gpg)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Файли образів (*.iso *.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d *.dmg *.gpg)</translation>
         </message>
         <message>
             <source>AcetoneISO::Insert volume name</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Ввести ім’я тому</translation>
         </message>
         <message>
             <source>AcetoneISO::Split number</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Кількість томів</translation>
         </message>
         <message>
             <source>Please insert the volume number in MegaByte:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Введіть розмір тому у мегабайтах:</translation>
         </message>
         <message>
             <source>Select first volume part</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Оберіть першу частину тому</translation>
         </message>
         <message>
             <source>7Z 001 (*.001)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>7Z 001 (*.001)</translation>
         </message>
         <message>
             <source>to be done</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>належить зробити</translation>
         </message>
         <message>
             <source>Video Files (*.avi *.mpg *.mpeg *.mov *.wmv *.flv *.asf *.rm )</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Відео файли (*.avi *.mpg *.mpeg *.mov *.wmv *.flv *.asf *.rm )</translation>
         </message>
         <message>
             <source>AcetoneISO::Save Video file</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Зберегти відеофайл</translation>
         </message>
         <message>
             <source>AcetoneISO::Fixed Quant</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Фіксоване квантування</translation>
         </message>
         <message>
             <source>AcetoneISO::Bitrate</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Бітрейт</translation>
         </message>
         <message>
             <source>AcetoneISO::YouTube</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::YouTube</translation>
         </message>
         <message>
             <source>AcetoneISO::PornoTube</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO::PornoTube</translation>
         </message>
         <message>
             <source>Insert PornoTube's URL:
 Note:
 The URL to insert is not the link in the address bar of the browser, but it is in the bottom of the video where it says &quot;Media URL&quot;.
 The correct URL has this type of format: http://pornotube.com/media.php?m=xyz .</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Вставте URL з PornoTube:
+Примітка:
+Вставити потрібно посилання не з адресного рядка браузеру, а знизу відео, де знаходиться надпис «Media URL».
+Правильна URL має наступний формат: http://pornotube.com/media.php?m=xyz .</translation>
         </message>
         <message>
             <source>AcetoneISO::MetaCafe</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::MetaCafe</translation>
         </message>
         <message>
             <source>Insert MetaCafe's URL:
 </source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Вставте URL MetaCafe:
+</translation>
         </message>
         <message>
             <source>
@@ -1900,116 +1634,109 @@ Typical problems:
 - Video no longer exists.
 - youtube/metacafe/pornotube changed their system, and the program no longer works.
 Please contact sarbalap+freshmeat@gmail.com so he can update his software. AcetoneISO will automatically download any new version.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">
+Типові проблеми:
+- Неправильна URL.
+- З’єднання раптово перервалося по якійсь причині.
+- Відео більше не існує.
+- youtube/metacafe/pornotube змінив свою систему, й програма більше не працює.
+Зв’яжіться з sarbalap+freshmeat@gmail.com, щоб він міг оновити програму. AcetoneISO автоматично завантажить будь-яку нову версію.</translation>
         </message>
         <message>
             <source>We highly recommend to NOT erase a DVD.
 AcetoneISO can simply overwrite existing data so there is no need to erase it.
 Also remember that erasing a lot of times a dvd will damage the media.
 Do You want to continue anyways?</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Ми настійно рекомендуємо не стирати DVD.
+AcetoneISO просто можна перезаписати дані що існують, так що його повна очистка не потрібна.
+Крім того, пам’ятайте, що багаторазове стирання DVD псує носій.
+Ви все одно бажаєте продовжити?</translation>
         </message>
         <message>
             <source>AcetoneISO::Erase Speed</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Швидкість стирання</translation>
         </message>
         <message>
             <source>AcetoneISO::Select WMA Audio File</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Оберіть файл WMA</translation>
         </message>
         <message>
             <source>Audio WMA (*.wma)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Аудіо WMA (*.wma)</translation>
         </message>
         <message>
             <source>AcetoneISO::Save MP3</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Зберегти MP3</translation>
         </message>
         <message>
             <source>Audio MP3 (*.mp3)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Аудіо MP3 (*.mp3)</translation>
         </message>
         <message>
             <source>AcetoneISO::Select where to Save ripped CD-Audio</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Оберіть шлях для збереження витягнутих треків CD-Audio</translation>
         </message>
         <message>
             <source>AcetoneISO::Select Video File</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Оберіть відеофайл</translation>
         </message>
         <message>
             <source>Video (*.avi *.mpg *.mpeg *.wmv *.flv *.mov *.asf *.rm)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Відео (*.avi *.mpg *.mpeg *.wmv *.flv *.mov *.asf *.rm)</translation>
         </message>
         <message>
             <source>AcetoneISO::Save WAV</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Зберегти WAV</translation>
         </message>
         <message>
             <source>Audio WAV (*.wav)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Аудіо WAV (*.wav)</translation>
         </message>
         <message>
             <source>AcetoneISO::Select Wav File</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Оберіть файл WAV</translation>
         </message>
         <message>
             <source>WAV (*.wav)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>WAV (*.wav)</translation>
         </message>
         <message>
             <source>AcetoneISO::Insert cd/dvd mount point</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Точка монтування cd/dvd</translation>
         </message>
         <message>
             <source>delete</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>вилучити</translation>
         </message>
         <message>
             <source>extract</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>витягти</translation>
         </message>
         <message>
             <source>Please note this utility will generate a BIN image which could not be mounted or read in any way.
 However You can burn it later with cdrdao command, generally &quot;cdrdao $namefile.toc&quot; should work.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Зверніть увагу, що ця утиліта створить образ BIN, який неможна змонтувати або прочитати.
+Але його можна потім записати на диск командою cdrdao (за звичай «cdrdao $ім’я_файлу.toc»).</translation>
         </message>
         <message>
             <source>Please specify your CD/DVD device. If you aren't sure just leave default.
 Typical devices are:
 /dev/cdrom or /dev/cdrom0 or /dev/cdrom1 or /dev/dvd and follow this symbolism.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Вкажіть ім’я пристрою CD/DVD. Якщо ви не впевнені, залиште типове значення.
+За звичай, ці імена мають вигляд:
+/media/cdrom або /media/cdrom0 або /media/cdrom1, або подібний.</translation>
         </message>
         <message>
             <source>Note:
 ISO-9660 filesystem does not support multisector images, this means you will loose all sectors above first sector. Generally speaking, the first sector holds data file.
 If it's a video game image in MDF/IMG/CCD format, you will probably loose sectors that hold copyprotection files.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Примітка:
+Файлова система ISO-9660 не підтримує багатосекторні образи, це означає, що ви втратите усі сектори, аж до першого. Як правило, перший сектор містить файл даних.
+Якщо це образ відеогри у форматі MDF/IMG/CCD, то ви, можливо втратите інформацію про захист диску.</translation>
         </message>
         <message>
             <source>Reached maximum allowed drives to mount.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Досягнуто максимальну кількість дисків для монтування.</translation>
         </message>
         <message>
             <source>
@@ -2019,440 +1746,389 @@ Typical problems:
 - Video no longer exists.
 - youtube/metacafe changed their system, and the program no longer works.
 AcetoneISO will automatically update the software when a new release comes out!</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">
+Типові проблеми:
+- Неправильна URL.
+- З’єднання раптом перервалося по якійсь причині.
+- Відео більше не існує.
+- youtube/metacafe змінив свою систему, й програма більше не працює.
+AcetoneISO автоматично оновить програму при виході нового релізу!</translation>
         </message>
         <message>
             <source>Mount Images</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Змонтувати образи</translation>
         </message>
         <message>
             <source>News &amp;&amp; Updates</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Новини &amp;&amp; Оновлення</translation>
         </message>
         <message>
             <source>&amp;Archive Manager</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>&amp;Менеджер архівів</translation>
         </message>
         <message>
             <source>Unmount Image</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Демонтувати образ</translation>
         </message>
         <message>
             <source>Video Files (*.avi *.mpg *.mpeg *.mov *.wmv *.flv *.asf *.rm *.mp4)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Відео файли (*.avi *.mpg *.mpeg *.mov *.wmv *.flv *.asf *.rm *.mp4)</translation>
         </message>
         <message>
             <source>Video (*.mp4)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Відео (*.mp4)</translation>
         </message>
         <message>
             <source>Convert video for PSP™</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Перетворити відео для PSP™</translation>
         </message>
         <message>
             <source>You decided to unmount:
 </source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Ви вирішили демонтувати:
+</translation>
         </message>
         <message>
             <source>
 Are you sure?</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>
+Ви впевнені?</translation>
         </message>
         <message>
             <source>Delete Image</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Вилучити образ</translation>
         </message>
         <message>
             <source>Refresh</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Оновити</translation>
         </message>
         <message>
             <source>Rip CD-Audio to WAV</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Копіювання CD-Audio у WAV</translation>
         </message>
         <message>
             <source>This is the first time you launch AcetoneISO software.
 In the next dialog you can set your default file manager, set database and some other things.
 Happy AcetoneISO usage from the team:)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Це перший запуск програми AcetoneISO.
+У наступному діалоговому вікні ви зможете задати ваш типовий файловий менеджер, встановити базу даних та деякі інші параметри.
+Команда розробників зиче вам щасливого використання AcetoneISO :)</translation>
         </message>
         <message>
             <source>AcetoneISO I love You!</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO, я люблю тебе!</translation>
         </message>
         <message>
             <source> doesn't exist.
 I'll remove it from database display.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation> не існує.
+Вилучення з бази даних.</translation>
         </message>
         <message>
             <source>The History display is already empty!</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Історію вже очищено</translation>
         </message>
         <message>
             <source>You are about to clear the History display.
 This won't delete the images from hard disk.
 Clear History?</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Ви збираєтеся очистити історію.
+Ця дія не вилучить образи з жорсткого диску.
+Очистити історію?</translation>
         </message>
         <message>
             <source>All images that don't exist have been removed from History</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Усі неіснуючі образи було вилучено з історії</translation>
         </message>
         <message>
             <source>History:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Історія:</translation>
         </message>
         <message>
             <source>Remove non-existent images from History</source>
-            <translation>Odstranit neexistující Image z Historie</translation>
+            <translation type="obsolete">Вилучити неіснуючі образи з історії</translation>
         </message>
         <message>
             <source>Clear History Display</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Очистити історію</translation>
         </message>
         <message>
             <source>&amp;Restore</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>&amp;Відновити</translation>
         </message>
         <message>
             <source>&amp;Quit</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>&amp;Вихід</translation>
         </message>
         <message>
             <source>About AcetoneISO</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Про програму AcetoneISO</translation>
         </message>
         <message>
             <source>Mount Image</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Змонтувати образ</translation>
         </message>
         <message>
             <source>Quit</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Вихід</translation>
         </message>
         <message>
             <source>Do the action specified in the combobox</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Виконати дію, вказану у полі зі списком</translation>
         </message>
         <message>
             <source>Database set to:  (flag recursive:ON)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Базу даних встановлено у: (прапорець рекурсії:ON)</translation>
         </message>
         <message>
             <source>Database set to:  (flag recursive:OFF)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Базу даних встановлено у: (прапорець рекурсії:OFF)</translation>
         </message>
         <message>
             <source>Database set to:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Базу даних встановлено у:</translation>
         </message>
         <message>
             <source>All images in History physically exist!</source>
-            <translation>Všechny Image v Historii fyzicky existují!</translation>
+            <translation>Усі образи у історії існують!</translation>
         </message>
         <message>
             <source> doesn't exist.
 I'll remove it from history display.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation> не існує.
+Буде виконано його вилучення з історії.</translation>
         </message>
         <message>
             <source>
 This will remove it from history and physically delete it.</source>
             <translation>
-Toto odstraní z Historie i fyzicky z disku.</translation>
+Ця дія вилучить його фізично й зі списку історії .</translation>
         </message>
         <message>
             <source>background-color: rgb(250, 248, 255);
 selection-background-color: rgb(248, 146, 255);
 selection-color: rgb(82, 1, 93);</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>background-color: rgb(250, 248, 255);
+selection-background-color: rgb(248, 146, 255);
+selection-color: rgb(82, 1, 93);</translation>
         </message>
         <message>
             <source>background-color: rgb(244, 251, 255);
 selection-background-color: rgb(121, 123, 255);
 selection-color: rgb(1, 10, 134);</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>background-color: rgb(244, 251, 255);
+selection-background-color: rgb(121, 123, 255);
+selection-color: rgb(1, 10, 134);</translation>
         </message>
         <message>
             <source>background-color: rgb(244, 251, 255);
 selection-color: rgb(197, 24, 212);</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>background-color: rgb(244, 251, 255);
+selection-color: rgb(197, 24, 212);</translation>
         </message>
         <message>
             <source>background-color: rgb(246, 255, 248);
 selection-color: rgb(19, 89, 0);
 selection-background-color: rgb(147, 255, 151);</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>background-color: rgb(246, 255, 248);
+selection-color: rgb(19, 89, 0);
+selection-background-color: rgb(147, 255, 151);</translation>
         </message>
         <message>
             <source>Even though the image is mounted, in the options you specified to not open a file manager.
 If you want to change this behaviour, please open Options and set file manager there.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Навіть не дивлячись на те, що образ змонтовано, у параметрах ви вимкнули можливість відкриття файлового оглядача.
+Якщо ви бажаєте змінити її, відкрийте параметри й задайте файловий менеджер.</translation>
         </message>
         <message>
             <source>open image in file manager</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>відкрити образ у файловому менеджері</translation>
         </message>
         <message>
             <source>mount </source>
-            <translation type="unfinished">
-            </translation>
+            <translation>монтувати </translation>
         </message>
         <message>
             <source>delete </source>
-            <translation type="unfinished">
-            </translation>
+            <translation>вилучити </translation>
         </message>
         <message>
             <source>extract </source>
-            <translation type="unfinished">
-            </translation>
+            <translation>витягти </translation>
         </message>
         <message>
             <source>open </source>
-            <translation type="unfinished">
-            </translation>
+            <translation>відкрити </translation>
         </message>
         <message>
             <source> in file manager</source>
-            <translation type="unfinished">
-            </translation>
+            <translation> у файловому менеджері</translation>
         </message>
         <message>
             <source>unmount </source>
-            <translation type="unfinished">
-            </translation>
+            <translation>демонтувати </translation>
         </message>
         <message>
             <source>Double click an image to open in file manager.
 Right click for Context Menu.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Двічі клацніть образ, щоб відкрити його у файловому менеджері.
+Клацніть правою кнопкою миші для показу контекстного меню.</translation>
         </message>
         <message>
             <source>Unable to find</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Неможливо знайти</translation>
         </message>
         <message>
             <source>in /usr/bin.
 Please install it and be sure it's linked to /usr/bin folder.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>у /usr/bin.
+Будь ласка, встановіть його та переконайтеся, що є посилання у каталозі /usr/bin.</translation>
         </message>
         <message>
             <source>Process Progress:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Хід процесу:</translation>
         </message>
         <message>
             <source>Hides the Process Display</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Ховає показ виконання</translation>
         </message>
         <message>
             <source>Hide Process display</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Сховати показ виконання</translation>
         </message>
         <message>
             <source>This display shows you the current progress of the process in action</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Це вікно показує хід виконання поточної операції</translation>
         </message>
         <message>
             <source>Make a small donation</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Зробити невелику пожертву</translation>
         </message>
         <message>
             <source>Image Files (*.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d *.cue)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Файли образів (*.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d *.cue)</translation>
         </message>
         <message>
             <source>Image Files (*.iso *.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d *.dmg *.cue)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Файли образів (*.iso *.daa *.bin *.mdf *.ashdisc *.bwi *.b5i *.lcd *.img *.cdi *.cif *.p01 *.pdi *.nrg *.ncd *.pxi *.gi *.fcd *.vcd *.c2d *.dmg *.cue)</translation>
         </message>
         <message>
             <source>background-color: rgb(255, 255, 238);
 selection-background-color: rgb(85, 0, 255);</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>background-color: rgb(255, 255, 238);
+selection-background-color: rgb(85, 0, 255);</translation>
         </message>
         <message>
             <source>Choose if you want the audio to be in mp3 format or if
 it should be the same of the dvd (for example dolby 5.1)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Оберіть, чи бажаєте ви перетворити аудіо у формат
+MP3, або залишити його таким самим, як на DVD (наприклад, Dolby 5.1)</translation>
         </message>
         <message>
             <source>Mp3</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Mp3</translation>
         </message>
         <message>
             <source>Original Audio</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Оригінал аудіо</translation>
         </message>
         <message>
             <source>Burn CD/DVD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Записати CD/DVD</translation>
         </message>
         <message>
             <source>Updates</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Оновлення</translation>
         </message>
         <message>
             <source>Unable to find wodim in /usr/bin.
 Please install wodim package.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Не вдається знайти wodim у /usr/bin.
+Будь ласка, встановіть пакунок wodim.</translation>
         </message>
         <message>
             <source>Erase CD-RW</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Стерти CD-RW</translation>
         </message>
         <message>
             <source>Erase DVD±RW</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Стерти DVD±RW</translation>
         </message>
         <message>
             <source>Unable to find dvd+rw-format in /usr/bin.
 Please install dvd+rw-tools package.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Не вдається знайти dvd+rw-format у/usr/bin.
+Будь ласка, встановіть пакунок dvd+rw-tools.</translation>
         </message>
         <message>
             <source>Burn ISO image to CD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Записати образ ISO на CD</translation>
         </message>
         <message>
             <source>Burn ISO image to DVD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Записати образ ISO на DVD</translation>
         </message>
         <message>
             <source>Create CD Data</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Створити компакт-диск з даними</translation>
         </message>
         <message>
             <source>Create DVD Data</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Створити DVD-диск з даними</translation>
         </message>
         <message>
             <source>Video (*.avi *.mpg *.mpeg *.wmv *.flv *.mov *.asf *.rm *.mp4)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Відео (*.avi *.mpg *.mpeg *.wmv *.flv *.mov *.asf *.rm *.mp4)</translation>
         </message>
         <message>
             <source>Calculate Md5-Sum</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Вичислити MD5-суму</translation>
         </message>
         <message>
             <source>Calculate Sha-Sum</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Вичислити SHA-суму</translation>
         </message>
         <message>
             <source>Sha1</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Sha1</translation>
         </message>
         <message>
             <source>Sha256</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Sha256</translation>
         </message>
         <message>
             <source>Image Files (*.iso *.bin *.mdf *.nrg *.img)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Файли образів (*.iso *.bin *.mdf *.nrg *.img)</translation>
         </message>
         <message>
             <source>Sha384</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Sha384</translation>
         </message>
         <message>
             <source>Erase CD-RW or DVD±RW :</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Стерти CD-RW або DVD±RW:</translation>
         </message>
         <message>
             <source>Burn ISO Image to CD-R/RW or DVD±R/RW :</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Записати образ ISO на CD-R/RW або DVD±R/RW:</translation>
         </message>
         <message>
             <source>Select where to Save the Youtube Video</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Оберіть шлях для збереження відео Youtube</translation>
         </message>
         <message>
             <source>Burn ISO image to CD-R/RW</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Записати образ ISO на CD-R/RW</translation>
         </message>
         <message>
             <source>Burn ISO image to DVD±R/RW</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Записати ISO образ на DVD±R/RW</translation>
         </message>
         <message>
             <source>Unable to find growisofs in /usr/bin.
 Please install growisofs package.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Не вдається знайти growisofs у /usr/bin.
+Будь ласка, встановіть пакунок growisofs.</translation>
         </message>
         <message>
             <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
@@ -2460,47 +2136,156 @@ Please install growisofs package.</source>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'DejaVu Sans';&quot;&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'DejaVu Sans';&quot;&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
         </message>
         <message>
             <source>This Image appears to have an UDF filesystem.
 To correctly mount this image, open a terminal as root user and type:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Судячи з усього, цей образ має файлову систему UDF.
+Для коректного монтування образу, відкрийте термінал та виконайте під root:</translation>
         </message>
         <message>
             <source>Unable to download youtube-dl.
 Please try again and be sure your internet connection is alive.
 If the problem persists please contact us at acetoneiso@gmail.com .</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Не вдається завантажити youtube-dl.
+Будь ласка, спробуйте ще раз та переконайтеся у тому, що є з’єднання з Інтернет.
+Якщо проблема залишається, звертайтеся на acetoneiso@gmail.com.</translation>
         </message>
         <message>
             <source>Delete</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Вилучити</translation>
         </message>
         <message>
             <source>Burn Image to CD-R/RW</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Записати образ на CD-R/RW</translation>
         </message>
         <message>
             <source>Burn Image ISO/CUE/TOC to CD-R/RW or DVD±R/RW :</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Записати образ ISO/CUE/TOC на CD-R/RW або DVD±R/RW :</translation>
         </message>
         <message>
             <source>Please note this utility will generate a TOC/BIN image which could not be mounted or read in any way.
 However You can burn it later with AcetoneISO burning tools!</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Зверніть увагу, що цей інструмент створює образ TOC/BIN, який не може бути змонтовано або прочитано ніяким чином.</translation>
         </message>
         <message>
             <source>Burn ISO/TOC/CUE to CD-R/RW</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Записати ISO/TOC/CUE на CD-R/RW</translation>
+        </message>
+        <message>
+            <source>Clears History</source>
+            <translation>Очищує історію</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Очистити</translation>
+        </message>
+        <message>
+            <source>Removes all non-existent images from History</source>
+            <translation>Вилучає усі неіснуючі образи з історії</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Вилучити</translation>
+        </message>
+        <message>
+            <source>Torrents</source>
+            <translation>Торенти</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Відкрити...</translation>
+        </message>
+        <message>
+            <source>Progress</source>
+            <translation>Прогрес</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>Розмір</translation>
+        </message>
+        <message>
+            <source>Speed</source>
+            <translation>Швидкість</translation>
+        </message>
+        <message>
+            <source>ETA</source>
+            <translation>ETA</translation>
+        </message>
+        <message>
+            <source>Seeds</source>
+            <translation>Сіди</translation>
+        </message>
+        <message>
+            <source>Leechers</source>
+            <translation>Лічери</translation>
+        </message>
+        <message>
+            <source>Open URL</source>
+            <translation>Відкрити посилання URL</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Призупинити</translation>
+        </message>
+        <message>
+            <source>Unable to find /usr/bin/aria2c file.
+Please install aria2 package.</source>
+            <translation>Не вдалося знайти файл /usr/bin/aria2c.
+Встіновіть пакунок aria2.</translation>
+        </message>
+        <message>
+            <source>AcetoneISO::Insert Torrent URL</source>
+            <translation>AcetoneISO::Вставте адресне посилання торенту</translation>
+        </message>
+        <message>
+            <source>Insert Torrent URL:</source>
+            <translation>Вставити торент-посилання:</translation>
+        </message>
+        <message>
+            <source>Open Torrent</source>
+            <translation>Відкрити торент</translation>
+        </message>
+        <message>
+            <source>Torrent (*.torrent)</source>
+            <translation>Торент (*.torrent)</translation>
+        </message>
+        <message>
+            <source>Error retrieving torrent file name.</source>
+            <translation>Помилка отримання ім’я файлу торенту</translation>
+        </message>
+        <message>
+            <source>Calculating...</source>
+            <translation>Обчислення…</translation>
+        </message>
+        <message>
+            <source> (File Alloc, Please Wait...)</source>
+            <translation> (Файл Alloc, Будь ласка почекайте...)</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Ім’я</translation>
+        </message>
+        <message>
+            <source>AcetoneISO::Error</source>
+            <translation>AcetoneISO::Помилка</translation>
+        </message>
+        <message>
+            <source>Completed</source>
+            <translation>Виконано</translation>
+        </message>
+        <message>
+            <source>Click Mount button to mount an image.</source>
+            <translation>Клацніть кнопку монтування, щоб змонтувати образ.</translation>
+        </message>
+        <message>
+            <source>Click Unmount button to unmount:</source>
+            <translation>Клацніть кнопку демонтування, щоб демонтувати образ:</translation>
         </message>
     </context>
     <context>
@@ -2508,543 +2293,461 @@ However You can burn it later with AcetoneISO burning tools!</source>
         <message>
             <source>No CD/DVD device found.
 If you think this is a bug please report it.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Не знайдено пристрій CD/DVD.
+Якщо ви вважаєте, що це є помилкою, повідомте нам про це.</translation>
         </message>
         <message>
             <source>No CD/DVD device found</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Не знайдено пристрій CD/DVD</translation>
         </message>
         <message>
             <source>No CD/DVD device found capable of writing to CD-RW discs.
 If you think this is a bug please report it.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Не знайдено пристрій CD/DVD, здатний записувати на диски CD-RW.
+Якщо ви вважаєте, що це помилка, повідомте нам про це.</translation>
         </message>
         <message>
             <source>The CD-RW is getting blanked...</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Виконується стирання CD-RW...</translation>
         </message>
         <message>
             <source>Insert a CD-RW disc.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Вставте диск CD-RW.</translation>
         </message>
         <message>
             <source>The disc isn't a CD-RW. Please insert a CD-RW disc.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Це не CD-RW. Будь ласка, вставте диск CD-RW.</translation>
         </message>
         <message>
             <source>CD-RW successfully found in device.</source>
-            <translation type="obsolete">CD-RW nalezeno v jednotce.</translation>
+            <translation type="obsolete">CD-RW успішно виявлено у пристрої.</translation>
         </message>
         <message>
             <source>You decided to blank the CD-RW.
 Are you sure?</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Ви збираєтеся стерти CD-RW.
+Ви впевнені?</translation>
         </message>
         <message>
             <source>Process Successfully Finished!</source>
-            <translation>Proces zdárně dokončen!</translation>
+            <translation>Процес вдало закінчено!</translation>
         </message>
         <message>
             <source>Burn ISO to CD-R/RW</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Записати ISO на CD-R/RW</translation>
         </message>
         <message>
             <source>Device:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Пристрій:</translation>
         </message>
         <message>
             <source>This combobox shows all the cdrom CD-RW capable devices found in your system</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Список що розгортається показує усі визначені у системі CD-ROM CD-RW сумісні пристрої</translation>
         </message>
         <message>
             <source>Speed:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Швидкість:</translation>
         </message>
         <message>
             <source>Select ISO to burn to CD-R/RW :</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Оберіть ISO для запису на CD-R/RW :</translation>
         </message>
         <message>
             <source>Start blanking your disc</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Старт стирання диску</translation>
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Старт</translation>
         </message>
         <message>
             <source>This will eject your disc when the blank process ends</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Диск буде витягнуто, після закінчення процесу стирання диску</translation>
         </message>
         <message>
             <source>Eject the disk after doing the work</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Витягнути диск після закінчення</translation>
         </message>
         <message>
             <source>Play sound notice at end</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Відтворювати звуковий сигнал після закінчення</translation>
         </message>
         <message>
             <source>Progress:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Прогрес:</translation>
         </message>
         <message>
             <source>This display shows the progress of the blanking process</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Показує хід виконання процесу стирання</translation>
         </message>
         <message>
             <source>No CD/DVD device found capable of writing to CD-R/RW discs.
 If you think this is a bug please report it.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Не знайдено пристроїв CD/DVD, здатних записувати на CD-R/RW.
+Якщо ви вважаєте, що це є помилкою повідомте про це.</translation>
         </message>
         <message>
             <source>AcetoneISO is burning your ISO to the</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO записує ваш ISO на</translation>
         </message>
         <message>
             <source>Insert a CD-R/RW disc.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Вставте диск CD-R/RW.</translation>
         </message>
         <message>
             <source>The disc isn't a CD-R/RW. Please insert a CD-R/RW disc.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Диск не є CD-R/RW. Вставте диск CD-R/RW.</translation>
         </message>
         <message>
             <source>You inserted a CD-RW disc, however your CD/DVD device is uncapable of writing to CD-RW discs.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Ви вставили диск CD-RW, однак ваш пристрій CD/DVD не здатний записувати на CD-RW диски.</translation>
         </message>
         <message>
             <source>The CD-R isn't empty. Please insert an empty CD-R/RW disc.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>CD-R не порожній. Вставте порожній диск CD-R/RW.</translation>
         </message>
         <message>
             <source>The CD-RW isn't empty.
 Please insert an empty CD-R/RW disc or blank the CD-RW with the appropriate AcetoneISO's blanking tool.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>CD-RW не є порожнім.
+Вставте порожній диск CD-R/RW або зітріть CD-RW за допомогою відповідного інструменту AcetoneISO.</translation>
         </message>
         <message>
             <source>successfully found in device.</source>
-            <translation>nalezeno v jednotce.</translation>
+            <translation>успішно виявлено у пристрої.</translation>
         </message>
         <message>
             <source>You decided to burn the</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Ви збираєтеся записати</translation>
         </message>
         <message>
             <source>
 Are you sure?</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>
+Ви впевнені?</translation>
         </message>
         <message>
             <source>Choose writing speed. When putting high values, be sure to have a good optical medium quality.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Оберіть швидкість запису. При встановленні високих значень, переконайтеся, що оптичний накопичувач має потрібні характеристики.</translation>
         </message>
         <message>
             <source>Click here to browse and choose what image to burn to your optical medium</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Клацніть тут, щоб обрати образ для запису на оптичний носій</translation>
         </message>
         <message>
             <source>Start burning your image.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Старт запису образу</translation>
         </message>
         <message>
             <source>Does a burning simulation. This means it will not do a real burn and write data on your CD-R/RW disc.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Виконує емуляцію процесу запису. Це значить, що реальний запис на диск CD-R/RW виконуватися не буде.</translation>
         </message>
         <message>
             <source>Simulation</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Емуляція</translation>
         </message>
         <message>
             <source>Select Image to Burn</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Оберіть образ для запису</translation>
         </message>
         <message>
             <source>Image Files (*.iso *.bin *.img)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Файли образів (*.iso *.bin *.img)</translation>
         </message>
         <message>
             <source>The Image you selected does not exist.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Обраного вами образу не існує.</translation>
         </message>
         <message>
             <source> seconds</source>
-            <translation type="unfinished">
-            </translation>
+            <translation> секунд</translation>
         </message>
         <message>
             <source> minutes</source>
-            <translation type="unfinished">
-            </translation>
+            <translation> хвилин</translation>
         </message>
         <message>
             <source>Estimated time to burn </source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Очікуваний час запису </translation>
         </message>
         <message>
             <source>Select ISO/CUE/TOC image to burn to CD-R/RW :</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Оберіть образ ISO/CUE/TOC для запису на CD-R/RW:</translation>
         </message>
         <message>
             <source>This display shows the progress of the burning process.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Показ прогресу виконання запису.</translation>
         </message>
         <message>
             <source>AcetoneISO is burning your image to the</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO записує ваш образ на</translation>
         </message>
         <message>
             <source>You decided to burn the image on the</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Ви збираєтеся записати образ на</translation>
         </message>
         <message>
             <source>Burn Image to CD-R/RW</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Записати образ на CD-R/RW</translation>
         </message>
         <message>
             <source>The Image you selected is too big to fit into a CD-R/RW.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Обраний образ завеликий, щоб поміститися на CD-R/RW.</translation>
         </message>
         <message>
             <source>Image Files ISO/CUE/TOC (*.iso *.cue *.toc)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Файли образів ISO/CUE/TOC (*.iso *.cue *.toc)</translation>
         </message>
         <message>
             <source>The Image you selected is unsupported from AcetoneISO.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Обраний вами образ не підтримується у AcetoneISO.</translation>
         </message>
         <message>
             <source>The Image you selected does not exist.
 If trying to burn a CUE/TOC image, be sure the image file is in the exact folder where the CUE/TOC file is.
 Be also sure they have same name except the CUE/TOC file ending with .toc extension.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Образу, який ви обрали, не існує.
+Якщо ви намагаєтеся записати образ через файл CUE/TOC, переконайтеся, що файл образу знаходиться у тому ж каталозі, що й файл CUE/TOC.
+Також переконайтеся, що імена образу та цього файлу збігаються, за виключенням розширення.</translation>
         </message>
         <message>
             <source>Program cue2toc not found in /usr/bin
 Please install cue2toc package.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Програму cue2toc не знайдено у /usr/bin
+Встановіть пакунок cue2toc.</translation>
         </message>
         <message>
             <source>Unable to generate toc file from the cue file you selected.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Неможливо створити файл змісту TOC з обраного файлу CUE.</translation>
         </message>
     </context>
     <context>
         <name>burniso2dvd</name>
         <message>
             <source>Erase DVD±RW</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Стерти DVD±RW</translation>
         </message>
         <message>
             <source>Selecting this will completely blank your DVD±RW. This is not recommended and may damage your media on if used several times</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Обравши цей варіант, буде виконано повне стирання вашого DVD±RW. Виконувати цю дію не рекомендується, оскільки це може привести до непридатності вашого носія, після декількох раз використання</translation>
         </message>
         <message>
             <source>Blank  the entire disk (not recommended)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Стерти увесь диск (не рекомендується)</translation>
         </message>
         <message>
             <source>Quick Blank</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Швидке стирання</translation>
         </message>
         <message>
             <source>This will eject your disc when the blank process ends</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Диск буде витягнуто, після закінчення процесу стирання диску</translation>
         </message>
         <message>
             <source>Eject the disk after doing the work</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Витягнути диск після закінчення</translation>
         </message>
         <message>
             <source>Progress:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Прогрес:</translation>
         </message>
         <message>
             <source>This display shows the progress of the blanking process</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Показує хід виконання процесу стирання</translation>
         </message>
         <message>
             <source>Play sound notice at end</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Відтворювати звуковий сигнал після закінчення</translation>
         </message>
         <message>
             <source>Device:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Пристрій:</translation>
         </message>
         <message>
             <source>This combobox shows all the DVD±RW capable devices found in your system</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Список що розкривається показує виявлені у системі DVD±RW пристрої</translation>
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Старт</translation>
         </message>
         <message>
             <source>No CD/DVD device found.
 If you think this is a bug please report it.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Не знайдено пристрій CD/DVD.
+Якщо ви вважаєте, що це є помилкою, повідомте нам про це.</translation>
         </message>
         <message>
             <source>No CD/DVD device found</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Не знайдено пристрій CD/DVD</translation>
         </message>
         <message>
             <source>No CD/DVD device found capable of writing to DVD-RW discs.
 If you think this is a bug please report it.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Не знайдено пристрій CD/DVD, здатний записувати на диски DVD-RW.
+Якщо ви вважаєте, це помилкою, відправте звіт про неї.</translation>
         </message>
         <message>
             <source>The</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>is getting blanked...</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">виконується стирання...</translation>
         </message>
         <message>
             <source>Insert a DVD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Вставте DVD</translation>
         </message>
         <message>
             <source>disc.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>диск.</translation>
         </message>
         <message>
             <source>The disc isn't a DVD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Це не DVD</translation>
         </message>
         <message>
             <source>Please insert a DVD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Будь ласка, вставте DVD</translation>
         </message>
         <message>
             <source>You inserted a </source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Ви вставили </translation>
         </message>
         <message>
             <source>You inserted a DVD+RW disc, however your CD/DVD device is uncapable of writing to DVD+RW discs.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Вставлено диск DVD+RW, але ваш пристрій CD/DVD не здатен записувати на диски DVD+RW.</translation>
         </message>
         <message>
             <source>successfully found in device.</source>
-            <translation>nalezeno v jednotce.</translation>
+            <translation>успішно виявлено у пристрої.</translation>
         </message>
         <message>
             <source>You decided to blank the</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Ви збираєтеся стерти</translation>
         </message>
         <message>
             <source>
 Are you sure?</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>
+Ви впевнені?</translation>
         </message>
         <message>
             <source>is already formatted.
 There is no need to format it because you can simply overwrite the media.
 If you really want to blank it, choose Blank the Entire disc in the below window but we highly discourage you from doing so.
 Overwriting the</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">вже відформатовано.
+Немає необхідності форматувати його, оскільки можна просто перезаписати носій.
+Якщо справді потрібно очистити диск, оберіть «Повне стирання» у вікні нижче, але робити це не рекомендується.
+Перезапис</translation>
         </message>
         <message>
             <source>is the simplest and safest thing to do.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">є найпростішим та найнадійнішим способом.</translation>
         </message>
         <message>
             <source>Process Successfully Finished!</source>
-            <translation>Proces zdárně dokončen!</translation>
+            <translation>Процес вдало закінчено!</translation>
         </message>
         <message>
             <source> that is not Empty. Please put an empty DVD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation> який не порожній. Вставте чистий DVD</translation>
         </message>
         <message>
             <source>This combobox shows all the cdrom CD-RW capable devices found in your system</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Список що розгортається показує усі визначені у системі CD-ROM CD-RW сумісні пристрої</translation>
         </message>
         <message>
             <source>Speed:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Швидкість:</translation>
         </message>
         <message>
             <source>Choose writing speed. When putting high values, be sure to have a good optical medium quality.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Оберіть швидкість запису. При встановленні високих значень, переконайтеся, що оптичний накопичувач має потрібні характеристики.</translation>
         </message>
         <message>
             <source>Click here to browse and choose what image to burn to your optical medium</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Клацніть тут, щоб обрати образ для запису на оптичний носій</translation>
         </message>
         <message>
             <source>Start burning your image.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Старт запису образу</translation>
         </message>
         <message>
             <source>This combobox shows all the dvd DVD±R/RW capable devices found in your system</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Цей випадаючий список показує усі пристрої, здатні писати на DVD±R/RW, знайдені у вашій системі</translation>
         </message>
         <message>
             <source>Select ISO image to burn to DVD±R/RW :</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Оберіть образ ISO для запису на DVD±R/RW:</translation>
         </message>
         <message>
             <source>Burn ISO to DVD±R/RW</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Записати образ ISO на DVD±R/RW</translation>
         </message>
         <message>
             <source> disc, however your CD/DVD device is uncapable of writing to such discs.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation> диск, однак ваш пристрій CD/DVD не здатен записувати такі диски.</translation>
         </message>
         <message>
             <source>Select Image to Burn</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Оберіть образ для запису</translation>
         </message>
         <message>
             <source>Image Files (*.iso *.bin *.img)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Файли образів (*.iso *.bin *.img)</translation>
         </message>
         <message>
             <source>The Image you selected does not exist.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Обраного вами образу не існує.</translation>
         </message>
         <message>
             <source> seconds</source>
-            <translation type="unfinished">
-            </translation>
+            <translation> секунд</translation>
         </message>
         <message>
             <source> minutes</source>
-            <translation type="unfinished">
-            </translation>
+            <translation> хвилин</translation>
         </message>
         <message>
             <source>Estimated time to burn </source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Очікуваний час запису </translation>
         </message>
         <message>
             <source> that is not Empty. If you continue, AcetoneISO will overwrite your disc!</source>
-            <translation type="unfinished">
-            </translation>
+            <translation> не порожній. Якщо ви продовжите, AcetoneISO перезапише ваш диск!</translation>
         </message>
         <message>
             <source>You decided to burn the image on the</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Ви збираєтеся записати образ на</translation>
         </message>
         <message>
             <source>.
 The disc is NOT empty so if you continue,
 AcetoneISO will overwrite all your data.
 Are you sure?</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>.
+Диск не порожній, тому якщо ви продовжите,
+AcetoneISO перезапише усі ваші дані.
+Ви впевнені, що бажаєте продовжити?</translation>
         </message>
         <message>
             <source>AcetoneISO is burning your image to the</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO записує ваш образ на</translation>
         </message>
         <message>
             <source>Select ISO Image to Burn</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Оберіть образ ISO для запису</translation>
         </message>
         <message>
             <source>ISO Image Files (*.iso)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Файли образів ISO (*.iso)</translation>
         </message>
         <message>
             <source>The Image you selected is unsupported from AcetoneISO.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Обраний вами образ не підтримується у AcetoneISO.</translation>
         </message>
     </context>
     <context>
@@ -3052,123 +2755,104 @@ Are you sure?</source>
         <message>
             <source>No CD/DVD device found.
 If you think this is a bug please report it.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Не знайдено пристрій CD/DVD.
+Якщо ви вважаєте, що це є помилкою, повідомте нам про це.</translation>
         </message>
         <message>
             <source>No CD/DVD device found</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Не знайдено пристрій CD/DVD</translation>
         </message>
         <message>
             <source>The CD-RW is getting blanked...</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Виконується стирання CD-RW...</translation>
         </message>
         <message>
             <source>Insert a CD-RW disc.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Вставте диск CD-RW.</translation>
         </message>
         <message>
             <source>The disc isn't a CD-RW. Please insert a CD-RW disc.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Це не CD-RW. Будь ласка, вставте диск CD-RW.</translation>
         </message>
         <message>
             <source>CD-RW successfully found in device.</source>
-            <translation>CD-RW nalezeno v jednotce.</translation>
+            <translation>CD-RW успішно виявлено у пристрої.</translation>
         </message>
         <message>
             <source>You decided to blank the CD-RW.
 Are you sure?</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Ви збираєтеся стерти CD-RW.
+Ви впевнені?</translation>
         </message>
         <message>
             <source>Process Successfully Finished!</source>
-            <translation>Proces zdárně dokončen!</translation>
+            <translation>Процес вдало закінчено!</translation>
         </message>
         <message>
             <source>Erase CD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Стерти CD</translation>
         </message>
         <message>
             <source>Device:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Пристрій:</translation>
         </message>
         <message>
             <source>This combobox shows all the cdrom capable devices found in your system</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Список що розкривається показує усі виявлені у системі CD-ROM пристрої</translation>
         </message>
         <message>
             <source>Selecting this will completely blank your CD-RW</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Обравши це, буде виконано повне стирання CD-RW</translation>
         </message>
         <message>
             <source>Blank  the entire disk</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Повне стирання</translation>
         </message>
         <message>
             <source>This will not delete files but only PMA, TOC and the pregap</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Це не призведе до вилучення файлів, але до PMA, TOC та pregap</translation>
         </message>
         <message>
             <source>Minimally blank the entire disk (PMA, TOC, pregap)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Швидке стирання диску (PMA, TOC, pregap)</translation>
         </message>
         <message>
             <source>This will eject your disc when the blank process ends</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Диск буде витягнуто, після закінчення процесу стирання диску</translation>
         </message>
         <message>
             <source>Eject the disk after doing the work</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Витягнути диск після закінчення</translation>
         </message>
         <message>
             <source>Progress:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Прогрес:</translation>
         </message>
         <message>
             <source>This display shows the progress of the blanking process</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Показує хід виконання процесу стирання</translation>
         </message>
         <message>
             <source>Start blanking your disc</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Старт стирання диску</translation>
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Старт</translation>
         </message>
         <message>
             <source>No CD/DVD device found capable of writing to CD-RW discs.
 If you think this is a bug please report it.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Не знайдено пристрій CD/DVD, здатний записувати на диски CD-RW.
+Якщо ви вважаєте, що це помилка, повідомте нам про це.</translation>
         </message>
         <message>
             <source>Play sound notice at end</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Відтворювати звуковий сигнал після закінчення</translation>
         </message>
         <message>
             <source>This combobox shows all the cdrom CD-RW capable devices found in your system</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Список що розгортається показує усі визначені у системі CD-ROM CD-RW сумісні пристрої</translation>
         </message>
     </context>
     <context>
@@ -3176,417 +2860,348 @@ If you think this is a bug please report it.</source>
         <message>
             <source>No CD/DVD device found.
 If you think this is a bug please report it.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Не знайдено пристрій CD/DVD.
+Якщо ви вважаєте, що це є помилкою, повідомте нам про це.</translation>
         </message>
         <message>
             <source>No CD/DVD device found</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Не знайдено пристрій CD/DVD</translation>
         </message>
         <message>
             <source>No CD/DVD device found capable of writing to CD-RW discs.
 If you think this is a bug please report it.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Не знайдено пристрій CD/DVD, здатний записувати на диски CD-RW.
+Якщо ви вважаєте, що це помилка, повідомте нам про це.</translation>
         </message>
         <message>
             <source>The CD-RW is getting blanked...</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Виконується стирання CD-RW...</translation>
         </message>
         <message>
             <source>Insert a CD-RW disc.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Вставте диск CD-RW.</translation>
         </message>
         <message>
             <source>The disc isn't a CD-RW. Please insert a CD-RW disc.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Це не CD-RW. Будь ласка, вставте диск CD-RW.</translation>
         </message>
         <message>
             <source>CD-RW successfully found in device.</source>
-            <translation type="obsolete">CD-RW nalezeno v jednotce.</translation>
+            <translation type="obsolete">CD-RW успішно виявлено у пристрої.</translation>
         </message>
         <message>
             <source>You decided to blank the CD-RW.
 Are you sure?</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Ви збираєтеся стерти CD-RW.
+Ви впевнені?</translation>
         </message>
         <message>
             <source>Process Successfully Finished!</source>
-            <translation>Proces zdárně dokončen!</translation>
+            <translation>Процес вдало закінчено!</translation>
         </message>
         <message>
             <source>Erase DVD±RW</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Стерти DVD±RW</translation>
         </message>
         <message>
             <source>Device:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Пристрій:</translation>
         </message>
         <message>
             <source>This combobox shows all the cdrom capable devices found in your system</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Список що розкривається показує усі виявлені у системі CD-ROM пристрої</translation>
         </message>
         <message>
             <source>Selecting this will completely blank your CD-RW</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Обравши це, буде виконано повне стирання CD-RW</translation>
         </message>
         <message>
             <source>Blank  the entire disk</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Повне стирання</translation>
         </message>
         <message>
             <source>This will not delete files but only PMA, TOC and the pregap</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Це не призведе до вилучення файлів, але до PMA, TOC та pregap</translation>
         </message>
         <message>
             <source>Minimally blank the entire disk (PMA, TOC, pregap)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Швидке стирання диску (PMA, TOC, pregap)</translation>
         </message>
         <message>
             <source>This will eject your disc when the blank process ends</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Диск буде витягнуто, після закінчення процесу стирання диску</translation>
         </message>
         <message>
             <source>Eject the disk after doing the work</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Витягнути диск після закінчення</translation>
         </message>
         <message>
             <source>Progress:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Прогрес:</translation>
         </message>
         <message>
             <source>This display shows the progress of the blanking process</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Показує хід виконання процесу стирання</translation>
         </message>
         <message>
             <source>Start blanking your disc</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Старт стирання диску</translation>
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Старт</translation>
         </message>
         <message>
             <source>Play sound notice at end</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Відтворювати звуковий сигнал після закінчення</translation>
         </message>
         <message>
             <source>No CD/DVD device found capable of writing to DVD-RW discs.
 If you think this is a bug please report it.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Не знайдено пристрій CD/DVD, здатний записувати на диски DVD-RW.
+Якщо ви вважаєте, це помилкою, відправте звіт про неї.</translation>
         </message>
         <message>
             <source>Insert a DVD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Вставте DVD</translation>
         </message>
         <message>
             <source>disc.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>диск.</translation>
         </message>
         <message>
             <source>The disc isn't a DVD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Це не DVD</translation>
         </message>
         <message>
             <source>Please insert a DVD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Будь ласка, вставте DVD</translation>
         </message>
         <message>
             <source>You inserted a DVD+RW disc, however your CD/DVD device is uncapable of writing to DVD+RW discs.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Вставлено диск DVD+RW, але ваш пристрій CD/DVD не здатен записувати на диски DVD+RW.</translation>
         </message>
         <message>
             <source>successfully found in device.</source>
-            <translation>nalezeno v jednotce.</translation>
+            <translation>успішно виявлено у пристрої.</translation>
         </message>
         <message>
             <source>This combobox shows all the DVD±RW capable devices found in your system</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Список що розкривається показує виявлені у системі DVD±RW пристрої</translation>
         </message>
         <message>
             <source>The</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>is getting blanked...</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>виконується стирання...</translation>
         </message>
         <message>
             <source>You decided to blank the</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Ви збираєтеся стерти</translation>
         </message>
         <message>
             <source>
 Are you sure?</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>
+Ви впевнені?</translation>
         </message>
         <message>
             <source>Selecting this will completely blank your DVD±RW. This is not recommended and may damage your media on if used several times</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Обравши цей варіант, буде виконано повне стирання вашого DVD±RW. Виконувати цю дію не рекомендується, оскільки це може привести до непридатності вашого носія, після декількох раз використання</translation>
         </message>
         <message>
             <source>Blank  the entire disk (not recommended)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Стерти увесь диск (не рекомендується)</translation>
         </message>
         <message>
             <source>Quick Blank</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Швидке стирання</translation>
         </message>
         <message>
             <source>is already formatted.
 There is no need to format it because you can simply overwrite the media.
 If you really want to blank it, choose Blank the Entire disc in the below window but we highly discourage you from doing so.
 Overwriting the</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>вже відформатовано.
+Немає необхідності форматувати його, оскільки можна просто перезаписати носій.
+Якщо справді потрібно очистити диск, оберіть «Повне стирання» у вікні нижче, але робити це не рекомендується.
+Перезапис</translation>
         </message>
         <message>
             <source>is the simplest and safest thing to do.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>є найпростішим та найнадійнішим способом.</translation>
         </message>
     </context>
     <context>
         <name>manual</name>
         <message>
             <source>AcetoneISO2::Manual</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2::Керівництво</translation>
         </message>
         <message>
             <source>Exit</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Вихід</translation>
         </message>
         <message>
             <source>AcetoneISO::Manual</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Керівництво</translation>
         </message>
         <message>
             <source>OK</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Гаразд</translation>
         </message>
     </context>
     <context>
         <name>options</name>
         <message>
             <source>AcetoneISO2::Options</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2::Налаштування</translation>
         </message>
         <message>
             <source>Iso from folder</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>ISO з каталогу</translation>
         </message>
         <message>
             <source>Standard Settings</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Стандартні налаштування</translation>
         </message>
         <message>
             <source>will let you add an ID to the ISO</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>ви можете додати ID на ISO</translation>
         </message>
         <message>
             <source>User Settings</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Налаштування користувача</translation>
         </message>
         <message>
             <source>Media player</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Програвач</translation>
         </message>
         <message>
             <source>Kaffeine</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Kaffeine</translation>
         </message>
         <message>
             <source>Vlc</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Vlc</translation>
         </message>
         <message>
             <source>SMPlayer</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>SMPlayer</translation>
         </message>
         <message>
             <source>File manager</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Файловий менеджер</translation>
         </message>
         <message>
             <source>it will use kde's default file manager</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>він буде використовувати менеджер встановлений типово у kde</translation>
         </message>
         <message>
             <source>Kde</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Kde</translation>
         </message>
         <message>
             <source>it will use Nautilus file manager</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>буде використовуватися файловий менеджер Nautilus</translation>
         </message>
         <message>
             <source>Nautilus</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Nautilus</translation>
         </message>
         <message>
             <source>ok</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">гаразд</translation>
         </message>
         <message>
             <source>Database</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>База даних</translation>
         </message>
         <message>
             <source>Set database root folder</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">Встановити базу даних у кореневу теку</translation>
         </message>
         <message>
             <source>Reset options to default values.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Відновити типові значення</translation>
         </message>
         <message>
             <source>Defaults</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Типово</translation>
         </message>
         <message>
             <source>OK</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Гаразд</translation>
         </message>
         <message>
             <source>Apply</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Застосувати</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Скасувати</translation>
         </message>
         <message>
             <source>Thunar</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Thunar</translation>
         </message>
         <message>
             <source>Don't Open a file manager</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Не відкривати файловий менеджер</translation>
         </message>
         <message>
             <source>What is Database?</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Що таке база даних?</translation>
         </message>
         <message>
             <source>Set database root folder:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Встановити кореневий каталог бази даних:</translation>
         </message>
         <message>
             <source>Scan Subdirectories (read below)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Сканування підкаталогів (див. нижче)</translation>
         </message>
         <message>
             <source>General Options</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Загальні Налаштування</translation>
         </message>
         <message>
             <source>Advanced Options</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Додаткові налаштування</translation>
         </message>
         <message>
             <source>AcetoneISO::Options</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Налаштування</translation>
         </message>
         <message>
             <source>Enable Tray Icon (requires application restart)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Увімкнути піктограму на панелі завдань (потрібен перезапуск додатку)</translation>
         </message>
         <message>
             <source>Close in Tray Icon</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Згорнути у піктограму, у треї</translation>
         </message>
         <message>
             <source>Automatically clean History display on restart</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Автоматична очистка історії при перезапуску</translation>
         </message>
         <message>
             <source>Tray Icon:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Піктограма у треї:</translation>
         </message>
         <message>
             <source>History:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Історія:</translation>
         </message>
         <message>
             <source>Automatically remove non-existent images from History display on restart</source>
-            <translation>Automaticky odstranit neexistující Image z Historie při restartu</translation>
+            <translation>Автоматичне вилучення образів що не існують з історії показу при перезапуску</translation>
         </message>
         <message>
             <source>Lxde</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Lxde</translation>
         </message>
         <message>
             <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
@@ -3594,41 +3209,41 @@ Overwriting the</source>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans';&quot;&gt;If you activate Scan Subdirectories checkbox, avoid setting database root folder directly to your ~home folder or system folders.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans';&quot;&gt;Якщо ви активуєте функцію сканування підкаталогів, уникайте призначення шляху кореневого каталогу бази даних, як шляху до вашого домашнього каталогу або системних каталогів.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
         </message>
     </context>
     <context>
         <name>optionsDiag</name>
         <message>
             <source>AcetoneISO::Select Database Folder</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Вибір теки з базою даних</translation>
         </message>
         <message>
             <source>Database is a quick and easy feature for managing your images.
 Place them all in a folder and set the Database path to it, you will see all the images in the database display.
 You can quickly mount them by simply clicking on them or right click for more options.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>База даних є швидкою та простою функцією керування образами.
+Помістіть їх усі до однієї теки та встановіть шлях до бази даних, ви будете бачити усі образи у вікні перегляду бази даних.
+Ви зможете швидко змонтувати їх, просто натиснувши на них або клацнувши правою кнопкою миші для отримання додаткових опцій.</translation>
         </message>
     </context>
     <context>
         <name>progress</name>
         <message>
             <source>AcetoneISO2::Progress</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="obsolete">AcetoneISO2::Прогрес</translation>
         </message>
         <message>
             <source>Please wait... work in progress</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>Чекайте... операція виконується</translation>
         </message>
         <message>
             <source>AcetoneISO::Progress</source>
-            <translation type="unfinished">
-            </translation>
+            <translation>AcetoneISO::Прогрес</translation>
         </message>
     </context>
 </TS>

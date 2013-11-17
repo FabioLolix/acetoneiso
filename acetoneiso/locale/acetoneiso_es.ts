@@ -21,8 +21,7 @@
         </message>
         <message>
             <source>ok</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>About AcetoneISO</source>
@@ -63,8 +62,7 @@ p, li { white-space: pre-wrap; }
 &lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Thanks to all of You,&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;The AcetoneISO Team&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
@@ -227,8 +225,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;The hypothetical commands `show w' and `show c' should show the appropriate parts of the General Public License. Of course, your program's commands might be different; for a GUI interface, you would use an “about box”. &lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;You should also get your employer (if you work as a programmer) or school, if any, to sign a “copyright disclaimer” for the program, if necessary. For more information on this, and how to apply and follow the GNU GPL, see &amp;lt;http://www.gnu.org/licenses/&amp;gt;. &lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;The GNU General Public License does not permit incorporating your program into proprietary programs. If your program is a subroutine library, you may consider it more useful to permit linking proprietary applications with the library. If this is what you want to do, use the GNU Lesser General Public License instead of this License. But first, please read &amp;lt;http://www.gnu.org/philosophy/why-not-lgpl.htm&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
@@ -257,15 +254,8 @@ p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p align=&quot;justify&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt; font-weight:600;&quot;&gt;AcetoneISO Subversion&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;xx/11/2010&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-            <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
-p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Sans Serif'; font-size:8pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt;&quot;&gt;Puede contactarnos mediante correo electrónico en:&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;mailto:acetoneiso@gmail.com&quot;&gt;&lt;span style=&quot; font-size:9pt; text-decoration: underline; color:#0000ff;&quot;&gt;acetoneiso@gmail.com&lt;/span&gt;&lt;/a&gt;&lt;span style=&quot; font-size:9pt;&quot;&gt;&lt;br /&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt;&quot;&gt;Sitio Web oficial:&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;http://www.acetoneteam.org/&quot;&gt;&lt;span style=&quot; font-size:9pt; text-decoration: underline; color:#0057ae;&quot;&gt;http://www.acetoneteam.org&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;xx/01/2011&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
@@ -280,6 +270,7 @@ p, li { white-space: pre-wrap; }
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Romanian: Aparaschivei Florin&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Hungarian: Sandor Lisovszki&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;German: Johannes Obermayr&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Spanish: Otniel Watanabe&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt; font-weight:600;&quot;&gt;Special Thanks goes to:&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;All the people that made a donation!&lt;/span&gt;&lt;/p&gt;
@@ -291,8 +282,7 @@ p, li { white-space: pre-wrap; }
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;And finally... a big thanks goes to You for using our software!&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Thanks to all of You,&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt; font-weight:600;&quot;&gt;The AcetoneISO Team&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
     </context>
     <context>
@@ -331,15 +321,15 @@ p, li { white-space: pre-wrap; }
         </message>
         <message>
             <source>Click an image on the DB and then &quot;delete image&quot;</source>
-            <translation type="obsolete">Pulse en una imagen en la BD y luego en «eliminar la imagen»</translation>
+            <translation type="obsolete">Haga click en una imagen y luego en &quot;borrar imagen&quot;</translation>
         </message>
         <message>
             <source>delete image</source>
-            <translation type="obsolete">eliminar la imagen</translation>
+            <translation type="obsolete">Borrar imagen</translation>
         </message>
         <message>
             <source>Click here to update  your Database</source>
-            <translation type="obsolete">Pulse aquí para actualizar su base de datos</translation>
+            <translation type="obsolete">Haga click para actualizar su base de datos</translation>
         </message>
         <message>
             <source>update DB</source>
@@ -363,11 +353,11 @@ p, li { white-space: pre-wrap; }
         </message>
         <message>
             <source>Md5-Sum</source>
-            <translation type="obsolete">Suma MD5</translation>
+            <translation type="obsolete">Md5-Sum</translation>
         </message>
         <message>
             <source>help</source>
-            <translation type="obsolete">ayuda</translation>
+            <translation type="obsolete">Ayuda</translation>
         </message>
         <message>
             <source>Exit</source>
@@ -375,7 +365,7 @@ p, li { white-space: pre-wrap; }
         </message>
         <message>
             <source>Set Database</source>
-            <translation>Establecer base de datos</translation>
+            <translation>Escojer base de datos</translation>
         </message>
         <message>
             <source>Image Info</source>
@@ -383,15 +373,15 @@ p, li { white-space: pre-wrap; }
         </message>
         <message>
             <source>Extract Boot Image</source>
-            <translation>Extraer imagen de arranque</translation>
+            <translation>Extraer Boot de imagen</translation>
         </message>
         <message>
             <source>Generate to file</source>
-            <translation>Generar archivo</translation>
+            <translation>Crear</translation>
         </message>
         <message>
             <source>Check</source>
-            <translation>Comprobar</translation>
+            <translation>Verificar</translation>
         </message>
         <message>
             <source>DOS Boot</source>
@@ -427,8 +417,7 @@ p, li { white-space: pre-wrap; }
         </message>
         <message>
             <source>Click to mount an ISO MDF NRG BIN IMG image</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>please make a small donation for development!</source>
@@ -436,8 +425,7 @@ p, li { white-space: pre-wrap; }
         </message>
         <message>
             <source>play your DVD image of a film</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Convert MacOs Image</source>
@@ -445,11 +433,11 @@ p, li { white-space: pre-wrap; }
         </message>
         <message>
             <source>Loading GUI...</source>
-            <translation type="obsolete">Cargando GUI...</translation>
+            <translation>Cargando GUI...</translation>
         </message>
         <message>
             <source>Loading Options...</source>
-            <translation type="obsolete">Cargando Opciones...</translation>
+            <translation>Cargando Opciones...</translation>
         </message>
         <message>
             <source>AcetoneISO2::Save BIN Audio file</source>
@@ -509,8 +497,7 @@ p, li { white-space: pre-wrap; }
         </message>
         <message>
             <source>AcetoneISO2::Select Image to decrypt</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Encrypted Image ( *.gpg)</source>
@@ -518,33 +505,27 @@ p, li { white-space: pre-wrap; }
         </message>
         <message>
             <source>Please be sure to have mkisofs installed in /usr/bin </source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>AcetoneISO2::Select Folder to transform in a bootable ISO</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Select Boot File</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Select Boot File Type:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>GRUB</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>AcetoneISO2::Select Image to encrypt</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>AcetoneISO2::Select where to extract image</source>
@@ -567,29 +548,12 @@ p, li { white-space: pre-wrap; }
             <translation>Porfavor seleccione un ID para el ISO</translation>
         </message>
         <message>
-            <source>
-            </source>
-            <translation type="unfinished">Project-Id-Version: PACKAGE VERSION
-Report-Msgid-Bugs-To: 
-POT-Creation-Date: 2013-01-04 21:55+0300
-PO-Revision-Date: 2013-01-13 19:05+0000
-Last-Translator: Adolfo Jayme Barrientos &lt;fitoschido@gmail.com&gt;
-Language-Team: LANGUAGE &lt;LL@li.org&gt;
-MIME-Version: 1.0
-Content-Type: text/plain; charset=UTF-8
-Content-Transfer-Encoding: 8bit
-X-Launchpad-Export-Date: 2013-01-14 05:17+0000
-X-Generator: Launchpad (build 16420)
-</translation>
-        </message>
-        <message>
             <source>no mkisofs found in /usr/bin</source>
             <translation type="obsolete">No se encontró mkisofs en /usr/bin</translation>
         </message>
         <message>
             <source>AcetoneISO2::Select *bin or *img</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Image Files (*.bin *.img)</source>
@@ -673,25 +637,25 @@ Unmount some Virtual Drive first!</source>
         </message>
         <message>
             <source>Process Successfully Finished!</source>
-            <translation type="unfinished">¡Proceso terminado exitosamente!</translation>
+            <translation>¡Proceso terminado exitosamente!</translation>
         </message>
         <message>
             <source>Operation successfully finished!</source>
-            <translation type="unfinished">Operación terminada exitosamente!</translation>
+            <translation>Operación terminada exitosamente!</translation>
         </message>
         <message>
             <source>Operation successfully finished!
 To mount the converted file, open a terminal and run as root:
 modprobe hfsplus
 mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
-            <translation type="unfinished">Operación completada satisfactiriamente!
+            <translation>Operación completada satisfactiriamente!
 Para montar la imagen convertida, abra una terminal y ejecute como root:
 modprobe hfsplus
 mount -t hfsplus -o loop &lt;imagen-convertida.img&gt; /folder_deseado</translation>
         </message>
         <message>
             <source>Image successfully merged</source>
-            <translation type="unfinished">Imagen unida exitosamente</translation>
+            <translation>Imagen unida exitosamente</translation>
         </message>
         <message>
             <source>Select DVD-Movie to Play</source>
@@ -723,11 +687,11 @@ mount -t hfsplus -o loop &lt;imagen-convertida.img&gt; /folder_deseado</translat
         </message>
         <message>
             <source>Open Image to be split</source>
-            <translation type="unfinished">Seleccione imagen a dividir</translation>
+            <translation>Seleccione imagen a dividir</translation>
         </message>
         <message>
             <source>AcetoneISO2::Select Folder where the image will be split</source>
-            <translation type="unfinished">AcetoneISO2::Seleccione la carpeta donde la imagen será dividida</translation>
+            <translation type="obsolete">AcetoneISO2::Seleccione la carpeta donde la imagen será dividida</translation>
         </message>
         <message>
             <source>AcetoneISO2::Split number</source>
@@ -767,13 +731,11 @@ mount -t hfsplus -o loop &lt;imagen-convertida.img&gt; /folder_deseado</translat
         </message>
         <message>
             <source>to donate go here: http://www.acetoneiso.netsons.org/viewpage.php?page_id=10</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>for the manual go here: http://www.acetoneiso.netsons.org/viewpage.php?page_id=4</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Manual Umount</source>
@@ -781,23 +743,19 @@ mount -t hfsplus -o loop &lt;imagen-convertida.img&gt; /folder_deseado</translat
         </message>
         <message>
             <source>Click to save the dvd cover</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>File</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Utilities</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Split Image</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Encrypt Image</source>
@@ -813,8 +771,7 @@ mount -t hfsplus -o loop &lt;imagen-convertida.img&gt; /folder_deseado</translat
         </message>
         <message>
             <source>Conversion</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>MS-DOS Boot</source>
@@ -826,8 +783,7 @@ mount -t hfsplus -o loop &lt;imagen-convertida.img&gt; /folder_deseado</translat
         </message>
         <message>
             <source>Generate ISO from CD/DVD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Generate ISO from folder</source>
@@ -891,13 +847,11 @@ mount -t hfsplus -o loop &lt;imagen-convertida.img&gt; /folder_deseado</translat
         </message>
         <message>
             <source>AcetoneISO2::Save DVD Cover</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Images (*.jpg)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Boot</source>
@@ -906,27 +860,23 @@ mount -t hfsplus -o loop &lt;imagen-convertida.img&gt; /folder_deseado</translat
         <message>
             <source>Please note this utility will generate a BIN image which could not be mounted or read in any way . 
 However You can burn it later with cdrdao command from terminal.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>NOTE: If you want to mount an image in a root folder like /media/cdrom, please launch AcetoneISO2 as root user. </source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Error, could not mount image.
 Solution:
 http://acetoneiso2.svn.sourceforge.net/viewvc/*checkout*/acetoneiso2/src/manual/manual.html</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Do you want to download Poweriso?
 If you click yes you accept PowerISO's Freeware Licence.
 Remember: if you are running a 64-bit OS, you need libc6-i386 package and maybe others installed.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Please Unmount the movie first</source>
@@ -951,8 +901,7 @@ El Método 1 generalmente funciona, si no, intente con el Método 2.</translatio
 This is error is mostly because the image you are trying to convert is already ISO-9660.
 To check, open a terminal and type: file nameimage.xxx
 If it is already ISO-9660, there is no need to convert it. Simply Extract it or Mount with AcetoneISO2.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Mount UDF ISO</source>
@@ -962,13 +911,11 @@ If it is already ISO-9660, there is no need to convert it. Simply Extract it or 
             <source>UDF ISO are particular images that hold files bigger than 2GB.
 This utility will load the udf module and mount the ISO.
 Please note that administrator password is required.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Video!</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Convert FLV 2 AVI</source>
@@ -981,13 +928,12 @@ Please note that administrator password is required.</source>
         <message>
             <source>Encoding Pass 1 has successfully finished.
 Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
-            <translation type="unfinished">La pasada 1 ha concluido exitosamente.
+            <translation>La pasada 1 ha concluido exitosamente.
 Ahora se procederá con la pasada 1. Por favor eliga el bitrate en el siguiente cuadro de diálogo y escoga donde guardar el video.</translation>
         </message>
         <message>
             <source>AcetoneISO2::Bitrate</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Please insert Bitrate. Higher bitrate means more quality but will generate a bigger file.</source>
@@ -995,8 +941,7 @@ Ahora se procederá con la pasada 1. Por favor eliga el bitrate en el siguiente 
         </message>
         <message>
             <source>AcetoneISO2::Save Video file</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Video (*.avi)</source>
@@ -1008,24 +953,20 @@ Ahora se procederá con la pasada 1. Por favor eliga el bitrate en el siguiente 
         </message>
         <message>
             <source>AcetoneISO2::Fixed Quant</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Please insert the Fixed Quant number.
 Lowering the number will result in a higher quality video.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Video Files (*.avi *.mpg *.mpeg *.mov *.wmv *.flv *.asf )</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Convert generic video 2 Xvid AVI</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Rip DVD 2 Xvid AVI</source>
@@ -1051,8 +992,7 @@ Por favor intente convertir el video FLV con la opción Convertir video genéric
         </message>
         <message>
             <source>AcetoneISO2::YouTube</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Insert YouTube's URL:
@@ -1067,8 +1007,7 @@ Nota: Los servidores de YouTube por lo general son muy lentos, ¡archivos grande
         <message>
             <source>An error occurred while unmounting.
 The image has been unmounted but you must close and reopen AcetoneISO2 to mount a new image.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>&amp;File</source>
@@ -1080,7 +1019,7 @@ The image has been unmounted but you must close and reopen AcetoneISO2 to mount 
         </message>
         <message>
             <source>&amp;Help</source>
-            <translation>Ay&amp;uda</translation>
+            <translation>A&amp;yuda</translation>
         </message>
         <message>
             <source>Generate ISO from CD/DVD and it is:</source>
@@ -1092,8 +1031,7 @@ The image has been unmounted but you must close and reopen AcetoneISO2 to mount 
         </message>
         <message>
             <source>&amp;Exit</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>O&amp;ptions</source>
@@ -1109,8 +1047,7 @@ The image has been unmounted but you must close and reopen AcetoneISO2 to mount 
         </message>
         <message>
             <source>Umount</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Donate</source>
@@ -1207,12 +1144,11 @@ Por favor vea el archivo de registro en   </translation>
         <message>
             <source>
 If the log file says:&quot;No conversion is needed.&quot; then just rename the image to *.iso to mount, extract or burn it .</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>You are about to delete </source>
-            <translation>Está a punto de eliminar </translation>
+            <translation>Está a punto de borrar </translation>
         </message>
         <message>
             <source>
@@ -1328,8 +1264,7 @@ Los puntos de montaje típicos son:
         </message>
         <message>
             <source>Double click an image to open in file manager</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Click to mount an image</source>
@@ -1353,8 +1288,7 @@ Los puntos de montaje típicos son:
         </message>
         <message>
             <source>Archive Manager</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Split Image in Volumes</source>
@@ -1422,7 +1356,7 @@ Los puntos de montaje típicos son:
         </message>
         <message>
             <source>AcetoneISO::Insert cd/dvd device</source>
-            <translation type="unfinished">AcetoneISO::Inserte punto de montaje del CD/DVD</translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>AcetoneISO::Save BIN Audio file</source>
@@ -1509,8 +1443,7 @@ Recuerde: si esta utilizando un SO de 64 bits, necesitará tener instalado el pa
         <message>
             <source>This feature is untested, we can't guarantee it will work.
 Sorry.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>AcetoneISO::Select Image to encrypt</source>
@@ -1560,12 +1493,11 @@ Nota: no tiene sentido usar ésta opción con imágenes multisector.</translatio
         </message>
         <message>
             <source>AcetoneISO::Insert cd/dvd device</source>
-            <translation type="unfinished">AcetoneISO::Inserte punto de montaje del CD/DVD</translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>AcetoneISO::Byte Size</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>AcetoneISO::Select Image</source>
@@ -1578,15 +1510,14 @@ Nota: no tiene sentido usar ésta opción con imágenes multisector.</translatio
         <message>
             <source>Operation successfully finished!
 Find the file in </source>
-            <translation type="unfinished">Operacion terminada exitosamente!
+            <translation>Operacion terminada exitosamente!
 Encuentre el archivo en </translation>
         </message>
         <message>
             <source> can't be mounted. You must convert it to ISO or extract content to a folder.
 Please choose what to do:
 note: in the next dialog, you will have to select again the image. Sorry about this.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>An error occurred while unmounting.
@@ -1648,8 +1579,7 @@ Para mas información, porfavor visite el sitio web oficial: http://www.acetonet
         </message>
         <message>
             <source>AcetoneISO::Fixed Quant</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>AcetoneISO::Bitrate</source>
@@ -1661,16 +1591,14 @@ Para mas información, porfavor visite el sitio web oficial: http://www.acetonet
         </message>
         <message>
             <source>AcetoneISO::PornoTube</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Insert PornoTube's URL:
 Note:
 The URL to insert is not the link in the address bar of the browser, but it is in the bottom of the video where it says &quot;Media URL&quot;.
 The correct URL has this type of format: http://pornotube.com/media.php?m=xyz .</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>AcetoneISO::MetaCafe</source>
@@ -1690,8 +1618,7 @@ Typical problems:
 - Video no longer exists.
 - youtube/metacafe/pornotube changed their system, and the program no longer works.
 Please contact sarbalap+freshmeat@gmail.com so he can update his software. AcetoneISO will automatically download any new version.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>We highly recommend to NOT erase a DVD.
@@ -1733,8 +1660,7 @@ Está seguro de que desea continuar?</translation>
         </message>
         <message>
             <source>Video (*.avi *.mpg *.mpeg *.wmv *.flv *.mov *.asf *.rm)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>AcetoneISO::Save WAV</source>
@@ -1758,7 +1684,7 @@ Está seguro de que desea continuar?</translation>
         </message>
         <message>
             <source>delete</source>
-            <translation>eliminar</translation>
+            <translation>borrar</translation>
         </message>
         <message>
             <source>extract</source>
@@ -1767,8 +1693,7 @@ Está seguro de que desea continuar?</translation>
         <message>
             <source>Please note this utility will generate a BIN image which could not be mounted or read in any way.
 However You can burn it later with cdrdao command, generally &quot;cdrdao $namefile.toc&quot; should work.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Please specify your CD/DVD device. If you aren't sure just leave default.
@@ -1798,8 +1723,7 @@ Typical problems:
 - Video no longer exists.
 - youtube/metacafe changed their system, and the program no longer works.
 AcetoneISO will automatically update the software when a new release comes out!</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Mount Images</source>
@@ -1807,8 +1731,7 @@ AcetoneISO will automatically update the software when a new release comes out!<
         </message>
         <message>
             <source>News &amp;&amp; Updates</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>&amp;Archive Manager</source>
@@ -1839,13 +1762,11 @@ AcetoneISO will automatically update the software when a new release comes out!<
         <message>
             <source>
 Are you sure?</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Delete Image</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Refresh</source>
@@ -1895,12 +1816,11 @@ Clear History?</source>
         </message>
         <message>
             <source>Remove non-existent images from History</source>
-            <translation type="unfinished">Remueve todas las imágenes no existentes del historial</translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Clear History Display</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>&amp;Restore</source>
@@ -1924,27 +1844,23 @@ Clear History?</source>
         </message>
         <message>
             <source>Do the action specified in the combobox</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Database set to:  (flag recursive:ON)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Database set to:  (flag recursive:OFF)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Database set to:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>All images in History physically exist!</source>
-            <translation type="unfinished">¡Todas las imágenes en el historial existen físicamente!</translation>
+            <translation>¡Todas las imágenes en el historial existen físicamente!</translation>
         </message>
         <message>
             <source> doesn't exist.
@@ -1955,41 +1871,36 @@ La removeŕe del historial.</translation>
         <message>
             <source>
 This will remove it from history and physically delete it.</source>
-            <translation type="unfinished">
+            <translation>
 Ésto la removera del historial y la borrará físicamente.</translation>
         </message>
         <message>
             <source>background-color: rgb(250, 248, 255);
 selection-background-color: rgb(248, 146, 255);
 selection-color: rgb(82, 1, 93);</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>background-color: rgb(244, 251, 255);
 selection-background-color: rgb(121, 123, 255);
 selection-color: rgb(1, 10, 134);</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>background-color: rgb(244, 251, 255);
 selection-color: rgb(197, 24, 212);</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>background-color: rgb(246, 255, 248);
 selection-color: rgb(19, 89, 0);
 selection-background-color: rgb(147, 255, 151);</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Even though the image is mounted, in the options you specified to not open a file manager.
 If you want to change this behaviour, please open Options and set file manager there.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>open image in file manager</source>
@@ -2103,8 +2014,7 @@ Por favor instale el paquete wodim.</translation>
         </message>
         <message>
             <source>Erase DVD±RW</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Unable to find dvd+rw-format in /usr/bin.
@@ -2114,23 +2024,19 @@ Por favor instale el paquete dvd+rw-tools.</translation>
         </message>
         <message>
             <source>Burn ISO image to CD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Burn ISO image to DVD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Create CD Data</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Create DVD Data</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Video (*.avi *.mpg *.mpeg *.wmv *.flv *.mov *.asf *.rm *.mp4)</source>
@@ -2138,8 +2044,7 @@ Por favor instale el paquete dvd+rw-tools.</translation>
         </message>
         <message>
             <source>Calculate Md5-Sum</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Calculate Sha-Sum</source>
@@ -2167,8 +2072,7 @@ Por favor instale el paquete dvd+rw-tools.</translation>
         </message>
         <message>
             <source>Burn ISO Image to CD-R/RW or DVD±R/RW :</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Select where to Save the Youtube Video</source>
@@ -2176,13 +2080,11 @@ Por favor instale el paquete dvd+rw-tools.</translation>
         </message>
         <message>
             <source>Burn ISO image to CD-R/RW</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Burn ISO image to DVD±R/RW</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Unable to find growisofs in /usr/bin.
@@ -2222,8 +2124,7 @@ Si el problema persiste por favor contáctenos en acetoneiso@gmail.com.</transla
         </message>
         <message>
             <source>Burn Image to CD-R/RW</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Burn Image ISO/CUE/TOC to CD-R/RW or DVD±R/RW :</source>
@@ -2238,6 +2139,116 @@ Sin embargo, ¡puede grabarla despues con AcetoneISO!</translation>
         <message>
             <source>Burn ISO/TOC/CUE to CD-R/RW</source>
             <translation>Grabar ISO/TOC/CUE a CD-R/RW</translation>
+        </message>
+        <message>
+            <source>Clears History</source>
+            <translation>Limpia el historial</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Limpiar</translation>
+        </message>
+        <message>
+            <source>Removes all non-existent images from History</source>
+            <translation>Remueve todas las imágenes no existentes del historial</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Remover</translation>
+        </message>
+        <message>
+            <source>Torrents</source>
+            <translation>Torrents</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Abrir</translation>
+        </message>
+        <message>
+            <source>Progress</source>
+            <translation>Progreso</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>Tamaño</translation>
+        </message>
+        <message>
+            <source>Speed</source>
+            <translation>Velocidad</translation>
+        </message>
+        <message>
+            <source>ETA</source>
+            <translation>Tiempo estimado</translation>
+        </message>
+        <message>
+            <source>Seeds</source>
+            <translation>Semillas</translation>
+        </message>
+        <message>
+            <source>Leechers</source>
+            <translation>Clientes</translation>
+        </message>
+        <message>
+            <source>Open URL</source>
+            <translation>Abrir URL</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pausar</translation>
+        </message>
+        <message>
+            <source>Unable to find /usr/bin/aria2c file.
+Please install aria2 package.</source>
+            <translation>Incapaz de encontrar el archivo /usr/bin/aria2c.
+Por favor instale el paquete aria2.</translation>
+        </message>
+        <message>
+            <source>AcetoneISO::Insert Torrent URL</source>
+            <translation>AcetoneISO::Insertar URL del torrent</translation>
+        </message>
+        <message>
+            <source>Insert Torrent URL:</source>
+            <translation>Insertar URL del torrent</translation>
+        </message>
+        <message>
+            <source>Open Torrent</source>
+            <translation>Abrir torrent</translation>
+        </message>
+        <message>
+            <source>Torrent (*.torrent)</source>
+            <translation>Torrent (*.torrent)</translation>
+        </message>
+        <message>
+            <source>Error retrieving torrent file name.</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>Calculating...</source>
+            <translation>Calculando...</translation>
+        </message>
+        <message>
+            <source> (File Alloc, Please Wait...)</source>
+            <translation> (Haciendo espacio para el archivo, favor de esperar...)</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Nombre</translation>
+        </message>
+        <message>
+            <source>AcetoneISO::Error</source>
+            <translation>AcetoneISO::Error</translation>
+        </message>
+        <message>
+            <source>Completed</source>
+            <translation>Completado</translation>
+        </message>
+        <message>
+            <source>Click Mount button to mount an image.</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>Click Unmount button to unmount:</source>
+            <translation type="unfinished"></translation>
         </message>
     </context>
     <context>
@@ -2255,97 +2266,80 @@ Si cree que esto es un bug por favor repórtelo.</translation>
         <message>
             <source>No CD/DVD device found capable of writing to CD-RW discs.
 If you think this is a bug please report it.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>The CD-RW is getting blanked...</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Insert a CD-RW disc.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>The disc isn't a CD-RW. Please insert a CD-RW disc.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>CD-RW successfully found in device.</source>
-            <translation type="obsolete">CD-RW nalezeno v jednotce.</translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>You decided to blank the CD-RW.
 Are you sure?</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Process Successfully Finished!</source>
-            <translation type="unfinished">¡Proceso terminado exitosamente!</translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Burn ISO to CD-R/RW</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Device:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>This combobox shows all the cdrom CD-RW capable devices found in your system</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Speed:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Select ISO to burn to CD-R/RW :</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Start blanking your disc</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>This will eject your disc when the blank process ends</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Eject the disk after doing the work</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Play sound notice at end</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Progress:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>This display shows the progress of the blanking process</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>No CD/DVD device found capable of writing to CD-R/RW discs.
@@ -2355,8 +2349,7 @@ Si cree que esto es un bug por favor repórtelo.</translation>
         </message>
         <message>
             <source>AcetoneISO is burning your ISO to the</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Insert a CD-R/RW disc.</source>
@@ -2382,33 +2375,28 @@ Por favor inserte un disco CD-R/RW vacio o borre el CD-RW con la herramienta de 
         </message>
         <message>
             <source>successfully found in device.</source>
-            <translation>nalezeno v jednotce.</translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>You decided to burn the</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>
 Are you sure?</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Choose writing speed. When putting high values, be sure to have a good optical medium quality.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Click here to browse and choose what image to burn to your optical medium</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Start burning your image.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Does a burning simulation. This means it will not do a real burn and write data on your CD-R/RW disc.</source>
@@ -2420,33 +2408,27 @@ Are you sure?</source>
         </message>
         <message>
             <source>Select Image to Burn</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Image Files (*.iso *.bin *.img)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>The Image you selected does not exist.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source> seconds</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source> minutes</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Estimated time to burn </source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Select ISO/CUE/TOC image to burn to CD-R/RW :</source>
@@ -2458,18 +2440,15 @@ Are you sure?</source>
         </message>
         <message>
             <source>AcetoneISO is burning your image to the</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>You decided to burn the image on the</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Burn Image to CD-R/RW</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>The Image you selected is too big to fit into a CD-R/RW.</source>
@@ -2481,8 +2460,7 @@ Are you sure?</source>
         </message>
         <message>
             <source>The Image you selected is unsupported from AcetoneISO.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>The Image you selected does not exist.
@@ -2507,110 +2485,89 @@ Por favor instale el paquete cue2toc.</translation>
         <name>burniso2dvd</name>
         <message>
             <source>Erase DVD±RW</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Selecting this will completely blank your DVD±RW. This is not recommended and may damage your media on if used several times</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Blank  the entire disk (not recommended)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Quick Blank</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>This will eject your disc when the blank process ends</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Eject the disk after doing the work</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Progress:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>This display shows the progress of the blanking process</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Play sound notice at end</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Device:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>This combobox shows all the DVD±RW capable devices found in your system</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>No CD/DVD device found.
 If you think this is a bug please report it.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>No CD/DVD device found</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>No CD/DVD device found capable of writing to DVD-RW discs.
 If you think this is a bug please report it.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>The</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>is getting blanked...</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Insert a DVD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>disc.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>The disc isn't a DVD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Please insert a DVD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>You inserted a </source>
@@ -2618,40 +2575,35 @@ If you think this is a bug please report it.</source>
         </message>
         <message>
             <source>You inserted a DVD+RW disc, however your CD/DVD device is uncapable of writing to DVD+RW discs.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>successfully found in device.</source>
-            <translation>nalezeno v jednotce.</translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>You decided to blank the</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>
 Are you sure?</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>is already formatted.
 There is no need to format it because you can simply overwrite the media.
 If you really want to blank it, choose Blank the Entire disc in the below window but we highly discourage you from doing so.
 Overwriting the</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>is the simplest and safest thing to do.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Process Successfully Finished!</source>
-            <translation type="unfinished">¡Proceso terminado exitosamente!</translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source> that is not Empty. Please put an empty DVD</source>
@@ -2659,28 +2611,23 @@ Overwriting the</source>
         </message>
         <message>
             <source>This combobox shows all the cdrom CD-RW capable devices found in your system</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Speed:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Choose writing speed. When putting high values, be sure to have a good optical medium quality.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Click here to browse and choose what image to burn to your optical medium</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Start burning your image.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>This combobox shows all the dvd DVD±R/RW capable devices found in your system</source>
@@ -2700,33 +2647,27 @@ Overwriting the</source>
         </message>
         <message>
             <source>Select Image to Burn</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Image Files (*.iso *.bin *.img)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>The Image you selected does not exist.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source> seconds</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source> minutes</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Estimated time to burn </source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source> that is not Empty. If you continue, AcetoneISO will overwrite your disc!</source>
@@ -2734,8 +2675,7 @@ Overwriting the</source>
         </message>
         <message>
             <source>You decided to burn the image on the</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>.
@@ -2749,8 +2689,7 @@ AcetoneISO sobreescribirá toda su información.
         </message>
         <message>
             <source>AcetoneISO is burning your image to the</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Select ISO Image to Burn</source>
@@ -2762,8 +2701,7 @@ AcetoneISO sobreescribirá toda su información.
         </message>
         <message>
             <source>The Image you selected is unsupported from AcetoneISO.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
     </context>
     <context>
@@ -2780,32 +2718,28 @@ Si cree que ésto es un bug por favor repórtelo.</translation>
         </message>
         <message>
             <source>The CD-RW is getting blanked...</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Insert a CD-RW disc.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>The disc isn't a CD-RW. Please insert a CD-RW disc.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>CD-RW successfully found in device.</source>
-            <translation>CD-RW nalezeno v jednotce.</translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>You decided to blank the CD-RW.
 Are you sure?</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Process Successfully Finished!</source>
-            <translation type="unfinished">¡Proceso terminado exitosamente!</translation>
+            <translation>¡Proceso terminado exitosamente!</translation>
         </message>
         <message>
             <source>Erase CD</source>
@@ -2817,74 +2751,60 @@ Are you sure?</source>
         </message>
         <message>
             <source>This combobox shows all the cdrom capable devices found in your system</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Selecting this will completely blank your CD-RW</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Blank  the entire disk</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>This will not delete files but only PMA, TOC and the pregap</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Minimally blank the entire disk (PMA, TOC, pregap)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>This will eject your disc when the blank process ends</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Eject the disk after doing the work</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Progress:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>This display shows the progress of the blanking process</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Start blanking your disc</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>No CD/DVD device found capable of writing to CD-RW discs.
 If you think this is a bug please report it.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Play sound notice at end</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>This combobox shows all the cdrom CD-RW capable devices found in your system</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
     </context>
     <context>
@@ -2902,209 +2822,172 @@ Si cree que esto es un bug por favor repórtelo.</translation>
         <message>
             <source>No CD/DVD device found capable of writing to CD-RW discs.
 If you think this is a bug please report it.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>The CD-RW is getting blanked...</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Insert a CD-RW disc.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>The disc isn't a CD-RW. Please insert a CD-RW disc.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>CD-RW successfully found in device.</source>
-            <translation type="obsolete">CD-RW nalezeno v jednotce.</translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>You decided to blank the CD-RW.
 Are you sure?</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Process Successfully Finished!</source>
-            <translation type="unfinished">¡Proceso terminado exitosamente!</translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Erase DVD±RW</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Device:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>This combobox shows all the cdrom capable devices found in your system</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Selecting this will completely blank your CD-RW</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Blank  the entire disk</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>This will not delete files but only PMA, TOC and the pregap</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Minimally blank the entire disk (PMA, TOC, pregap)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>This will eject your disc when the blank process ends</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Eject the disk after doing the work</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Progress:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>This display shows the progress of the blanking process</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Start blanking your disc</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Play sound notice at end</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>No CD/DVD device found capable of writing to DVD-RW discs.
 If you think this is a bug please report it.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Insert a DVD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>disc.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>The disc isn't a DVD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Please insert a DVD</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>You inserted a DVD+RW disc, however your CD/DVD device is uncapable of writing to DVD+RW discs.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>successfully found in device.</source>
-            <translation>nalezeno v jednotce.</translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>This combobox shows all the DVD±RW capable devices found in your system</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>The</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>is getting blanked...</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>You decided to blank the</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>
 Are you sure?</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Selecting this will completely blank your DVD±RW. This is not recommended and may damage your media on if used several times</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Blank  the entire disk (not recommended)</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Quick Blank</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>is already formatted.
 There is no need to format it because you can simply overwrite the media.
 If you really want to blank it, choose Blank the Entire disc in the below window but we highly discourage you from doing so.
 Overwriting the</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>is the simplest and safest thing to do.</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
     </context>
     <context>
         <name>manual</name>
         <message>
             <source>AcetoneISO2::Manual</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Exit</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>AcetoneISO::Manual</source>
@@ -3112,16 +2995,14 @@ Overwriting the</source>
         </message>
         <message>
             <source>OK</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
     </context>
     <context>
         <name>options</name>
         <message>
             <source>AcetoneISO2::Options</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Iso from folder</source>
@@ -3145,13 +3026,11 @@ Overwriting the</source>
         </message>
         <message>
             <source>Kaffeine</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Vlc</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>SMPlayer</source>
@@ -3179,8 +3058,7 @@ Overwriting the</source>
         </message>
         <message>
             <source>ok</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Database</source>
@@ -3188,8 +3066,7 @@ Overwriting the</source>
         </message>
         <message>
             <source>Set database root folder</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Reset options to default values.</source>
@@ -3201,8 +3078,7 @@ Overwriting the</source>
         </message>
         <message>
             <source>OK</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Apply</source>
@@ -3262,12 +3138,11 @@ Overwriting the</source>
         </message>
         <message>
             <source>History:</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Automatically remove non-existent images from History display on restart</source>
-            <translation type="unfinished">Remover automáticamente al reiniciar las imágenes no existentes del historial</translation>
+            <translation>Remover automáticamente al reiniciar las imágenes no existentes del historial</translation>
         </message>
         <message>
             <source>Lxde</source>
@@ -3305,8 +3180,7 @@ Puede montarlas rápidamente simplemente cliquendo sobre ellas o dar clic derech
         <name>progress</name>
         <message>
             <source>AcetoneISO2::Progress</source>
-            <translation type="unfinished">
-            </translation>
+            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Please wait... work in progress</source>

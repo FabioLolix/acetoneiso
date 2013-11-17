@@ -2,14 +2,16 @@ Source: acetoneiso
 Section: otherosfs
 Priority: optional
 Maintainer: Nick Andrik <nick.andrik@gmail.com>
+Vcs-Bzr: lp:acetoneiso
+Vcs-Browser: https://code.launchpad.net/~andrikos/acetoneiso/acetoneiso
 Build-Depends: cdbs, debhelper (>= 9),
   libqtwebkit-dev,
   libphonon-dev
-Standards-Version: 3.9.4
-Homepage: http://www.acetoneteam.org/
+Standards-Version: 3.9.5
+# Homepage: http://www.acetoneteam.org/
 
 Package: acetoneiso
-Architecture: linux-any
+Architecture: any
 Depends: ${shlibs:Depends}, ${misc:Depends},
   fuseiso,
   fuse,
