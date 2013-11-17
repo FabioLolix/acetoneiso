@@ -54,7 +54,7 @@ c) it is now time to add your user to fuse group. this step is not needed on all
    chmod o+rw /dev/fuse
    addgroup <your-user> fuse  (example: "addgroup johndoe fuse")
 
-That's it! You Succesfully installed AcetoneISO!
+That's it! You Successfully installed AcetoneISO!
 
 
 x) if you want to uninstall AcetoneISO,

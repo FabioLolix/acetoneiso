@@ -360,7 +360,7 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">képfájl osztása</translation>
     </message>
     <message>
-        <source>merge splitted image</source>
+        <source>merge split image</source>
         <translation type="obsolete">osztott képfájlok osszeolvasztása</translation>
     </message>
     <message>
@@ -552,7 +552,7 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">képfájl felosztása X részre</translation>
     </message>
     <message>
-        <source>merge your splitted image</source>
+        <source>merge your split image</source>
         <translation type="obsolete">felosztott képfájlok összeolvasztása</translation>
     </message>
     <message>
@@ -837,15 +837,15 @@ Elöbb válassz le néhányat!</translation>
         <translation type="obsolete">AcetoneISO2::Összeolvasztott kép mentése</translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation>Folyamat sikeresen befejeződött!</translation>
     </message>
     <message>
-        <source>Operation succesfully finished!</source>
+        <source>Operation successfully finished!</source>
         <translation type="unfinished">Művelet sikeresen befejeződött!</translation>
     </message>
     <message>
-        <source>Operation succesfully finished!
+        <source>Operation successfully finished!
 To mount the converted file, open a terminal and run as root:
 modprobe hfsplus
 mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
@@ -856,7 +856,7 @@ mount -t hfsplus -o loop
 &lt;átalakított-képfájl.img&gt; /kiválasztott_könyvtár</translation>
     </message>
     <message>
-        <source>Image succesfully merged</source>
+        <source>Image successfully merged</source>
         <translation>Képfájl sikeresen beolvasztva</translation>
     </message>
     <message>
@@ -896,12 +896,12 @@ Emlkeztetlek, hogy ez az eszköz 64-bites operációs rendszeren nem működik.<
         <translation>válaszd ki a törölni kívánt képfájlt</translation>
     </message>
     <message>
-        <source>Open Image to be splitted</source>
+        <source>Open Image to be split</source>
         <translation>Nyisd meg a képet darabolva 
 </translation>
     </message>
     <message>
-        <source>AcetoneISO2::Select Folder where the image will be splitted</source>
+        <source>AcetoneISO2::Select Folder where the image will be split</source>
         <translation type="obsolete">AcetoneISO2::válaszd ki a könyvtárt, ahová darabolni szeretnéd az képfájlt</translation>
     </message>
     <message>
@@ -1023,7 +1023,7 @@ konvertálni a Konvertál menü alatt az alap grafikus felületen.</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Merge Splitted Image</source>
+        <source>Merge Split Image</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -1096,7 +1096,7 @@ Method 1 generally works, if it doesn&apos;t try Method 2.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Encoding Pass 1 has succesfully finished.
+        <source>Encoding Pass 1 has successfully finished.
 Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1578,7 +1578,7 @@ note: it doesn&apos;t make sense to use this feature with multisector images.</s
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>AcetoneISO::Inser cd/dvd device</source>
+        <source>AcetoneISO::Insert cd/dvd device</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -1594,7 +1594,7 @@ note: it doesn&apos;t make sense to use this feature with multisector images.</s
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Operation succesfully finished!
+        <source>Operation successfully finished!
 Find the file in </source>
         <translation type="unfinished"></translation>
     </message>
@@ -1868,7 +1868,7 @@ Clear History?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>All images in History fisically exist!</source>
+        <source>All images in History physically exist!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -1878,7 +1878,7 @@ I&apos;ll remove it from history display.</source>
     </message>
     <message>
         <source>
-This will remove it from history and fisically delete it.</source>
+This will remove it from history and physically delete it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2108,7 +2108,7 @@ However You can burn it later with AcetoneISO burning tools!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Removes all non-existant images from History</source>
+        <source>Removes all non-existent images from History</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2221,7 +2221,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation type="unfinished">Folyamat sikeresen befejeződött!</translation>
     </message>
     <message>
@@ -2279,7 +2279,7 @@ Please insert an empty CD-R/RW disc or blank the CD-RW with the appropriate Acet
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>succesfully found in device.</source>
+        <source>successfully found in device.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2424,7 +2424,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>succesfully found in device.</source>
+        <source>successfully found in device.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2433,7 +2433,7 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation type="unfinished">Folyamat sikeresen befejeződött!</translation>
     </message>
     <message>
@@ -2544,7 +2544,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>CD-RW succesfully found in device.</source>
+        <source>CD-RW successfully found in device.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2553,7 +2553,7 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation type="unfinished">Folyamat sikeresen befejeződött!</translation>
     </message>
     <message>
@@ -2626,7 +2626,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation type="unfinished">Folyamat sikeresen befejeződött!</translation>
     </message>
     <message utf8="true">
@@ -2687,7 +2687,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>succesfully found in device.</source>
+        <source>successfully found in device.</source>
         <translation type="unfinished"></translation>
     </message>
     <message utf8="true">
@@ -2881,7 +2881,7 @@ Overwriting the</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Automatically remove non-existant images from History display on restart</source>
+        <source>Automatically remove non-existent images from History display on restart</source>
         <translation type="unfinished"></translation>
     </message>
     <message>

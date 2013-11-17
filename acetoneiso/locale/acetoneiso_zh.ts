@@ -300,7 +300,7 @@ p, li { white-space: pre-wrap; }
         <translation>WAV (*.wav)</translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation>操作成功完成!</translation>
     </message>
     <message>
@@ -480,7 +480,7 @@ Remember: if you are running a 64-bit OS, you need ia32-libs package installed a
         <translation>Poweriso 已经下载并解压!</translation>
     </message>
     <message>
-        <source>Operation succesfully finished!
+        <source>Operation successfully finished!
 To mount the converted file, open a terminal and run as root:
 modprobe hfsplus
 mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
@@ -749,7 +749,7 @@ Typical mount points are:
 类似 /dev/cdrom 或 /dev/cdrom0 或 /dev/cdrom1 或 /dev/dvd .</translation>
     </message>
     <message>
-        <source>AcetoneISO::Inser cd/dvd device</source>
+        <source>AcetoneISO::Insert cd/dvd device</source>
         <translation>AcetoneISO::插入 cd/dvd 设备</translation>
     </message>
     <message>
@@ -781,13 +781,13 @@ Please try converting the FLV video with Convert generic video to Xvid AVI featu
 请尝试使用转换一般视频到 Xvid AVI 功能来转换 FLV 视频</translation>
     </message>
     <message>
-        <source>Operation succesfully finished!
+        <source>Operation successfully finished!
 Find the file in </source>
         <translation>操作成功完成!
 找到文件在</translation>
     </message>
     <message>
-        <source>Image succesfully merged</source>
+        <source>Image successfully merged</source>
         <translation>镜像成功合并</translation>
     </message>
     <message>
@@ -853,7 +853,7 @@ Method 1 generally works, if it doesn&apos;t try Method 2.</source>
         <translation>AcetoneISO::保存 BIN 文件</translation>
     </message>
     <message>
-        <source>Open Image to be splitted</source>
+        <source>Open Image to be split</source>
         <translation>打开要分割的镜像</translation>
     </message>
     <message>
@@ -996,7 +996,7 @@ Lowering the number will result in a higher quality video.</source>
         <translation>请确定 DVD 盘已经插入设备然后点击确定.</translation>
     </message>
     <message>
-        <source>Encoding Pass 1 has succesfully finished.
+        <source>Encoding Pass 1 has successfully finished.
 Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
         <translation>编码 Pass 1 已经成功结束.
 Pass 2 现在即将完成.请在下一个对话框中选择比特率，然后选择保存视频的位置.</translation>
@@ -1194,7 +1194,7 @@ Pass 2 现在即将完成.请在下一个对话框中选择比特率，然后选
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Merge Splitted Image</source>
+        <source>Merge Split Image</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -1489,7 +1489,7 @@ Clear History?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>All images in History fisically exist!</source>
+        <source>All images in History physically exist!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -1499,7 +1499,7 @@ I&apos;ll remove it from history display.</source>
     </message>
     <message>
         <source>
-This will remove it from history and fisically delete it.</source>
+This will remove it from history and physically delete it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -1605,7 +1605,7 @@ selection-background-color: rgb(85, 0, 255);</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Operation succesfully finished!</source>
+        <source>Operation successfully finished!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -1737,7 +1737,7 @@ However You can burn it later with AcetoneISO burning tools!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Removes all non-existant images from History</source>
+        <source>Removes all non-existent images from History</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -1850,7 +1850,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation type="unfinished">操作成功完成!</translation>
     </message>
     <message>
@@ -1908,7 +1908,7 @@ Please insert an empty CD-R/RW disc or blank the CD-RW with the appropriate Acet
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>succesfully found in device.</source>
+        <source>successfully found in device.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2053,7 +2053,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>succesfully found in device.</source>
+        <source>successfully found in device.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2062,7 +2062,7 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation type="unfinished">操作成功完成!</translation>
     </message>
     <message>
@@ -2173,7 +2173,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>CD-RW succesfully found in device.</source>
+        <source>CD-RW successfully found in device.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2182,7 +2182,7 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation type="unfinished">操作成功完成!</translation>
     </message>
     <message>
@@ -2255,7 +2255,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation type="unfinished">操作成功完成!</translation>
     </message>
     <message utf8="true">
@@ -2316,7 +2316,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>succesfully found in device.</source>
+        <source>successfully found in device.</source>
         <translation type="unfinished"></translation>
     </message>
     <message utf8="true">
@@ -2506,7 +2506,7 @@ Overwriting the</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Automatically remove non-existant images from History display on restart</source>
+        <source>Automatically remove non-existent images from History display on restart</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
