@@ -92,6 +92,7 @@ TRANSLATIONS = locale/acetoneiso_ca.ts \
 		locale/acetoneiso_ro.ts \
 		locale/acetoneiso_ru.ts \
 		locale/acetoneiso_si.ts \
+		locale/acetoneiso_sk.ts \
 		locale/acetoneiso_ta.ts \
 		locale/acetoneiso_tr.ts \
 		locale/acetoneiso_ug.ts \

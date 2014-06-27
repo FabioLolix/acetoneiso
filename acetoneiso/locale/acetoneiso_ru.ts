@@ -1646,7 +1646,7 @@ INDEX 01 00:00:00
         </message>
         <message>
             <source>AcetoneISO::Insert cd/dvd device</source>
-            <translation type="unfinished"></translation>
+            <translation>AcetoneISO::Вставка компакт-диска или DVD</translation>
         </message>
         <message>
             <source>AcetoneISO::Byte Size</source>
@@ -3262,7 +3262,7 @@ Overwriting the</source>
         </message>
         <message>
             <source>Set database root folder</source>
-            <translation type="unfinished"></translation>
+            <translation type="obsolete">Назначить корневую папку базы данных</translation>
         </message>
         <message>
             <source>Reset options to default values.</source>
