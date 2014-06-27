@@ -445,7 +445,7 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">Dividir imagen</translation>
     </message>
     <message>
-        <source>merge splitted image</source>
+        <source>merge split image</source>
         <translation type="obsolete">Unir imagen dividida</translation>
     </message>
     <message>
@@ -697,11 +697,11 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">AcetoneISO2::Guardar imagen unida</translation>
     </message>
     <message>
-        <source>Open Image to be splitted</source>
+        <source>Open Image to be split</source>
         <translation>Seleccione imagen a dividir</translation>
     </message>
     <message>
-        <source>AcetoneISO2::Select Folder where the image will be splitted</source>
+        <source>AcetoneISO2::Select Folder where the image will be split</source>
         <translation type="obsolete">AcetoneISO2::Seleccione la carpeta donde la imagen será dividida</translation>
     </message>
     <message>
@@ -860,7 +860,7 @@ Sin embargo, lo puede quemar en otro momento con AcetoneISO2 utilisando la utili
     </message>
     <message>
         <source>Do you want to do a Fast format? (highly recommended)
-Clicking No will take a lot of time but will delete fisically the files on cd.</source>
+Clicking No will take a lot of time but will delete physically the files on cd.</source>
         <translation type="obsolete">¿Quiere hacer un formateo rápido? (recomendado)
 De otra manera tomará mucho tiempo pero se borrarán físicamente los archivos CD.</translation>
     </message>
@@ -870,7 +870,7 @@ De otra manera tomará mucho tiempo pero se borrarán físicamente los archivos 
     </message>
     <message>
         <source>Do you want to do a Fast format? (highly recommended)
-Clicking No will take a lot of time but will delete fisically the files on dvd.</source>
+Clicking No will take a lot of time but will delete physically the files on dvd.</source>
         <translation type="obsolete">¿Quiere hacer un formateo rápido? (recomendado)
 De otra manera tomará mucho tiempo pero se borrarán físicamente los archivos DVD.</translation>
     </message>
@@ -879,7 +879,7 @@ De otra manera tomará mucho tiempo pero se borrarán físicamente los archivos 
         <translation type="obsolete">No se encontró dvd+rwformat en /usr/bin</translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation>¡Proceso terminado exitosamente!</translation>
     </message>
     <message>
@@ -907,7 +907,7 @@ De otra manera tomará mucho tiempo pero se borrarán físicamente los archivos 
         <translation type="obsolete">Imagen DMG desmontada</translation>
     </message>
     <message>
-        <source>Image succesfully merged</source>
+        <source>Image successfully merged</source>
         <translation>Imagen unida exitosamente</translation>
     </message>
     <message>
@@ -953,7 +953,7 @@ Remember: this tool won&apos;t run on 64-bit Operating System. Download IAT soft
         <translation> no puede ser montado</translation>
     </message>
     <message>
-        <source>Operation succesfully finished!
+        <source>Operation successfully finished!
 To mount the converted file, open a terminal and run as root:
 modprobe hfsplus
 mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
@@ -1007,7 +1007,7 @@ mount -t hfsplus -o loop &lt;imagen-convertida.img&gt; /folder_deseado</translat
         <translation>Dividir</translation>
     </message>
     <message>
-        <source>Merge Splitted Image</source>
+        <source>Merge Split Image</source>
         <translation>Unir imagen dividia</translation>
     </message>
     <message>
@@ -1085,7 +1085,7 @@ El Método 1 generalmente funciona, si no, intente con el Método 2.</translatio
         <translation>Por favor asegúrese de que el DVD está dentro del dispositivo y presione OK.</translation>
     </message>
     <message>
-        <source>Encoding Pass 1 has succesfully finished.
+        <source>Encoding Pass 1 has successfully finished.
 Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
         <translation>La pasada 1 ha concluido exitosamente.
 Ahora se procederá con la pasada 1. Por favor eliga el bitrate en el siguiente cuadro de diálogo y escoga donde guardar el video.</translation>
@@ -1596,7 +1596,7 @@ Nota: no tiene sentido usar ésta opción con imágenes multisector.</translatio
         <translation>AcetoneISO::Seleccione carpeta a desmontar</translation>
     </message>
     <message>
-        <source>AcetoneISO::Inser cd/dvd device</source>
+        <source>AcetoneISO::Insert cd/dvd device</source>
         <translation>AcetoneISO::Insertar dispositivo CD/DVD</translation>
     </message>
     <message>
@@ -1613,7 +1613,7 @@ Nota: no tiene sentido usar ésta opción con imágenes multisector.</translatio
         <translation>AcetoneISO::Guardar archivo de texto MD5</translation>
     </message>
     <message>
-        <source>Operation succesfully finished!
+        <source>Operation successfully finished!
 Find the file in </source>
         <translation>Operacion terminada exitosamente!
 Encuentre el archivo en </translation>
@@ -1913,7 +1913,7 @@ Clear History?</source>
         <translation type="unfinished">Base de datos puesta como:</translation>
     </message>
     <message>
-        <source>All images in History fisically exist!</source>
+        <source>All images in History physically exist!</source>
         <translation>¡Todas las imágenes en el historial existen físicamente!</translation>
     </message>
     <message>
@@ -1924,7 +1924,7 @@ La removeŕe del historial.</translation>
     </message>
     <message>
         <source>
-This will remove it from history and fisically delete it.</source>
+This will remove it from history and physically delete it.</source>
         <translation>
 Ésto la removera del historial y la borrará físicamente.</translation>
     </message>
@@ -2042,7 +2042,7 @@ selection-background-color: rgb(85, 0, 255);</source>
 selection-background-color: rgb(85, 0, 255);</translation>
     </message>
     <message>
-        <source>Operation succesfully finished!</source>
+        <source>Operation successfully finished!</source>
         <translation>Operación terminada exitosamente!</translation>
     </message>
     <message>
@@ -2187,7 +2187,7 @@ Sin embargo, ¡puede grabarla despues con AcetoneISO!</translation>
         <translation>Limpiar</translation>
     </message>
     <message>
-        <source>Removes all non-existant images from History</source>
+        <source>Removes all non-existent images from History</source>
         <translation>Remueve todas las imágenes no existentes del historial</translation>
     </message>
     <message>
@@ -2310,7 +2310,7 @@ Si cree que esto es un bug por favor repórtelo.</translation>
         <translation>No se encontró un dispositivo CD/DVD</translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation>¡Proceso terminado exitosamente!</translation>
     </message>
     <message>
@@ -2374,7 +2374,7 @@ Please insert an empty CD-R/RW disc or blank the CD-RW with the appropriate Acet
 Por favor inserte un disco CD-R/RW vacio o borre el CD-RW con la herramienta de borrado apropiada de AcetoneISO.</translation>
     </message>
     <message>
-        <source>succesfully found in device.</source>
+        <source>successfully found in device.</source>
         <translation>satisfactoriamente encontrado en el dispositivo.</translation>
     </message>
     <message>
@@ -2529,7 +2529,7 @@ Si cree que esto es un bug por favor repórtelo.</translation>
         <translation>Usted insertó un </translation>
     </message>
     <message>
-        <source>succesfully found in device.</source>
+        <source>successfully found in device.</source>
         <translation>satisfactoriamente encontrado en el dispositivo.</translation>
     </message>
     <message>
@@ -2539,7 +2539,7 @@ Are you sure?</source>
 ¿Está seguro?</translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation>¡Proceso terminado exitosamente!</translation>
     </message>
     <message>
@@ -2654,7 +2654,7 @@ Si cree que ésto es un bug por favor repórtelo.</translation>
         <translation>El disco no es un CD-RW. Por favor inserte un disco CD-RW.</translation>
     </message>
     <message>
-        <source>CD-RW succesfully found in device.</source>
+        <source>CD-RW successfully found in device.</source>
         <translation>CD-RW satisfactoriamente encontrado en el dispositivo.</translation>
     </message>
     <message>
@@ -2664,7 +2664,7 @@ Are you sure?</source>
 ¿Está seguro?</translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation>¡Proceso terminado exitosamente!</translation>
     </message>
     <message>
@@ -2743,7 +2743,7 @@ Si cree que esto es un bug por favor repórtelo.</translation>
         <translation>No se encontró un dispositivo CD/DVD</translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation>¡Proceso terminado exitosamente!</translation>
     </message>
     <message utf8="true">
@@ -2809,7 +2809,7 @@ Si cree que esto es un bug por favor repórtelo.</translation>
         <translation>Insertó un disco DVD+RW, sin embargo, su dispositivo CD/DVD es incapaz de escribir en discos DVD+RW.</translation>
     </message>
     <message>
-        <source>succesfully found in device.</source>
+        <source>successfully found in device.</source>
         <translation>satisfactoriamente encontrado en el dispositivo.</translation>
     </message>
     <message utf8="true">
@@ -3007,7 +3007,7 @@ Sobreescribir el</translation>
         <translation>Historial:</translation>
     </message>
     <message>
-        <source>Automatically remove non-existant images from History display on restart</source>
+        <source>Automatically remove non-existent images from History display on restart</source>
         <translation>Remover automáticamente al reiniciar las imágenes no existentes del historial</translation>
     </message>
     <message>

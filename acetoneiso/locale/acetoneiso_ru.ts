@@ -1128,15 +1128,15 @@ Unmount some Virtual Drive first!</source>
         <translation type="obsolete">AcetoneISO2::Сохранить объединеный образ</translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation>Процесс удачно завершён!</translation>
     </message>
     <message>
-        <source>Operation succesfully finished!</source>
+        <source>Operation successfully finished!</source>
         <translation>Операция успешно завершена!</translation>
     </message>
     <message>
-        <source>Operation succesfully finished!
+        <source>Operation successfully finished!
 To mount the converted file, open a terminal and run as root:
 modprobe hfsplus
 mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
@@ -1147,7 +1147,7 @@ modprobe hfsplus
 mount -t hfsplus -o loop &lt;файл_образа.img&gt; /требуемый_путь</translation>
     </message>
     <message>
-        <source>Image succesfully merged</source>
+        <source>Image successfully merged</source>
         <translation>Образ успешно объединён</translation>
     </message>
     <message>
@@ -1187,11 +1187,11 @@ Remember: this tool won't run on 64-bit Operating System. Download IAT software 
         <translation>выберите образ для удаления</translation>
     </message>
     <message>
-        <source>Open Image to be splitted</source>
+        <source>Open Image to be split</source>
         <translation>Открыть образ для разбиения</translation>
     </message>
     <message>
-        <source>AcetoneISO2::Select Folder where the image will be splitted</source>
+        <source>AcetoneISO2::Select Folder where the image will be split</source>
         <translation type="obsolete">AcetoneISO2::Выберите папку куда будет разделен образ</translation>
     </message>
     <message>
@@ -1317,7 +1317,7 @@ b) возможно образ - multisector образ. Попробуйте с
         <translation>Разделить</translation>
     </message>
     <message>
-        <source>Merge Splitted Image</source>
+        <source>Merge Split Image</source>
         <translation>Объединить разделенный образ</translation>
     </message>
     <message>
@@ -1407,7 +1407,7 @@ Method 1 generally works, if it doesn't try Method 2.</source>
         <translation>Пожалуйста убедитесь, что диск DVD вставлен в устройство и затем нажмите кнопку OK.</translation>
     </message>
     <message>
-        <source>Encoding Pass 1 has succesfully finished.
+        <source>Encoding Pass 1 has successfully finished.
 Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
         <translation>Первый проход кодирования успешно завершен.
 Сейчас будет выполнен второй проход. Выберите битрейт и путь сохранения видео.</translation>
@@ -1920,7 +1920,7 @@ INDEX 01 00:00:00
         <translation>AcetoneISO::Выберите папку для размонтирования</translation>
     </message>
     <message>
-        <source>AcetoneISO::Inser cd/dvd device</source>
+        <source>AcetoneISO::Insert cd/dvd device</source>
         <translation>AcetoneISO::Вставить устройство cd/dvd</translation>
     </message>
     <message>
@@ -1936,7 +1936,7 @@ INDEX 01 00:00:00
         <translation>AcetoneISO::Сохранить MD5 в текстовый файл</translation>
     </message>
     <message>
-        <source>Operation succesfully finished!
+        <source>Operation successfully finished!
 Find the file in </source>
         <translation>Операция успешно завершена!
 Найти файл в</translation>
@@ -2190,7 +2190,7 @@ Clear History?</source>
         <translation>История:</translation>
     </message>
     <message>
-        <source>Remove non-existant images from History</source>
+        <source>Remove non-existent images from History</source>
         <translation>Удалить несуществующие образы из истории</translation>
     </message>
     <message>
@@ -2234,7 +2234,7 @@ Clear History?</source>
         <translation>База данных установлена в:</translation>
     </message>
     <message>
-        <source>All images in History fisically exist!</source>
+        <source>All images in History physically exist!</source>
         <translation>Все образы в истории существуют!</translation>
     </message>
     <message>
@@ -2245,7 +2245,7 @@ I'll remove it from history display.</source>
     </message>
     <message>
         <source>
-This will remove it from history and fisically delete it.</source>
+This will remove it from history and physically delete it.</source>
         <translation>
 Это действие удалит его физически и из списка истории .</translation>
     </message>
@@ -2502,7 +2502,7 @@ If you think this is a bug please report it.</source>
         <translation>Не найдено устройство CD/DVD</translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation>Процесс завершён успешно!</translation>
     </message>
     <message>
@@ -2566,7 +2566,7 @@ Please insert an empty CD-R/RW disc or blank the CD-RW with the appropriate Acet
 Вставьте пустой диск CD-R/RW или очистите CD-RW с помощью соответствующего инструмента AcetoneISO.</translation>
     </message>
     <message>
-        <source>succesfully found in device.</source>
+        <source>successfully found in device.</source>
         <translation>найден в устройстве.</translation>
     </message>
     <message>
@@ -2721,7 +2721,7 @@ If you think this is a bug please report it.</source>
         <translation>Вы вставили</translation>
     </message>
     <message>
-        <source>succesfully found in device.</source>
+        <source>successfully found in device.</source>
         <translation>найден в устройстве.</translation>
     </message>
     <message>
@@ -2731,7 +2731,7 @@ Are you sure?</source>
 Вы уверены?</translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation>Процесс успешно завершен!</translation>
     </message>
     <message>
@@ -2846,7 +2846,7 @@ If you think this is a bug please report it.</source>
         <translation>Диск не CD-RW. Пожалуйста вставьте диск CD-RW.</translation>
     </message>
     <message>
-        <source>CD-RW succesfully found in device.</source>
+        <source>CD-RW successfully found in device.</source>
         <translation>В устройстве найден диск CD-RW.</translation>
     </message>
     <message>
@@ -2856,7 +2856,7 @@ Are you sure?</source>
 Продолжить?</translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation>Процесс удачно завершен!</translation>
     </message>
     <message>
@@ -2935,7 +2935,7 @@ If you think this is a bug please report it.</source>
         <translation>Не найден привод CD/DVD</translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation>Процесс удачно завершен!</translation>
     </message>
     <message utf8="true">
@@ -3001,7 +3001,7 @@ If you think this is a bug please report it.</source>
         <translation>Вы вставили диск DVD+RW, однако ваш привод CD/DVD неспособен записывать на DVD+RW диски.</translation>
     </message>
     <message>
-        <source>succesfully found in device.</source>
+        <source>successfully found in device.</source>
         <translation>успешно найдены в устройстве.</translation>
     </message>
     <message utf8="true">
@@ -3208,7 +3208,7 @@ Overwriting the</source>
         <translation>История:</translation>
     </message>
     <message>
-        <source>Automatically remove non-existant images from History display on restart</source>
+        <source>Automatically remove non-existent images from History display on restart</source>
         <translation>Автоматическое удаление несуществующих образов из истории отображения при перезапуске</translation>
     </message>
     <message>

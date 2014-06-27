@@ -473,7 +473,7 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">podziel obraz</translation>
     </message>
     <message>
-        <source>merge splitted image</source>
+        <source>merge split image</source>
         <translation type="obsolete">połącz podzielony obraz</translation>
     </message>
     <message>
@@ -725,11 +725,11 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">AcetoneISO2::Zapisz połączony obraz</translation>
     </message>
     <message>
-        <source>Open Image to be splitted</source>
+        <source>Open Image to be split</source>
         <translation>Otwórz obraz do podziału</translation>
     </message>
     <message>
-        <source>AcetoneISO2::Select Folder where the image will be splitted</source>
+        <source>AcetoneISO2::Select Folder where the image will be split</source>
         <translation type="obsolete">AcetoneISO2::Wybierz folder, w którym obraz ma być podzielony</translation>
     </message>
     <message>
@@ -894,7 +894,7 @@ W każdym razie możesz nagrać go później za pomocą AcetoneISO2 używając n
     </message>
     <message>
         <source>Do you want to do a Fast format? (highly recommended)
-Clicking No will take a lot of time but will delete fisically the files on cd.</source>
+Clicking No will take a lot of time but will delete physically the files on cd.</source>
         <translation type="obsolete">Czy chcesz wykonać szybkie kasowanie? (wysoce rekomendowane)
 Klikając &apos;nie&apos; zajmnie ci to więcej czasu, ale dane zostaną fizycznie usunięte z cd.</translation>
     </message>
@@ -904,7 +904,7 @@ Klikając &apos;nie&apos; zajmnie ci to więcej czasu, ale dane zostaną fizyczn
     </message>
     <message>
         <source>Do you want to do a Fast format? (highly recommended)
-Clicking No will take a lot of time but will delete fisically the files on dvd.</source>
+Clicking No will take a lot of time but will delete physically the files on dvd.</source>
         <translation type="obsolete">Czy chcesz wykonać szybkie kasowanie? (wysoce rekomendowane)
 Klikając &apos;nie&apos; zajmnie ci to więcej czasu, ale dane zostaną fizycznie usunięte z dvd.</translation>
     </message>
@@ -913,7 +913,7 @@ Klikając &apos;nie&apos; zajmnie ci to więcej czasu, ale dane zostaną fizyczn
         <translation type="obsolete">nie znaleziono formatu dvd+rw w /usr/bin</translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation>Proces zakończono pomyślnie!</translation>
     </message>
     <message>
@@ -947,7 +947,7 @@ Cliccando SI (yes) accettate in automatico la licenza Freeware di Poweriso.</tra
         <translation type="obsolete">Odmontowano obraz DMG</translation>
     </message>
     <message>
-        <source>Image succesfully merged</source>
+        <source>Image successfully merged</source>
         <translation>Obraz połączony pomyślnie</translation>
     </message>
     <message>
@@ -1017,7 +1017,7 @@ Pamiętaj: ten program nie działa w systemie 64bit. Pobierz program IAT dla swo
         <translation type="obsolete">podziel obraz na X części</translation>
     </message>
     <message>
-        <source>merge your splitted image</source>
+        <source>merge your split image</source>
         <translation type="obsolete">połącz podzielony obraz</translation>
     </message>
     <message>
@@ -1169,7 +1169,7 @@ Pamiętaj: ten program nie działa w systemie 64bit. Pobierz program IAT dla swo
         <translation type="obsolete">podręcznik znajdziesz tutaj: http://www.acetoneteam.org/faq.html</translation>
     </message>
     <message>
-        <source>Operation succesfully finished!</source>
+        <source>Operation successfully finished!</source>
         <translation type="unfinished">Operacja zakończona sukcesem!</translation>
     </message>
     <message>
@@ -1185,7 +1185,7 @@ a) aktywowałeś fuse?przejdź tutaj i przeczytaj część c  http://www.acetone
 b) może obraz jest wielosektorowy? Spróbuj go przekonwertować.</translation>
     </message>
     <message>
-        <source>Operation succesfully finished!
+        <source>Operation successfully finished!
 To mount the converted file, open a terminal and run as root:
 modprobe hfsplus
 mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
@@ -1292,7 +1292,7 @@ b) może obraz jest wielosektorowy? Spróbuj go przekonwertować w zakładce kon
         <translation>Podział</translation>
     </message>
     <message>
-        <source>Merge Splitted Image</source>
+        <source>Merge Split Image</source>
         <translation>Połącz podzielony obraz</translation>
     </message>
     <message>
@@ -1431,7 +1431,7 @@ Sprawdź czy wymagane jest hasło administratora.</translation>
         <translation>Upewnij się, że dysk DVD jest w napędzie i naciśnij OK.</translation>
     </message>
     <message>
-        <source>Encoding Pass 1 has succesfully finished.
+        <source>Encoding Pass 1 has successfully finished.
 Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
         <translation>Kodowanie jednoprzebiegowe zakończone.
 Drugi przebieg zaraz zostanie wykonany. W następnym dialogu wybierz bitrate i miejsce zapisania pliku.</translation>
@@ -2042,7 +2042,7 @@ Czy chcesz mimo to kontynuować?</translation>
         <translation>AcetoneISO::Wprowadź punkt montowania cd/dvd</translation>
     </message>
     <message>
-        <source>AcetoneISO::Inser cd/dvd device</source>
+        <source>AcetoneISO::Insert cd/dvd device</source>
         <translation>AcetoneISO::Wstaw urządzenie cd/dvd</translation>
     </message>
     <message>
@@ -2058,7 +2058,7 @@ Czy chcesz mimo to kontynuować?</translation>
         <translation>AcetoneISO2::Zapisz plik tekstowy Md5</translation>
     </message>
     <message>
-        <source>Operation succesfully finished!
+        <source>Operation successfully finished!
 Find the file in </source>
         <translation>Operacja zakończona sukcesem!
 Plik znajdziesz w</translation>
@@ -2477,7 +2477,7 @@ Clear History?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>All images in History fisically exist!</source>
+        <source>All images in History physically exist!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2487,7 +2487,7 @@ I&apos;ll remove it from history display.</source>
     </message>
     <message>
         <source>
-This will remove it from history and fisically delete it.</source>
+This will remove it from history and physically delete it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2717,7 +2717,7 @@ However You can burn it later with AcetoneISO burning tools!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Removes all non-existant images from History</source>
+        <source>Removes all non-existent images from History</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2830,7 +2830,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation type="unfinished">Proces zakończono pomyślnie!</translation>
     </message>
     <message>
@@ -2888,7 +2888,7 @@ Please insert an empty CD-R/RW disc or blank the CD-RW with the appropriate Acet
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>succesfully found in device.</source>
+        <source>successfully found in device.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -3033,7 +3033,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>succesfully found in device.</source>
+        <source>successfully found in device.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -3042,7 +3042,7 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation type="unfinished">Proces zakończono pomyślnie!</translation>
     </message>
     <message>
@@ -3153,7 +3153,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>CD-RW succesfully found in device.</source>
+        <source>CD-RW successfully found in device.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -3162,7 +3162,7 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation type="unfinished">Proces zakończono pomyślnie!</translation>
     </message>
     <message>
@@ -3235,7 +3235,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Process Succesfully Finished!</source>
+        <source>Process Successfully Finished!</source>
         <translation type="unfinished">Proces zakończono pomyślnie!</translation>
     </message>
     <message utf8="true">
@@ -3296,7 +3296,7 @@ If you think this is a bug please report it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>succesfully found in device.</source>
+        <source>successfully found in device.</source>
         <translation type="unfinished"></translation>
     </message>
     <message utf8="true">
@@ -3511,7 +3511,7 @@ Najpierw odmontuj jakiś obraz!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Automatically remove non-existant images from History display on restart</source>
+        <source>Automatically remove non-existent images from History display on restart</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
