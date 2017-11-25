@@ -16,7 +16,7 @@
 #include"options.h"
 #include"acetoneiso.h"
 //#include"../acetoneiso.h"
-#include <QtGui> 
+#include <QtWidgets>
 void optionsDiag::optionss()
 {
   
