@@ -1,4 +1,9 @@
 add_manpage
+add_desktop_keywords
 remove_defunct_homepage
+qt5_port
+youtube_dl_system
+replace_poweriso
+update_forms
 correct-spelling-errors
 translate
