@@ -1,8 +1,8 @@
 CONFIG += qt
 TEMPLATE = app
-TARGET = 
+TARGET = acetoneiso
 DEPENDPATH += .
-INCLUDEPATH += .
+INCLUDEPATH += . /usr/include/phonon4qt5/KDE
 
 # Input
 HEADERS += sources/acetoneiso.h \
@@ -57,10 +57,10 @@ SOURCES += sources/acetoneiso.cpp sources/main.cpp sources/options.cpp sources/a
 
 RESOURCES = acetoneiso.qrc
 
-#QT += phonon
+#LIBS += -lphonon4qt5
 QT += dbus
 #QT += svg
-QT += webkit
+QT += webkitwidgets
 
 #install#
     target.path = /usr/bin
@@ -83,9 +83,13 @@ TRANSLATIONS = locale/acetoneiso_ca.ts \
 		locale/acetoneiso_fr.ts \
 		locale/acetoneiso_he.ts \
 		locale/acetoneiso_hu.ts \
+		locale/acetoneiso_id.ts \
 		locale/acetoneiso_it.ts \
+		locale/acetoneiso_ja.ts \
 		locale/acetoneiso_ky.ts \
 		locale/acetoneiso_ms.ts \
+		locale/acetoneiso_nn.ts \
+		locale/acetoneiso_oc.ts \
 		locale/acetoneiso_pl.ts \
 		locale/acetoneiso_pt.ts \
 		locale/acetoneiso_pt_BR.ts \
@@ -93,6 +97,7 @@ TRANSLATIONS = locale/acetoneiso_ca.ts \
 		locale/acetoneiso_ru.ts \
 		locale/acetoneiso_si.ts \
 		locale/acetoneiso_sk.ts \
+		locale/acetoneiso_sr.ts \
 		locale/acetoneiso_ta.ts \
 		locale/acetoneiso_tr.ts \
 		locale/acetoneiso_ug.ts \

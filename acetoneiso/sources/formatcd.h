@@ -87,7 +87,7 @@ msgBox.exec();
 if (msgBox.clickedButton() == connectButton) {
    umountcheck();
    bool ok;
-   int i = QInputDialog::getInteger(this, tr("AcetoneISO::Erase Speed"),tr("Please insert the erasing speed:"), 4, 2, 16, 2, &ok);
+   int i = QInputDialog::getInt(this, tr("AcetoneISO::Erase Speed"),tr("Please insert the erasing speed:"), 4, 2, 16, 2, &ok);
 	if (!ok) {
 	   }
 	else {

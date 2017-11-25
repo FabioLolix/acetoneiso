@@ -1,228 +1,11 @@
 Correct some spelling errors in the upstream files
 
 Author: Nick Andrik <nick.andrik@gmail.com>
-Index: b/acetoneiso/locale/acetoneiso_cs.ts
-===================================================================
---- a/acetoneiso/locale/acetoneiso_cs.ts
-+++ b/acetoneiso/locale/acetoneiso_cs.ts
-@@ -650,15 +650,15 @@
-         <translation type="obsolete">AcetoneISO2::Uložit spojený Image</translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation>Proces zdárně dokončen!</translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!</source>
-+        <source>Operation successfully finished!</source>
-         <translation>Operace zdárně dokončena!</translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!
-+        <source>Operation successfully finished!
- To mount the converted file, open a terminal and run as root:
- modprobe hfsplus
- mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
-@@ -668,7 +668,7 @@
- mount -t hfsplus -o loop &lt;prevedeny_soubor.img&gt; /adresar_kam_pripojit</translation>
-     </message>
-     <message>
--        <source>Image succesfully merged</source>
-+        <source>Image successfully merged</source>
-         <translation>Image zdárně spojen</translation>
-     </message>
-     <message>
-@@ -700,11 +700,11 @@
-         <translation>vyberte image pro smazazání</translation>
-     </message>
-     <message>
--        <source>Open Image to be splitted</source>
-+        <source>Open Image to be split</source>
-         <translation>Otevřít Image pro rozdělení</translation>
-     </message>
-     <message>
--        <source>AcetoneISO2::Select Folder where the image will be splitted</source>
-+        <source>AcetoneISO2::Select Folder where the image will be split</source>
-         <translation type="obsolete">AcetoneISO::Určete kam rozdělit Image</translation>
-     </message>
-     <message>
-@@ -812,7 +812,7 @@
-         <translation>Rozdělit</translation>
-     </message>
-     <message>
--        <source>Merge Splitted Image</source>
-+        <source>Merge Split Image</source>
-         <translation>Spojit rozdělený Image</translation>
-     </message>
-     <message>
-@@ -952,7 +952,7 @@
-         <translation>Ujistěte se že jste vložili DVD disk do mechaniky a stiskněte OK.</translation>
-     </message>
-     <message>
--        <source>Encoding Pass 1 has succesfully finished.
-+        <source>Encoding Pass 1 has successfully finished.
- Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
-         <translation>Kódování Pass 1 dokončeno.
- Pass 2 bude následně dokončeno. Vybete datový tok videa a poté kam uložit video.</translation>
-@@ -1521,7 +1521,7 @@
-         <translation>Vyberte adresář pro odpojení</translation>
-     </message>
-     <message>
--        <source>AcetoneISO::Inser cd/dvd device</source>
-+        <source>AcetoneISO::Insert cd/dvd device</source>
-         <translation>AcetoneISO::Vložte CD/DVD</translation>
-     </message>
-     <message>
-@@ -1537,7 +1537,7 @@
-         <translation>AcetoneISO::Uložit Md5 do txt souboru</translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!
-+        <source>Operation successfully finished!
- Find the file in </source>
-         <translation>Operace zdárně dokončena!
- Soubor naleznete v </translation>
-@@ -1863,7 +1863,7 @@
-         <translation>Historie:</translation>
-     </message>
-     <message>
--        <source>Remove non-existant images from History</source>
-+        <source>Remove non-existent images from History</source>
-         <translation type="obsolete">Odstranit neexistující Image z Historie</translation>
-     </message>
-     <message>
-@@ -1907,7 +1907,7 @@
-         <translation>Databáze nastavena na:</translation>
-     </message>
-     <message>
--        <source>All images in History fisically exist!</source>
-+        <source>All images in History physically exist!</source>
-         <translation>Všechny Image v Historii fyzicky existují!</translation>
-     </message>
-     <message>
-@@ -1918,7 +1918,7 @@
-     </message>
-     <message>
-         <source>
--This will remove it from history and fisically delete it.</source>
-+This will remove it from history and physically delete it.</source>
-         <translation>
- Toto odstraní z Historie i fyzicky z disku.</translation>
-     </message>
-@@ -2193,7 +2193,7 @@
-         <translation>Smazat</translation>
-     </message>
-     <message>
--        <source>Removes all non-existant images from History</source>
-+        <source>Removes all non-existent images from History</source>
-         <translation>Odstranit všechny neexistující Image z Historie</translation>
-     </message>
-     <message>
-@@ -2326,7 +2326,7 @@
-         <translation type="obsolete">Tento disk není CD-RW. Prosím vložte CD-RW disk.</translation>
-     </message>
-     <message>
--        <source>CD-RW succesfully found in device.</source>
-+        <source>CD-RW successfully found in device.</source>
-         <translation type="obsolete">CD-RW nalezeno v jednotce.</translation>
-     </message>
-     <message>
-@@ -2336,7 +2336,7 @@
- Jste si jisti?</translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation>Proces zdárně dokončen!</translation>
-     </message>
-     <message>
-@@ -2420,7 +2420,7 @@
- Prosím vložte prázdný CD-R/RW disk nebo jej vymažte pomocí AcetoneISO.</translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation>nalezeno v jednotce.</translation>
-     </message>
-     <message>
-@@ -2627,7 +2627,7 @@
-         <translation type="obsolete">Vložili jste DVD+RW disk, bohužel vaše CD/DVD jednotka nepodporuje zápis na DVD+RW disky.</translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation>nalezeno v jednotce.</translation>
-     </message>
-     <message>
-@@ -2655,7 +2655,7 @@
-         <translation type="obsolete">je nejjednodušší a nejbezpečnější věc.</translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation>Proces zdárně dokončen!</translation>
-     </message>
-     <message>
-@@ -2782,7 +2782,7 @@
-         <translation>Tento disk není CD-RW. Prosím vložte CD-RW disk.</translation>
-     </message>
-     <message>
--        <source>CD-RW succesfully found in device.</source>
-+        <source>CD-RW successfully found in device.</source>
-         <translation>CD-RW nalezeno v jednotce.</translation>
-     </message>
-     <message>
-@@ -2792,7 +2792,7 @@
- Jste si jisti?</translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation>Proces zdárně dokončen!</translation>
-     </message>
-     <message>
-@@ -2893,7 +2893,7 @@
-         <translation type="obsolete">Tento disk není CD-RW. Prosím vložte CD-RW disk.</translation>
-     </message>
-     <message>
--        <source>CD-RW succesfully found in device.</source>
-+        <source>CD-RW successfully found in device.</source>
-         <translation type="obsolete">CD-RW nalezeno v jednotce.</translation>
-     </message>
-     <message>
-@@ -2903,7 +2903,7 @@
- Jste si jistý?</translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation>Proces zdárně dokončen!</translation>
-     </message>
-     <message utf8="true">
-@@ -2989,7 +2989,7 @@
-         <translation>Vložili jste DVD+RW disk, bohužel vaše CD/DVD jednotka nepodporuje zápis na DVD+RW disky.</translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation>nalezeno v jednotce.</translation>
-     </message>
-     <message utf8="true">
-@@ -3203,7 +3203,7 @@
-         <translation>Historie:</translation>
-     </message>
-     <message>
--        <source>Automatically remove non-existant images from History display on restart</source>
-+        <source>Automatically remove non-existent images from History display on restart</source>
-         <translation>Automaticky odstranit neexistující Image z Historie při restartu</translation>
-     </message>
-     <message>
 Index: b/CHANGELOG
 ===================================================================
 --- a/CHANGELOG
 +++ b/CHANGELOG
-@@ -171,9 +171,9 @@
+@@ -171,9 +171,9 @@ Version 2.0.0  24/01/2008
  - added support for localitazion languages: english,italian,polish(jarek),spanish(david palacio)
  - added Backup CD-Audio function
  - removed burning functions | will be back in future?
@@ -234,7 +17,7 @@ Index: b/CHANGELOG
  - added a new "options" tab
  - added option to let the user set an ID when creating an ISO from folder
  - added option to set nautilus file manager as default
-@@ -312,7 +312,7 @@
+@@ -312,7 +312,7 @@ Version 6.5.1 Nano 06/11/2006
   Version 5.0 Ultimate 12/09/2006
    - New GUI. It is now good looking,more functional.
    - Split ISO totally rewritten. It is now possible to choose exactly in MegaByte the dimension
@@ -247,7 +30,7 @@ Index: b/README
 ===================================================================
 --- a/README
 +++ b/README
-@@ -54,7 +54,7 @@
+@@ -54,7 +54,7 @@ c) it is now time to add your user to fu
     chmod o+rw /dev/fuse
     addgroup <your-user> fuse  (example: "addgroup johndoe fuse")
  
@@ -256,2230 +39,6 @@ Index: b/README
  
  
  x) if you want to uninstall AcetoneISO,
-Index: b/acetoneiso/locale/acetoneiso_da.ts
-===================================================================
---- a/acetoneiso/locale/acetoneiso_da.ts
-+++ b/acetoneiso/locale/acetoneiso_da.ts
-@@ -288,7 +288,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -447,7 +447,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!
-+        <source>Operation successfully finished!
- To mount the converted file, open a terminal and run as root:
- modprobe hfsplus
- mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
-@@ -650,7 +650,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>AcetoneISO::Inser cd/dvd device</source>
-+        <source>AcetoneISO::Insert cd/dvd device</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -680,12 +680,12 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!
-+        <source>Operation successfully finished!
- Find the file in </source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Image succesfully merged</source>
-+        <source>Image successfully merged</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -736,7 +736,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Open Image to be splitted</source>
-+        <source>Open Image to be split</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -845,7 +845,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Encoding Pass 1 has succesfully finished.
-+        <source>Encoding Pass 1 has successfully finished.
- Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
-         <translation type="unfinished"></translation>
-     </message>
-@@ -1042,7 +1042,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Merge Splitted Image</source>
-+        <source>Merge Split Image</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -1341,7 +1341,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>All images in History fisically exist!</source>
-+        <source>All images in History physically exist!</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -1351,7 +1351,7 @@
-     </message>
-     <message>
-         <source>
--This will remove it from history and fisically delete it.</source>
-+This will remove it from history and physically delete it.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -1457,7 +1457,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!</source>
-+        <source>Operation successfully finished!</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -1589,7 +1589,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Removes all non-existant images from History</source>
-+        <source>Removes all non-existent images from History</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -1710,7 +1710,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -1768,7 +1768,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -1913,7 +1913,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -1922,7 +1922,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -2033,7 +2033,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>CD-RW succesfully found in device.</source>
-+        <source>CD-RW successfully found in device.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -2042,7 +2042,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -2115,7 +2115,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message utf8="true">
-@@ -2176,7 +2176,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message utf8="true">
-@@ -2366,7 +2366,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Automatically remove non-existant images from History display on restart</source>
-+        <source>Automatically remove non-existent images from History display on restart</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-Index: b/acetoneiso/locale/acetoneiso_de.ts
-===================================================================
---- a/acetoneiso/locale/acetoneiso_de.ts
-+++ b/acetoneiso/locale/acetoneiso_de.ts
-@@ -642,15 +642,15 @@
-         <translation type="obsolete">AcetoneISO::zusammen gefügtes Abbild speichern</translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation>Die Bearbeitung wurde erfolgreich abgeschlossen.</translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!</source>
-+        <source>Operation successfully finished!</source>
-         <translation type="unfinished">Operation erfolgreich abgeschlossen!</translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!
-+        <source>Operation successfully finished!
- To mount the converted file, open a terminal and run as root:
- modprobe hfsplus
- mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
-@@ -660,7 +660,7 @@
- mount -t mount -t hfsplus -o loop &lt;umgewandeltes-abbild.img&gt; /gewünschter_Ordner</translation>
-     </message>
-     <message>
--        <source>Image succesfully merged</source>
-+        <source>Image successfully merged</source>
-         <translation>Das Abbild wurde erfolgreich zusammengefügt.</translation>
-     </message>
-     <message>
-@@ -692,11 +692,11 @@
-         <translation>Bitte wählen Sie ein Abbild zum Löschen aus.</translation>
-     </message>
-     <message>
--        <source>Open Image to be splitted</source>
-+        <source>Open Image to be split</source>
-         <translation>Abbild zum Teilen öffnen</translation>
-     </message>
-     <message>
--        <source>AcetoneISO2::Select Folder where the image will be splitted</source>
-+        <source>AcetoneISO2::Select Folder where the image will be split</source>
-         <translation type="obsolete">AcetoneISO2::Ziel ordner für die Abbildzerteilung auswählen</translation>
-     </message>
-     <message>
-@@ -804,7 +804,7 @@
-         <translation>Teilen</translation>
-     </message>
-     <message>
--        <source>Merge Splitted Image</source>
-+        <source>Merge Split Image</source>
-         <translation>Geteiltes Abbild zusammenfügen</translation>
-     </message>
-     <message>
-@@ -944,7 +944,7 @@
-         <translation>Bitte vergewissern Sie sich, dass sich die DVD im Laufwerk befindet und drücken Sie anschließend auf „OK“.</translation>
-     </message>
-     <message>
--        <source>Encoding Pass 1 has succesfully finished.
-+        <source>Encoding Pass 1 has successfully finished.
- Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
-         <translation>Der erste Teil der Verschlüsselung wurde erfolgreich abgeschlossen.
- Die zweite Teil wird gerade abgearbeitet. Bitte geben Sie im nächsten Fenster die Bitrate sowie den Speicherort für das Video ein.</translation>
-@@ -1511,7 +1511,7 @@
-         <translation>AcetoneISO::Auszuhängenden Ordner auswählen</translation>
-     </message>
-     <message>
--        <source>AcetoneISO::Inser cd/dvd device</source>
-+        <source>AcetoneISO::Insert cd/dvd device</source>
-         <translation>AcetoneISO::Pfad zum CD/DVD-Laufwerk</translation>
-     </message>
-     <message>
-@@ -1527,7 +1527,7 @@
-         <translation>AcetoneISO::MD5-Prüfsumme (Textdatei) speichern</translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!
-+        <source>Operation successfully finished!
- Find the file in </source>
-         <translation>Die Bearbeitung wurde erfolgreich abgeschlossen.
- Die Datei befindet sich in </translation>
-@@ -1868,7 +1868,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>All images in History fisically exist!</source>
-+        <source>All images in History physically exist!</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -1878,7 +1878,7 @@
-     </message>
-     <message>
-         <source>
--This will remove it from history and fisically delete it.</source>
-+This will remove it from history and physically delete it.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -2108,7 +2108,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Removes all non-existant images from History</source>
-+        <source>Removes all non-existent images from History</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -2221,7 +2221,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished">Die Bearbeitung wurde erfolgreich abgeschlossen.</translation>
-     </message>
-     <message>
-@@ -2279,7 +2279,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -2424,7 +2424,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -2433,7 +2433,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished">Die Bearbeitung wurde erfolgreich abgeschlossen.</translation>
-     </message>
-     <message>
-@@ -2544,7 +2544,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>CD-RW succesfully found in device.</source>
-+        <source>CD-RW successfully found in device.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -2553,7 +2553,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished">Die Bearbeitung wurde erfolgreich abgeschlossen.</translation>
-     </message>
-     <message>
-@@ -2626,7 +2626,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished">Die Bearbeitung wurde erfolgreich abgeschlossen.</translation>
-     </message>
-     <message utf8="true">
-@@ -2687,7 +2687,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message utf8="true">
-@@ -2897,7 +2897,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Automatically remove non-existant images from History display on restart</source>
-+        <source>Automatically remove non-existent images from History display on restart</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-Index: b/acetoneiso/locale/acetoneiso_es.ts
-===================================================================
---- a/acetoneiso/locale/acetoneiso_es.ts
-+++ b/acetoneiso/locale/acetoneiso_es.ts
-@@ -445,7 +445,7 @@
-         <translation type="obsolete">Dividir imagen</translation>
-     </message>
-     <message>
--        <source>merge splitted image</source>
-+        <source>merge split image</source>
-         <translation type="obsolete">Unir imagen dividida</translation>
-     </message>
-     <message>
-@@ -697,11 +697,11 @@
-         <translation type="obsolete">AcetoneISO2::Guardar imagen unida</translation>
-     </message>
-     <message>
--        <source>Open Image to be splitted</source>
-+        <source>Open Image to be split</source>
-         <translation>Seleccione imagen a dividir</translation>
-     </message>
-     <message>
--        <source>AcetoneISO2::Select Folder where the image will be splitted</source>
-+        <source>AcetoneISO2::Select Folder where the image will be split</source>
-         <translation type="obsolete">AcetoneISO2::Seleccione la carpeta donde la imagen será dividida</translation>
-     </message>
-     <message>
-@@ -860,7 +860,7 @@
-     </message>
-     <message>
-         <source>Do you want to do a Fast format? (highly recommended)
--Clicking No will take a lot of time but will delete fisically the files on cd.</source>
-+Clicking No will take a lot of time but will delete physically the files on cd.</source>
-         <translation type="obsolete">¿Quiere hacer un formateo rápido? (recomendado)
- De otra manera tomará mucho tiempo pero se borrarán físicamente los archivos CD.</translation>
-     </message>
-@@ -870,7 +870,7 @@
-     </message>
-     <message>
-         <source>Do you want to do a Fast format? (highly recommended)
--Clicking No will take a lot of time but will delete fisically the files on dvd.</source>
-+Clicking No will take a lot of time but will delete physically the files on dvd.</source>
-         <translation type="obsolete">¿Quiere hacer un formateo rápido? (recomendado)
- De otra manera tomará mucho tiempo pero se borrarán físicamente los archivos DVD.</translation>
-     </message>
-@@ -879,7 +879,7 @@
-         <translation type="obsolete">No se encontró dvd+rwformat en /usr/bin</translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation>¡Proceso terminado exitosamente!</translation>
-     </message>
-     <message>
-@@ -907,7 +907,7 @@
-         <translation type="obsolete">Imagen DMG desmontada</translation>
-     </message>
-     <message>
--        <source>Image succesfully merged</source>
-+        <source>Image successfully merged</source>
-         <translation>Imagen unida exitosamente</translation>
-     </message>
-     <message>
-@@ -953,7 +953,7 @@
-         <translation> no puede ser montado</translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!
-+        <source>Operation successfully finished!
- To mount the converted file, open a terminal and run as root:
- modprobe hfsplus
- mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
-@@ -1007,7 +1007,7 @@
-         <translation>Dividir</translation>
-     </message>
-     <message>
--        <source>Merge Splitted Image</source>
-+        <source>Merge Split Image</source>
-         <translation>Unir imagen dividia</translation>
-     </message>
-     <message>
-@@ -1085,7 +1085,7 @@
-         <translation>Por favor asegúrese de que el DVD está dentro del dispositivo y presione OK.</translation>
-     </message>
-     <message>
--        <source>Encoding Pass 1 has succesfully finished.
-+        <source>Encoding Pass 1 has successfully finished.
- Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
-         <translation>La pasada 1 ha concluido exitosamente.
- Ahora se procederá con la pasada 1. Por favor eliga el bitrate en el siguiente cuadro de diálogo y escoga donde guardar el video.</translation>
-@@ -1596,7 +1596,7 @@
-         <translation>AcetoneISO::Seleccione carpeta a desmontar</translation>
-     </message>
-     <message>
--        <source>AcetoneISO::Inser cd/dvd device</source>
-+        <source>AcetoneISO::Insert cd/dvd device</source>
-         <translation>AcetoneISO::Insertar dispositivo CD/DVD</translation>
-     </message>
-     <message>
-@@ -1613,7 +1613,7 @@
-         <translation>AcetoneISO::Guardar archivo de texto MD5</translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!
-+        <source>Operation successfully finished!
- Find the file in </source>
-         <translation>Operacion terminada exitosamente!
- Encuentre el archivo en </translation>
-@@ -1913,7 +1913,7 @@
-         <translation type="unfinished">Base de datos puesta como:</translation>
-     </message>
-     <message>
--        <source>All images in History fisically exist!</source>
-+        <source>All images in History physically exist!</source>
-         <translation>¡Todas las imágenes en el historial existen físicamente!</translation>
-     </message>
-     <message>
-@@ -1924,7 +1924,7 @@
-     </message>
-     <message>
-         <source>
--This will remove it from history and fisically delete it.</source>
-+This will remove it from history and physically delete it.</source>
-         <translation>
- Ésto la removera del historial y la borrará físicamente.</translation>
-     </message>
-@@ -2042,7 +2042,7 @@
- selection-background-color: rgb(85, 0, 255);</translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!</source>
-+        <source>Operation successfully finished!</source>
-         <translation>Operación terminada exitosamente!</translation>
-     </message>
-     <message>
-@@ -2187,7 +2187,7 @@
-         <translation>Limpiar</translation>
-     </message>
-     <message>
--        <source>Removes all non-existant images from History</source>
-+        <source>Removes all non-existent images from History</source>
-         <translation>Remueve todas las imágenes no existentes del historial</translation>
-     </message>
-     <message>
-@@ -2310,7 +2310,7 @@
-         <translation>No se encontró un dispositivo CD/DVD</translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation>¡Proceso terminado exitosamente!</translation>
-     </message>
-     <message>
-@@ -2374,7 +2374,7 @@
- Por favor inserte un disco CD-R/RW vacio o borre el CD-RW con la herramienta de borrado apropiada de AcetoneISO.</translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation>satisfactoriamente encontrado en el dispositivo.</translation>
-     </message>
-     <message>
-@@ -2529,7 +2529,7 @@
-         <translation>Usted insertó un </translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation>satisfactoriamente encontrado en el dispositivo.</translation>
-     </message>
-     <message>
-@@ -2539,7 +2539,7 @@
- ¿Está seguro?</translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation>¡Proceso terminado exitosamente!</translation>
-     </message>
-     <message>
-@@ -2654,7 +2654,7 @@
-         <translation>El disco no es un CD-RW. Por favor inserte un disco CD-RW.</translation>
-     </message>
-     <message>
--        <source>CD-RW succesfully found in device.</source>
-+        <source>CD-RW successfully found in device.</source>
-         <translation>CD-RW satisfactoriamente encontrado en el dispositivo.</translation>
-     </message>
-     <message>
-@@ -2664,7 +2664,7 @@
- ¿Está seguro?</translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation>¡Proceso terminado exitosamente!</translation>
-     </message>
-     <message>
-@@ -2743,7 +2743,7 @@
-         <translation>No se encontró un dispositivo CD/DVD</translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation>¡Proceso terminado exitosamente!</translation>
-     </message>
-     <message utf8="true">
-@@ -2809,7 +2809,7 @@
-         <translation>Insertó un disco DVD+RW, sin embargo, su dispositivo CD/DVD es incapaz de escribir en discos DVD+RW.</translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation>satisfactoriamente encontrado en el dispositivo.</translation>
-     </message>
-     <message utf8="true">
-@@ -3007,7 +3007,7 @@
-         <translation>Historial:</translation>
-     </message>
-     <message>
--        <source>Automatically remove non-existant images from History display on restart</source>
-+        <source>Automatically remove non-existent images from History display on restart</source>
-         <translation>Remover automáticamente al reiniciar las imágenes no existentes del historial</translation>
-     </message>
-     <message>
-Index: b/acetoneiso/locale/acetoneiso_fr.ts
-===================================================================
---- a/acetoneiso/locale/acetoneiso_fr.ts
-+++ b/acetoneiso/locale/acetoneiso_fr.ts
-@@ -1616,15 +1616,15 @@
-         <translation type="obsolete">AcetoneISO2::Enregistrer image fusionnée</translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation>Traitement terminé !</translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!</source>
-+        <source>Operation successfully finished!</source>
-         <translation type="unfinished">Traitement terminé !</translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!
-+        <source>Operation successfully finished!
- To mount the converted file, open a terminal and run as root:
- modprobe hfsplus
- mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
-@@ -1634,7 +1634,7 @@
- mount -t hfsplus -o loop &lt;converted-image.img&gt; /dossier de votre choix</translation>
-     </message>
-     <message>
--        <source>Image succesfully merged</source>
-+        <source>Image successfully merged</source>
-         <translation>Image fusionnée avec succès !</translation>
-     </message>
-     <message>
-@@ -1674,11 +1674,11 @@
-         <translation>Sélectionner l&apos;image à supprimer</translation>
-     </message>
-     <message>
--        <source>Open Image to be splitted</source>
-+        <source>Open Image to be split</source>
-         <translation>Ouvrir l&apos;image à fractionner</translation>
-     </message>
-     <message>
--        <source>AcetoneISO2::Select Folder where the image will be splitted</source>
-+        <source>AcetoneISO2::Select Folder where the image will be split</source>
-         <translation type="obsolete">AcetoneISO2::Sélectionner le dossier où l&apos;image sera fractionnée</translation>
-     </message>
-     <message>
-@@ -1804,7 +1804,7 @@
-         <translation>Découper</translation>
-     </message>
-     <message>
--        <source>Merge Splitted Image</source>
-+        <source>Merge Split Image</source>
-         <translation>Fusionner une image découpée</translation>
-     </message>
-     <message>
-@@ -1893,7 +1893,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Encoding Pass 1 has succesfully finished.
-+        <source>Encoding Pass 1 has successfully finished.
- Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
-         <translation type="unfinished"></translation>
-     </message>
-@@ -2383,7 +2383,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>AcetoneISO::Inser cd/dvd device</source>
-+        <source>AcetoneISO::Insert cd/dvd device</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -2399,7 +2399,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!
-+        <source>Operation successfully finished!
- Find the file in </source>
-         <translation type="unfinished"></translation>
-     </message>
-@@ -2669,7 +2669,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>All images in History fisically exist!</source>
-+        <source>All images in History physically exist!</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -2679,7 +2679,7 @@
-     </message>
-     <message>
-         <source>
--This will remove it from history and fisically delete it.</source>
-+This will remove it from history and physically delete it.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -2909,7 +2909,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Removes all non-existant images from History</source>
-+        <source>Removes all non-existent images from History</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -3022,7 +3022,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished">Traitement terminé !</translation>
-     </message>
-     <message>
-@@ -3080,7 +3080,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -3225,7 +3225,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -3234,7 +3234,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished">Traitement terminé !</translation>
-     </message>
-     <message>
-@@ -3345,7 +3345,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>CD-RW succesfully found in device.</source>
-+        <source>CD-RW successfully found in device.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -3354,7 +3354,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished">Traitement terminé !</translation>
-     </message>
-     <message>
-@@ -3427,7 +3427,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished">Traitement terminé !</translation>
-     </message>
-     <message utf8="true">
-@@ -3488,7 +3488,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message utf8="true">
-@@ -3694,7 +3694,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Automatically remove non-existant images from History display on restart</source>
-+        <source>Automatically remove non-existent images from History display on restart</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-Index: b/acetoneiso/locale/acetoneiso_hu.ts
-===================================================================
---- a/acetoneiso/locale/acetoneiso_hu.ts
-+++ b/acetoneiso/locale/acetoneiso_hu.ts
-@@ -360,7 +360,7 @@
-         <translation type="obsolete">képfájl osztása</translation>
-     </message>
-     <message>
--        <source>merge splitted image</source>
-+        <source>merge split image</source>
-         <translation type="obsolete">osztott képfájlok osszeolvasztása</translation>
-     </message>
-     <message>
-@@ -552,7 +552,7 @@
-         <translation type="obsolete">képfájl felosztása X részre</translation>
-     </message>
-     <message>
--        <source>merge your splitted image</source>
-+        <source>merge your split image</source>
-         <translation type="obsolete">felosztott képfájlok összeolvasztása</translation>
-     </message>
-     <message>
-@@ -837,15 +837,15 @@
-         <translation type="obsolete">AcetoneISO2::Összeolvasztott kép mentése</translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation>Folyamat sikeresen befejeződött!</translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!</source>
-+        <source>Operation successfully finished!</source>
-         <translation type="unfinished">Művelet sikeresen befejeződött!</translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!
-+        <source>Operation successfully finished!
- To mount the converted file, open a terminal and run as root:
- modprobe hfsplus
- mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
-@@ -856,7 +856,7 @@
- &lt;átalakított-képfájl.img&gt; /kiválasztott_könyvtár</translation>
-     </message>
-     <message>
--        <source>Image succesfully merged</source>
-+        <source>Image successfully merged</source>
-         <translation>Képfájl sikeresen beolvasztva</translation>
-     </message>
-     <message>
-@@ -896,12 +896,12 @@
-         <translation>válaszd ki a törölni kívánt képfájlt</translation>
-     </message>
-     <message>
--        <source>Open Image to be splitted</source>
-+        <source>Open Image to be split</source>
-         <translation>Nyisd meg a képet darabolva 
- </translation>
-     </message>
-     <message>
--        <source>AcetoneISO2::Select Folder where the image will be splitted</source>
-+        <source>AcetoneISO2::Select Folder where the image will be split</source>
-         <translation type="obsolete">AcetoneISO2::válaszd ki a könyvtárt, ahová darabolni szeretnéd az képfájlt</translation>
-     </message>
-     <message>
-@@ -1023,7 +1023,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Merge Splitted Image</source>
-+        <source>Merge Split Image</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -1096,7 +1096,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Encoding Pass 1 has succesfully finished.
-+        <source>Encoding Pass 1 has successfully finished.
- Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
-         <translation type="unfinished"></translation>
-     </message>
-@@ -1578,7 +1578,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>AcetoneISO::Inser cd/dvd device</source>
-+        <source>AcetoneISO::Insert cd/dvd device</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -1594,7 +1594,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!
-+        <source>Operation successfully finished!
- Find the file in </source>
-         <translation type="unfinished"></translation>
-     </message>
-@@ -1868,7 +1868,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>All images in History fisically exist!</source>
-+        <source>All images in History physically exist!</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -1878,7 +1878,7 @@
-     </message>
-     <message>
-         <source>
--This will remove it from history and fisically delete it.</source>
-+This will remove it from history and physically delete it.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -2108,7 +2108,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Removes all non-existant images from History</source>
-+        <source>Removes all non-existent images from History</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -2221,7 +2221,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished">Folyamat sikeresen befejeződött!</translation>
-     </message>
-     <message>
-@@ -2279,7 +2279,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -2424,7 +2424,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -2433,7 +2433,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished">Folyamat sikeresen befejeződött!</translation>
-     </message>
-     <message>
-@@ -2544,7 +2544,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>CD-RW succesfully found in device.</source>
-+        <source>CD-RW successfully found in device.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -2553,7 +2553,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished">Folyamat sikeresen befejeződött!</translation>
-     </message>
-     <message>
-@@ -2626,7 +2626,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished">Folyamat sikeresen befejeződött!</translation>
-     </message>
-     <message utf8="true">
-@@ -2687,7 +2687,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message utf8="true">
-@@ -2881,7 +2881,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Automatically remove non-existant images from History display on restart</source>
-+        <source>Automatically remove non-existent images from History display on restart</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-Index: b/acetoneiso/locale/acetoneiso_it.ts
-===================================================================
---- a/acetoneiso/locale/acetoneiso_it.ts
-+++ b/acetoneiso/locale/acetoneiso_it.ts
-@@ -1710,7 +1710,7 @@
-         <translation type="unfinished">Dividi</translation>
-     </message>
-     <message>
--        <source>Merge Splitted Image</source>
-+        <source>Merge Split Image</source>
-         <translation type="unfinished">Unisci immagine divisa</translation>
-     </message>
-     <message>
-@@ -1949,11 +1949,11 @@
-         <translation type="obsolete">AcetoneISO2::Salva l&apos;immagine divisa</translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished">Processo terminato con successo!</translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!</source>
-+        <source>Operation successfully finished!</source>
-         <translation type="unfinished">Processo terminato con successo!</translation>
-     </message>
-     <message>
-@@ -1969,7 +1969,7 @@
- b)probabilmente l&apos;immagine è di tipo multisettore. Anzichè montarlo, prova a convertirlo sotto la voce &quot;Conversioni&quot;</translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!
-+        <source>Operation successfully finished!
- To mount the converted file, open a terminal and run as root:
- modprobe hfsplus
- mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
-@@ -1979,7 +1979,7 @@
- mount -t hfsplus -o loop &lt;imamgine_convertita.img&gt; /la_cartell_che_vuoi</translation>
-     </message>
-     <message>
--        <source>Image succesfully merged</source>
-+        <source>Image successfully merged</source>
-         <translation type="unfinished">L&apos;immagine è stata riunita con successo</translation>
-     </message>
-     <message>
-@@ -2019,11 +2019,11 @@
-         <translation type="unfinished">seleziona un&apos;immagine da cancellare</translation>
-     </message>
-     <message>
--        <source>Open Image to be splitted</source>
-+        <source>Open Image to be split</source>
-         <translation type="unfinished">Apri immmagine che deve essere divisa</translation>
-     </message>
-     <message>
--        <source>AcetoneISO2::Select Folder where the image will be splitted</source>
-+        <source>AcetoneISO2::Select Folder where the image will be split</source>
-         <translation type="obsolete">AcetoneISO2::Seleziona la cartella dove l&apos;immagine divisa verrà salvata</translation>
-     </message>
-     <message>
-@@ -2154,7 +2154,7 @@
-         <translation type="unfinished">Assicurati che il disco DVD sia inserito nella periferica e dopo clicca OK.</translation>
-     </message>
-     <message>
--        <source>Encoding Pass 1 has succesfully finished.
-+        <source>Encoding Pass 1 has successfully finished.
- Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
-         <translation type="unfinished">Il Pass 1 dell&apos;encoding è terminato.
- Il Pass 2 verrà ora eseguito. Scegli il bitrate nel prossimo dialogo e dopo scegli dove salvare il video.</translation>
-@@ -2692,7 +2692,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>AcetoneISO::Inser cd/dvd device</source>
-+        <source>AcetoneISO::Insert cd/dvd device</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -2708,7 +2708,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!
-+        <source>Operation successfully finished!
- Find the file in </source>
-         <translation type="unfinished"></translation>
-     </message>
-@@ -2976,7 +2976,7 @@
-         <translation type="obsolete">Svuota Display Cronologia</translation>
-     </message>
-     <message>
--        <source>Remove non-existant images from History</source>
-+        <source>Remove non-existent images from History</source>
-         <translation type="obsolete">Rimuovi immagini fisicamente inesistenti dalla Cronologia</translation>
-     </message>
-     <message>
-@@ -3021,7 +3021,7 @@
-         <translation type="unfinished">Database impostato a:</translation>
-     </message>
-     <message>
--        <source>All images in History fisically exist!</source>
-+        <source>All images in History physically exist!</source>
-         <translation type="unfinished">Le immagini della cronologia esistono tutte fisicamente!</translation>
-     </message>
-     <message>
-@@ -3032,7 +3032,7 @@
-     </message>
-     <message>
-         <source>
--This will remove it from history and fisically delete it.</source>
-+This will remove it from history and physically delete it.</source>
-         <translation type="unfinished">Quest&apos;azione lo rimuoverà dalla cronologia e lo cancellerà fisicamente.</translation>
-     </message>
-     <message>
-@@ -3287,7 +3287,7 @@
-         <translation type="unfinished">Pulisci</translation>
-     </message>
-     <message>
--        <source>Removes all non-existant images from History</source>
-+        <source>Removes all non-existent images from History</source>
-         <translation type="unfinished">Rimuove tutte le immagini dalla cronologia che sono fisicamente non più esistenti</translation>
-     </message>
-     <message>
-@@ -3420,7 +3420,7 @@
-         <translation type="obsolete">Il disco non è CD-RW. Inserisci un disco CD-RW.</translation>
-     </message>
-     <message>
--        <source>CD-RW succesfully found in device.</source>
-+        <source>CD-RW successfully found in device.</source>
-         <translation type="obsolete">CD-RW trovato con successo.</translation>
-     </message>
-     <message>
-@@ -3430,7 +3430,7 @@
- Sei sicuro?</translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished">Processo terminato con successo!</translation>
-     </message>
-     <message>
-@@ -3502,7 +3502,7 @@
- Inserisci un disco CD-R/RW vuoto oppure formatta il disco con l&apos;apposita funzione &quot;Formatta&quot; di AcetoneISO.</translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation type="unfinished">trovato con successo nella periferica.</translation>
-     </message>
-     <message>
-@@ -3714,7 +3714,7 @@
-         <translation type="obsolete">Sebbene tu abbia inserito un disco DVD+RW, la tua periferica CD/DVD non è in grado di scrivere su dischi DVD+RW.</translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation type="unfinished">trovato con successo nella periferica.</translation>
-     </message>
-     <message>
-@@ -3742,7 +3742,7 @@
-         <translation type="obsolete">è la cosa più semplice e sicura da fare.</translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished">Processo terminato con successo!</translation>
-     </message>
-     <message>
-@@ -3873,7 +3873,7 @@
-         <translation type="unfinished">Il disco non è CD-RW. Inserisci un disco CD-RW.</translation>
-     </message>
-     <message>
--        <source>CD-RW succesfully found in device.</source>
-+        <source>CD-RW successfully found in device.</source>
-         <translation type="unfinished">CD-RW trovato con successo.</translation>
-     </message>
-     <message>
-@@ -3883,7 +3883,7 @@
- Sei sicuro?</translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished">Processo terminato con successo!</translation>
-     </message>
-     <message>
-@@ -3984,7 +3984,7 @@
-         <translation type="obsolete">Il disco non è CD-RW. Inserisci un disco CD-RW.</translation>
-     </message>
-     <message>
--        <source>CD-RW succesfully found in device.</source>
-+        <source>CD-RW successfully found in device.</source>
-         <translation type="obsolete">CD-RW trovato con successo.</translation>
-     </message>
-     <message>
-@@ -3994,7 +3994,7 @@
- Sei sicuro?</translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished">Processo terminato con successo!</translation>
-     </message>
-     <message utf8="true">
-@@ -4080,7 +4080,7 @@
-         <translation type="unfinished">Sebbene tu abbia inserito un disco DVD+RW, la tua periferica CD/DVD non è in grado di scrivere su dischi DVD+RW.</translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation type="unfinished">trovato con successo nella periferica.</translation>
-     </message>
-     <message utf8="true">
-@@ -4295,7 +4295,7 @@
-         <translation type="unfinished">Cronologia:</translation>
-     </message>
-     <message>
--        <source>Automatically remove non-existant images from History display on restart</source>
-+        <source>Automatically remove non-existent images from History display on restart</source>
-         <translation type="unfinished">Rimuovi automaticamente immagini inesistenti dal display Cronologia al riavvio</translation>
-     </message>
-     <message>
-Index: b/acetoneiso/locale/acetoneiso_pl.ts
-===================================================================
---- a/acetoneiso/locale/acetoneiso_pl.ts
-+++ b/acetoneiso/locale/acetoneiso_pl.ts
-@@ -473,7 +473,7 @@
-         <translation type="obsolete">podziel obraz</translation>
-     </message>
-     <message>
--        <source>merge splitted image</source>
-+        <source>merge split image</source>
-         <translation type="obsolete">połącz podzielony obraz</translation>
-     </message>
-     <message>
-@@ -725,11 +725,11 @@
-         <translation type="obsolete">AcetoneISO2::Zapisz połączony obraz</translation>
-     </message>
-     <message>
--        <source>Open Image to be splitted</source>
-+        <source>Open Image to be split</source>
-         <translation>Otwórz obraz do podziału</translation>
-     </message>
-     <message>
--        <source>AcetoneISO2::Select Folder where the image will be splitted</source>
-+        <source>AcetoneISO2::Select Folder where the image will be split</source>
-         <translation type="obsolete">AcetoneISO2::Wybierz folder, w którym obraz ma być podzielony</translation>
-     </message>
-     <message>
-@@ -894,7 +894,7 @@
-     </message>
-     <message>
-         <source>Do you want to do a Fast format? (highly recommended)
--Clicking No will take a lot of time but will delete fisically the files on cd.</source>
-+Clicking No will take a lot of time but will delete physically the files on cd.</source>
-         <translation type="obsolete">Czy chcesz wykonać szybkie kasowanie? (wysoce rekomendowane)
- Klikając &apos;nie&apos; zajmnie ci to więcej czasu, ale dane zostaną fizycznie usunięte z cd.</translation>
-     </message>
-@@ -904,7 +904,7 @@
-     </message>
-     <message>
-         <source>Do you want to do a Fast format? (highly recommended)
--Clicking No will take a lot of time but will delete fisically the files on dvd.</source>
-+Clicking No will take a lot of time but will delete physically the files on dvd.</source>
-         <translation type="obsolete">Czy chcesz wykonać szybkie kasowanie? (wysoce rekomendowane)
- Klikając &apos;nie&apos; zajmnie ci to więcej czasu, ale dane zostaną fizycznie usunięte z dvd.</translation>
-     </message>
-@@ -913,7 +913,7 @@
-         <translation type="obsolete">nie znaleziono formatu dvd+rw w /usr/bin</translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation>Proces zakończono pomyślnie!</translation>
-     </message>
-     <message>
-@@ -947,7 +947,7 @@
-         <translation type="obsolete">Odmontowano obraz DMG</translation>
-     </message>
-     <message>
--        <source>Image succesfully merged</source>
-+        <source>Image successfully merged</source>
-         <translation>Obraz połączony pomyślnie</translation>
-     </message>
-     <message>
-@@ -1017,7 +1017,7 @@
-         <translation type="obsolete">podziel obraz na X części</translation>
-     </message>
-     <message>
--        <source>merge your splitted image</source>
-+        <source>merge your split image</source>
-         <translation type="obsolete">połącz podzielony obraz</translation>
-     </message>
-     <message>
-@@ -1169,7 +1169,7 @@
-         <translation type="obsolete">podręcznik znajdziesz tutaj: http://www.acetoneteam.org/faq.html</translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!</source>
-+        <source>Operation successfully finished!</source>
-         <translation type="unfinished">Operacja zakończona sukcesem!</translation>
-     </message>
-     <message>
-@@ -1185,7 +1185,7 @@
- b) może obraz jest wielosektorowy? Spróbuj go przekonwertować.</translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!
-+        <source>Operation successfully finished!
- To mount the converted file, open a terminal and run as root:
- modprobe hfsplus
- mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
-@@ -1292,7 +1292,7 @@
-         <translation>Podział</translation>
-     </message>
-     <message>
--        <source>Merge Splitted Image</source>
-+        <source>Merge Split Image</source>
-         <translation>Połącz podzielony obraz</translation>
-     </message>
-     <message>
-@@ -1431,7 +1431,7 @@
-         <translation>Upewnij się, że dysk DVD jest w napędzie i naciśnij OK.</translation>
-     </message>
-     <message>
--        <source>Encoding Pass 1 has succesfully finished.
-+        <source>Encoding Pass 1 has successfully finished.
- Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
-         <translation>Kodowanie jednoprzebiegowe zakończone.
- Drugi przebieg zaraz zostanie wykonany. W następnym dialogu wybierz bitrate i miejsce zapisania pliku.</translation>
-@@ -2042,7 +2042,7 @@
-         <translation>AcetoneISO::Wprowadź punkt montowania cd/dvd</translation>
-     </message>
-     <message>
--        <source>AcetoneISO::Inser cd/dvd device</source>
-+        <source>AcetoneISO::Insert cd/dvd device</source>
-         <translation>AcetoneISO::Wstaw urządzenie cd/dvd</translation>
-     </message>
-     <message>
-@@ -2058,7 +2058,7 @@
-         <translation>AcetoneISO2::Zapisz plik tekstowy Md5</translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!
-+        <source>Operation successfully finished!
- Find the file in </source>
-         <translation>Operacja zakończona sukcesem!
- Plik znajdziesz w</translation>
-@@ -2477,7 +2477,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>All images in History fisically exist!</source>
-+        <source>All images in History physically exist!</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -2487,7 +2487,7 @@
-     </message>
-     <message>
-         <source>
--This will remove it from history and fisically delete it.</source>
-+This will remove it from history and physically delete it.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -2717,7 +2717,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Removes all non-existant images from History</source>
-+        <source>Removes all non-existent images from History</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -2830,7 +2830,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished">Proces zakończono pomyślnie!</translation>
-     </message>
-     <message>
-@@ -2888,7 +2888,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -3033,7 +3033,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -3042,7 +3042,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished">Proces zakończono pomyślnie!</translation>
-     </message>
-     <message>
-@@ -3153,7 +3153,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>CD-RW succesfully found in device.</source>
-+        <source>CD-RW successfully found in device.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -3162,7 +3162,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished">Proces zakończono pomyślnie!</translation>
-     </message>
-     <message>
-@@ -3235,7 +3235,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished">Proces zakończono pomyślnie!</translation>
-     </message>
-     <message utf8="true">
-@@ -3296,7 +3296,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message utf8="true">
-@@ -3511,7 +3511,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Automatically remove non-existant images from History display on restart</source>
-+        <source>Automatically remove non-existent images from History display on restart</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-Index: b/acetoneiso/locale/acetoneiso_ro.ts
-===================================================================
---- a/acetoneiso/locale/acetoneiso_ro.ts
-+++ b/acetoneiso/locale/acetoneiso_ro.ts
-@@ -626,7 +626,7 @@
-         <translation>Scindare</translation>
-     </message>
-     <message>
--        <source>Merge Splitted Image</source>
-+        <source>Merge Split Image</source>
-         <translation>imbina imaginile scindate</translation>
-     </message>
-     <message>
-@@ -884,11 +884,11 @@
-         <translation type="obsolete">AcetoneISO2:veaza imaginile imbinate</translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation>Proces incheiat cu succes!</translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!</source>
-+        <source>Operation successfully finished!</source>
-         <translation type="unfinished">Operatie incheiata cu succes !</translation>
-     </message>
-     <message>
-@@ -904,7 +904,7 @@
- b)probabil imaginea e una multisector. Incercati in meniul &quot;Convert&quot; din interfata principala.</translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!
-+        <source>Operation successfully finished!
- To mount the converted file, open a terminal and run as root:
- modprobe hfsplus
- mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
-@@ -914,7 +914,7 @@
- mount -t hfsplus -o loop &lt;imaginea_convertita.img&gt; /dosarul_in_care_doriti_sa_montai_imaginea</translation>
-     </message>
-     <message>
--        <source>Image succesfully merged</source>
-+        <source>Image successfully merged</source>
-         <translation>Imaginile au fost imbinate cu succes</translation>
-     </message>
-     <message>
-@@ -954,11 +954,11 @@
-         <translation>selectati o imagine pentru a fi stearsa</translation>
-     </message>
-     <message>
--        <source>Open Image to be splitted</source>
-+        <source>Open Image to be split</source>
-         <translation>Deschideti imaginea ce urmeaza a fi divizata</translation>
-     </message>
-     <message>
--        <source>AcetoneISO2::Select Folder where the image will be splitted</source>
-+        <source>AcetoneISO2::Select Folder where the image will be split</source>
-         <translation type="obsolete">AcetoneISO2::Selectati dosarul in care imaginea va fi divizata</translation>
-     </message>
-     <message>
-@@ -1043,7 +1043,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Encoding Pass 1 has succesfully finished.
-+        <source>Encoding Pass 1 has successfully finished.
- Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
-         <translation type="unfinished"></translation>
-     </message>
-@@ -1533,7 +1533,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>AcetoneISO::Inser cd/dvd device</source>
-+        <source>AcetoneISO::Insert cd/dvd device</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -1549,7 +1549,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!
-+        <source>Operation successfully finished!
- Find the file in </source>
-         <translation type="unfinished"></translation>
-     </message>
-@@ -1819,7 +1819,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>All images in History fisically exist!</source>
-+        <source>All images in History physically exist!</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -1829,7 +1829,7 @@
-     </message>
-     <message>
-         <source>
--This will remove it from history and fisically delete it.</source>
-+This will remove it from history and physically delete it.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -2059,7 +2059,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Removes all non-existant images from History</source>
-+        <source>Removes all non-existent images from History</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -2172,7 +2172,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished">Proces incheiat cu succes!</translation>
-     </message>
-     <message>
-@@ -2230,7 +2230,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -2375,7 +2375,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -2384,7 +2384,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished">Proces incheiat cu succes!</translation>
-     </message>
-     <message>
-@@ -2495,7 +2495,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>CD-RW succesfully found in device.</source>
-+        <source>CD-RW successfully found in device.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -2504,7 +2504,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished">Proces incheiat cu succes!</translation>
-     </message>
-     <message>
-@@ -2577,7 +2577,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished">Proces incheiat cu succes!</translation>
-     </message>
-     <message utf8="true">
-@@ -2638,7 +2638,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message utf8="true">
-@@ -2840,7 +2840,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Automatically remove non-existant images from History display on restart</source>
-+        <source>Automatically remove non-existent images from History display on restart</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-Index: b/acetoneiso/locale/acetoneiso_ru.ts
-===================================================================
---- a/acetoneiso/locale/acetoneiso_ru.ts
-+++ b/acetoneiso/locale/acetoneiso_ru.ts
-@@ -1128,15 +1128,15 @@
-         <translation type="obsolete">AcetoneISO2::Сохранить объединеный образ</translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation>Процесс удачно завершён!</translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!</source>
-+        <source>Operation successfully finished!</source>
-         <translation>Операция успешно завершена!</translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!
-+        <source>Operation successfully finished!
- To mount the converted file, open a terminal and run as root:
- modprobe hfsplus
- mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
-@@ -1147,7 +1147,7 @@
- mount -t hfsplus -o loop &lt;файл_образа.img&gt; /требуемый_путь</translation>
-     </message>
-     <message>
--        <source>Image succesfully merged</source>
-+        <source>Image successfully merged</source>
-         <translation>Образ успешно объединён</translation>
-     </message>
-     <message>
-@@ -1187,11 +1187,11 @@
-         <translation>выберите образ для удаления</translation>
-     </message>
-     <message>
--        <source>Open Image to be splitted</source>
-+        <source>Open Image to be split</source>
-         <translation>Открыть образ для разбиения</translation>
-     </message>
-     <message>
--        <source>AcetoneISO2::Select Folder where the image will be splitted</source>
-+        <source>AcetoneISO2::Select Folder where the image will be split</source>
-         <translation type="obsolete">AcetoneISO2::Выберите папку куда будет разделен образ</translation>
-     </message>
-     <message>
-@@ -1317,7 +1317,7 @@
-         <translation>Разделить</translation>
-     </message>
-     <message>
--        <source>Merge Splitted Image</source>
-+        <source>Merge Split Image</source>
-         <translation>Объединить разделенный образ</translation>
-     </message>
-     <message>
-@@ -1407,7 +1407,7 @@
-         <translation>Пожалуйста убедитесь, что диск DVD вставлен в устройство и затем нажмите кнопку OK.</translation>
-     </message>
-     <message>
--        <source>Encoding Pass 1 has succesfully finished.
-+        <source>Encoding Pass 1 has successfully finished.
- Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
-         <translation>Первый проход кодирования успешно завершен.
- Сейчас будет выполнен второй проход. Выберите битрейт и путь сохранения видео.</translation>
-@@ -1920,7 +1920,7 @@
-         <translation>AcetoneISO::Выберите папку для размонтирования</translation>
-     </message>
-     <message>
--        <source>AcetoneISO::Inser cd/dvd device</source>
-+        <source>AcetoneISO::Insert cd/dvd device</source>
-         <translation>AcetoneISO::Вставить устройство cd/dvd</translation>
-     </message>
-     <message>
-@@ -1936,7 +1936,7 @@
-         <translation>AcetoneISO::Сохранить MD5 в текстовый файл</translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!
-+        <source>Operation successfully finished!
- Find the file in </source>
-         <translation>Операция успешно завершена!
- Найти файл в</translation>
-@@ -2190,7 +2190,7 @@
-         <translation>История:</translation>
-     </message>
-     <message>
--        <source>Remove non-existant images from History</source>
-+        <source>Remove non-existent images from History</source>
-         <translation>Удалить несуществующие образы из истории</translation>
-     </message>
-     <message>
-@@ -2234,7 +2234,7 @@
-         <translation>База данных установлена в:</translation>
-     </message>
-     <message>
--        <source>All images in History fisically exist!</source>
-+        <source>All images in History physically exist!</source>
-         <translation>Все образы в истории существуют!</translation>
-     </message>
-     <message>
-@@ -2245,7 +2245,7 @@
-     </message>
-     <message>
-         <source>
--This will remove it from history and fisically delete it.</source>
-+This will remove it from history and physically delete it.</source>
-         <translation>
- Это действие удалит его физически и из списка истории .</translation>
-     </message>
-@@ -2502,7 +2502,7 @@
-         <translation>Не найдено устройство CD/DVD</translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation>Процесс завершён успешно!</translation>
-     </message>
-     <message>
-@@ -2566,7 +2566,7 @@
- Вставьте пустой диск CD-R/RW или очистите CD-RW с помощью соответствующего инструмента AcetoneISO.</translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation>найден в устройстве.</translation>
-     </message>
-     <message>
-@@ -2721,7 +2721,7 @@
-         <translation>Вы вставили</translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation>найден в устройстве.</translation>
-     </message>
-     <message>
-@@ -2731,7 +2731,7 @@
- Вы уверены?</translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation>Процесс успешно завершен!</translation>
-     </message>
-     <message>
-@@ -2846,7 +2846,7 @@
-         <translation>Диск не CD-RW. Пожалуйста вставьте диск CD-RW.</translation>
-     </message>
-     <message>
--        <source>CD-RW succesfully found in device.</source>
-+        <source>CD-RW successfully found in device.</source>
-         <translation>В устройстве найден диск CD-RW.</translation>
-     </message>
-     <message>
-@@ -2856,7 +2856,7 @@
- Продолжить?</translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation>Процесс удачно завершен!</translation>
-     </message>
-     <message>
-@@ -2935,7 +2935,7 @@
-         <translation>Не найден привод CD/DVD</translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation>Процесс удачно завершен!</translation>
-     </message>
-     <message utf8="true">
-@@ -3001,7 +3001,7 @@
-         <translation>Вы вставили диск DVD+RW, однако ваш привод CD/DVD неспособен записывать на DVD+RW диски.</translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation>успешно найдены в устройстве.</translation>
-     </message>
-     <message utf8="true">
-@@ -3208,7 +3208,7 @@
-         <translation>История:</translation>
-     </message>
-     <message>
--        <source>Automatically remove non-existant images from History display on restart</source>
-+        <source>Automatically remove non-existent images from History display on restart</source>
-         <translation>Автоматическое удаление несуществующих образов из истории отображения при перезапуске</translation>
-     </message>
-     <message>
-Index: b/acetoneiso/locale/acetoneiso_ta.ts
-===================================================================
---- a/acetoneiso/locale/acetoneiso_ta.ts
-+++ b/acetoneiso/locale/acetoneiso_ta.ts
-@@ -315,7 +315,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -718,7 +718,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>All images in History fisically exist!</source>
-+        <source>All images in History physically exist!</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -728,7 +728,7 @@
-     </message>
-     <message>
-         <source>
--This will remove it from history and fisically delete it.</source>
-+This will remove it from history and physically delete it.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -748,7 +748,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>AcetoneISO::Inser cd/dvd device</source>
-+        <source>AcetoneISO::Insert cd/dvd device</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -778,12 +778,12 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!
-+        <source>Operation successfully finished!
- Find the file in </source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Image succesfully merged</source>
-+        <source>Image successfully merged</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -801,7 +801,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!
-+        <source>Operation successfully finished!
- To mount the converted file, open a terminal and run as root:
- modprobe hfsplus
- mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
-@@ -878,7 +878,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Open Image to be splitted</source>
-+        <source>Open Image to be split</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -987,7 +987,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Encoding Pass 1 has succesfully finished.
-+        <source>Encoding Pass 1 has successfully finished.
- Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
-         <translation type="unfinished"></translation>
-     </message>
-@@ -1261,7 +1261,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Merge Splitted Image</source>
-+        <source>Merge Split Image</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -1453,7 +1453,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!</source>
-+        <source>Operation successfully finished!</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -1585,7 +1585,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Removes all non-existant images from History</source>
-+        <source>Removes all non-existent images from History</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -1706,7 +1706,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -1764,7 +1764,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -1909,7 +1909,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -1918,7 +1918,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -2029,7 +2029,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>CD-RW succesfully found in device.</source>
-+        <source>CD-RW successfully found in device.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -2038,7 +2038,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -2111,7 +2111,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message utf8="true">
-@@ -2172,7 +2172,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message utf8="true">
-@@ -2334,7 +2334,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Automatically remove non-existant images from History display on restart</source>
-+        <source>Automatically remove non-existent images from History display on restart</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-Index: b/acetoneiso/locale/acetoneiso_zh.ts
-===================================================================
---- a/acetoneiso/locale/acetoneiso_zh.ts
-+++ b/acetoneiso/locale/acetoneiso_zh.ts
-@@ -300,7 +300,7 @@
-         <translation>WAV (*.wav)</translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation>操作成功完成!</translation>
-     </message>
-     <message>
-@@ -480,7 +480,7 @@
-         <translation>Poweriso 已经下载并解压!</translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!
-+        <source>Operation successfully finished!
- To mount the converted file, open a terminal and run as root:
- modprobe hfsplus
- mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
-@@ -749,7 +749,7 @@
- 类似 /dev/cdrom 或 /dev/cdrom0 或 /dev/cdrom1 或 /dev/dvd .</translation>
-     </message>
-     <message>
--        <source>AcetoneISO::Inser cd/dvd device</source>
-+        <source>AcetoneISO::Insert cd/dvd device</source>
-         <translation>AcetoneISO::插入 cd/dvd 设备</translation>
-     </message>
-     <message>
-@@ -781,13 +781,13 @@
- 请尝试使用转换一般视频到 Xvid AVI 功能来转换 FLV 视频</translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!
-+        <source>Operation successfully finished!
- Find the file in </source>
-         <translation>操作成功完成!
- 找到文件在</translation>
-     </message>
-     <message>
--        <source>Image succesfully merged</source>
-+        <source>Image successfully merged</source>
-         <translation>镜像成功合并</translation>
-     </message>
-     <message>
-@@ -853,7 +853,7 @@
-         <translation>AcetoneISO::保存 BIN 文件</translation>
-     </message>
-     <message>
--        <source>Open Image to be splitted</source>
-+        <source>Open Image to be split</source>
-         <translation>打开要分割的镜像</translation>
-     </message>
-     <message>
-@@ -996,7 +996,7 @@
-         <translation>请确定 DVD 盘已经插入设备然后点击确定.</translation>
-     </message>
-     <message>
--        <source>Encoding Pass 1 has succesfully finished.
-+        <source>Encoding Pass 1 has successfully finished.
- Pass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video.</source>
-         <translation>编码 Pass 1 已经成功结束.
- Pass 2 现在即将完成.请在下一个对话框中选择比特率，然后选择保存视频的位置.</translation>
-@@ -1194,7 +1194,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Merge Splitted Image</source>
-+        <source>Merge Split Image</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -1489,7 +1489,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>All images in History fisically exist!</source>
-+        <source>All images in History physically exist!</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -1499,7 +1499,7 @@
-     </message>
-     <message>
-         <source>
--This will remove it from history and fisically delete it.</source>
-+This will remove it from history and physically delete it.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -1605,7 +1605,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Operation succesfully finished!</source>
-+        <source>Operation successfully finished!</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -1737,7 +1737,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Removes all non-existant images from History</source>
-+        <source>Removes all non-existent images from History</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -1850,7 +1850,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished">操作成功完成!</translation>
-     </message>
-     <message>
-@@ -1908,7 +1908,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -2053,7 +2053,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -2062,7 +2062,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished">操作成功完成!</translation>
-     </message>
-     <message>
-@@ -2173,7 +2173,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>CD-RW succesfully found in device.</source>
-+        <source>CD-RW successfully found in device.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
-@@ -2182,7 +2182,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished">操作成功完成!</translation>
-     </message>
-     <message>
-@@ -2255,7 +2255,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Process Succesfully Finished!</source>
-+        <source>Process Successfully Finished!</source>
-         <translation type="unfinished">操作成功完成!</translation>
-     </message>
-     <message utf8="true">
-@@ -2316,7 +2316,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>succesfully found in device.</source>
-+        <source>successfully found in device.</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message utf8="true">
-@@ -2506,7 +2506,7 @@
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
--        <source>Automatically remove non-existant images from History display on restart</source>
-+        <source>Automatically remove non-existent images from History display on restart</source>
-         <translation type="unfinished"></translation>
-     </message>
-     <message>
 Index: b/acetoneiso/manual/page2.html
 ===================================================================
 --- a/acetoneiso/manual/page2.html
@@ -2495,7 +54,7 @@ Index: b/acetoneiso/sources/acetoneiso.h
 ===================================================================
 --- a/acetoneiso/sources/acetoneiso.h
 +++ b/acetoneiso/sources/acetoneiso.h
-@@ -186,7 +186,7 @@
+@@ -187,7 +187,7 @@ private slots:
      void database_label();
      void call_database_options();
      void history_autoclean();
@@ -2508,7 +67,7 @@ Index: b/acetoneiso/sources/audiotools.h
 ===================================================================
 --- a/acetoneiso/sources/audiotools.h
 +++ b/acetoneiso/sources/audiotools.h
-@@ -166,7 +166,7 @@
+@@ -166,7 +166,7 @@ void acetoneiso::printOutaudiotools(int,
  	    QMainWindow::showNormal();
  	int valore_uscita = AUdio.exitCode();
  	if( valore_uscita == 0 )
@@ -2517,7 +76,7 @@ Index: b/acetoneiso/sources/audiotools.h
  	else
  	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) + tr("\nPlease see the log file in   ") + QDir::home().path() + ("/.acetoneiso/acetoneiso.log"));
  	}
-@@ -176,7 +176,7 @@
+@@ -176,7 +176,7 @@ void acetoneiso::printOutripaudio(int, Q
  	    QMainWindow::showNormal();
  	int valore_uscita = RIpaudio.exitCode();
  	if( valore_uscita == 0 )
@@ -2530,7 +89,7 @@ Index: b/acetoneiso/sources/burn_iso_2_cd.cpp
 ===================================================================
 --- a/acetoneiso/sources/burn_iso_2_cd.cpp
 +++ b/acetoneiso/sources/burn_iso_2_cd.cpp
-@@ -306,7 +306,7 @@
+@@ -306,7 +306,7 @@ if (!disc_blank) {
    }
    
  
@@ -2539,7 +98,7 @@ Index: b/acetoneiso/sources/burn_iso_2_cd.cpp
    push_select_image->setEnabled(true);
    label_4->setEnabled(true);
    iso_to_burn_label->setEnabled(true);
-@@ -562,7 +562,7 @@
+@@ -562,7 +562,7 @@ void burniso2cd::printOutErase(int, QPro
    is_erasing = false;
    int valore_uscita = erase->exitCode();
  if(valore_uscita == 0) {
@@ -2552,7 +111,7 @@ Index: b/acetoneiso/sources/burn_iso_2_dvd.cpp
 ===================================================================
 --- a/acetoneiso/sources/burn_iso_2_dvd.cpp
 +++ b/acetoneiso/sources/burn_iso_2_dvd.cpp
-@@ -322,7 +322,7 @@
+@@ -322,7 +322,7 @@ dvd_type << "dvd_rw" <<   "dvd_plus_rw"
      discIsNotEmptyAndRWType = "true";
    }
    else {
@@ -2561,7 +120,7 @@ Index: b/acetoneiso/sources/burn_iso_2_dvd.cpp
    }
  
  }
-@@ -520,7 +520,7 @@
+@@ -520,7 +520,7 @@ void burniso2dvd::printOutErase(int, QPr
  
    int valore_uscita = erase->exitCode();
    if(valore_uscita == 0) {
@@ -2574,7 +133,7 @@ Index: b/acetoneiso/sources/connections.h
 ===================================================================
 --- a/acetoneiso/sources/connections.h
 +++ b/acetoneiso/sources/connections.h
-@@ -42,7 +42,7 @@
+@@ -42,7 +42,7 @@ void acetoneiso::connections() {
      connect( actionDecrypt, SIGNAL( triggered() ), this, SLOT( decrypt() ) );
      connect( actionEncrypt, SIGNAL( triggered() ), this, SLOT( encrypt() ) );
      connect( pushButton_IsoFromFolder_3, SIGNAL( triggered() ), this, SLOT( isocd() ) );
@@ -2587,7 +146,7 @@ Index: b/acetoneiso/sources/erase_cd.cpp
 ===================================================================
 --- a/acetoneiso/sources/erase_cd.cpp
 +++ b/acetoneiso/sources/erase_cd.cpp
-@@ -279,7 +279,7 @@
+@@ -279,7 +279,7 @@ void erasecd::scan_device_properties_pro
      return;
    }
  
@@ -2596,7 +155,7 @@ Index: b/acetoneiso/sources/erase_cd.cpp
    start->setEnabled(true);
  }
  
-@@ -289,7 +289,7 @@
+@@ -289,7 +289,7 @@ void erasecd::printOutErase(int, QProces
    is_erasing = false;
    int valore_uscita = erase->exitCode();
    if(valore_uscita == 0) {
@@ -2609,7 +168,7 @@ Index: b/acetoneiso/sources/erase_dvd.cpp
 ===================================================================
 --- a/acetoneiso/sources/erase_dvd.cpp
 +++ b/acetoneiso/sources/erase_dvd.cpp
-@@ -227,7 +227,7 @@
+@@ -227,7 +227,7 @@ bool discobool = vcan_write_cdrw.toBool(
  }
  
  
@@ -2618,7 +177,7 @@ Index: b/acetoneiso/sources/erase_dvd.cpp
  start->setEnabled(true);
  
  }
-@@ -334,7 +334,7 @@
+@@ -334,7 +334,7 @@ EJect.start("eject",QStringList()  << de
  
  int valore_uscita = erase->exitCode();
  if(valore_uscita == 0) {
@@ -2631,7 +190,7 @@ Index: b/acetoneiso/sources/formatcd.h
 ===================================================================
 --- a/acetoneiso/sources/formatcd.h
 +++ b/acetoneiso/sources/formatcd.h
-@@ -115,7 +115,7 @@
+@@ -115,7 +115,7 @@ void acetoneiso::printOutburniso(int, QP
  	{
  	int valore_uscita = BIso.exitCode();
  	if(valore_uscita == 0)
@@ -2644,16 +203,16 @@ Index: b/acetoneiso/sources/history.h
 ===================================================================
 --- a/acetoneiso/sources/history.h
 +++ b/acetoneiso/sources/history.h
-@@ -130,7 +130,7 @@
+@@ -130,7 +130,7 @@ void acetoneiso::remove_non_images_histo
  	      return;
  	    }
  	    else {
 -	      QMessageBox::information(this, "AcetoneISO",tr("All images in History fisically exist!"));  
-+	      QMessageBox::information(this, "AcetoneISO",tr("All images in History physically exist!"));  
++	      QMessageBox::information(this, "AcetoneISO",tr("All images in History physically exist!"));
  	 
  	     }
  	  }
-@@ -215,7 +215,7 @@
+@@ -215,7 +215,7 @@ if (!immagine_corrente.exists()) {
    }  
  
  QMessageBox msgBox;
@@ -2662,12 +221,12 @@ Index: b/acetoneiso/sources/history.h
  QPushButton *connectButton = msgBox.addButton(tr("Yes"), QMessageBox::ActionRole);
  QPushButton *connectButton2 = msgBox.addButton(tr("No way!"), QMessageBox::ActionRole);
  msgBox.exec();
-@@ -270,13 +270,13 @@
+@@ -270,13 +270,13 @@ QString tray = fileT.readAll();
      history->clear();
    }
    else {
 -   history_remove_nonexistant_images(); 
-+   history_remove_nonexistent_images(); 
++   history_remove_nonexistent_images();
    }
    
  fileT.close();  
@@ -2695,7 +254,7 @@ Index: b/acetoneiso/sources/messages.h
 ===================================================================
 --- a/acetoneiso/sources/messages.h
 +++ b/acetoneiso/sources/messages.h
-@@ -18,7 +18,7 @@
+@@ -18,7 +18,7 @@ void acetoneiso::printOut(int, QProcess:
  	    restore_all_button_processes(); //riabilita tutti i bottoni disattivati
  	int valore_uscita = MKisofs->exitCode();
  	if(valore_uscita == 0) {
@@ -2704,7 +263,7 @@ Index: b/acetoneiso/sources/messages.h
  	}
  	else {
  	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
-@@ -33,7 +33,7 @@
+@@ -33,7 +33,7 @@ void acetoneiso::printOutisofromcd(int,
  	restore_all_button_processes(); //riabilita tutti i bottoni disattivati
  	int valore_uscita = DD.exitCode();
  	if(valore_uscita == 0)
@@ -2713,7 +272,7 @@ Index: b/acetoneiso/sources/messages.h
  	else
  	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
  	}
-@@ -44,7 +44,7 @@
+@@ -44,10 +44,10 @@ void acetoneiso::printOutflv(int, QProce
  	  restore_all_button_processes(); //riabilita tutti i bottoni disattivati
  	int valore_uscita = FLv->exitCode();
  	if(valore_uscita == 0) {
@@ -2721,8 +280,12 @@ Index: b/acetoneiso/sources/messages.h
 +	QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
  	}
  	else {
- 	QMessageBox::critical(this, "AcetoneISO",tr("An error has occured.\nPlease try converting the FLV video with Convert generic video to Xvid AVI feature") );
-@@ -59,7 +59,7 @@
+-	QMessageBox::critical(this, "AcetoneISO",tr("An error has occured.\nPlease try converting the FLV video with Convert generic video to Xvid AVI feature") );
++	QMessageBox::critical(this, "AcetoneISO",tr("An error has occurred.\nPlease try converting the FLV video with Convert generic video to Xvid AVI feature") );
+ 	}
+ 	pushButton_6->setEnabled(true);
+ 	}
+@@ -59,7 +59,7 @@ void acetoneiso::printOutvidgen(int, QPr
  	  restore_all_button_processes(); //riabilita tutti i bottoni disattivati
  	int valore_uscita = VIdgen->exitCode();
  	if(valore_uscita == 0) {
@@ -2731,7 +294,7 @@ Index: b/acetoneiso/sources/messages.h
  	}
  	else {
  	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
-@@ -77,7 +77,7 @@
+@@ -77,7 +77,7 @@ void acetoneiso::printOutcompress(int, Q
  	    pushButton_6->setEnabled(true);
  	int valore_uscita = PZip.exitCode();
  	if( valore_uscita == 0 )
@@ -2740,7 +303,7 @@ Index: b/acetoneiso/sources/messages.h
  	else
  	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
  	}
-@@ -90,7 +90,7 @@
+@@ -90,7 +90,7 @@ void acetoneiso::printOutuncompress(int,
  	    pushButton_6->setEnabled(true);
  	int valore_uscita = PZipuncompress.exitCode();
  	if( valore_uscita == 0 )
@@ -2749,7 +312,7 @@ Index: b/acetoneiso/sources/messages.h
  	else
  	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
  	}
-@@ -102,7 +102,7 @@
+@@ -102,7 +102,7 @@ void acetoneiso::printOutcue(int, QProce
  	    restore_all_button_processes(); //riabilita tutti i bottoni disattivati
  	int valore_uscita = CUe.exitCode();
  	if( valore_uscita == 0 )
@@ -2758,7 +321,7 @@ Index: b/acetoneiso/sources/messages.h
  	else
  	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
  	}
-@@ -115,7 +115,7 @@
+@@ -115,7 +115,7 @@ void acetoneiso::printOutsplit(int, QPro
  	     pushButton_6->setEnabled(true);
  	int valore_uscita = SPlit.exitCode();
  	if( valore_uscita == 0 )
@@ -2767,7 +330,7 @@ Index: b/acetoneiso/sources/messages.h
  	else
  	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
  	}
-@@ -127,7 +127,7 @@
+@@ -127,7 +127,7 @@ void acetoneiso::printOutgpg(int, QProce
  	    restore_all_button_processes(); //riabilita tutti i bottoni disattivati
  	int valore_uscita = GPg.exitCode();
  	if(valore_uscita == 0)
@@ -2776,7 +339,7 @@ Index: b/acetoneiso/sources/messages.h
  	else
  	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
  	}
-@@ -142,7 +142,7 @@
+@@ -142,7 +142,7 @@ void acetoneiso::mergeMSG(int, QProcess:
  	 restore_all_button_processes(); //riabilita tutti i bottoni disattivati
  	int valore_uscita = CAt.exitCode();
  	if(valore_uscita == 0)
@@ -2785,7 +348,7 @@ Index: b/acetoneiso/sources/messages.h
  	else
  	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
  	}
-@@ -188,7 +188,7 @@
+@@ -188,7 +188,7 @@ void acetoneiso::printOutextractaudiofro
  	  restore_all_button_processes(); //riabilita tutti i bottoni disattivati
  	int valore_uscita = extractaudiofromvideo->exitCode();
  	if( valore_uscita == 0 ) {
@@ -2794,7 +357,7 @@ Index: b/acetoneiso/sources/messages.h
  	}
  	else {
  	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
-@@ -204,7 +204,7 @@
+@@ -204,7 +204,7 @@ void acetoneiso::printOututube(int, QPro
    restore_all_button_processes(); //riabilita tutti i bottoni disattivati
  int valore_uscita = UTube->exitCode();
  if(valore_uscita == 0) {
@@ -2803,7 +366,7 @@ Index: b/acetoneiso/sources/messages.h
  }
     else {
     QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita)  );
-@@ -219,7 +219,7 @@
+@@ -219,7 +219,7 @@ void acetoneiso::message_extract_finish(
    restore_all_button_processes(); //riabilita tutti i bottoni disattivati
  int valore_uscita = POweriso->exitCode();
  if( valore_uscita == 0 ) {
@@ -2812,7 +375,7 @@ Index: b/acetoneiso/sources/messages.h
  }
  else {
     QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita)  );
-@@ -233,7 +233,7 @@
+@@ -233,7 +233,7 @@ void acetoneiso::printOutMACIMG(int, QPr
    restore_all_button_processes(); //riabilita tutti i bottoni disattivati
  int valore_uscita = MAcimg->exitCode();
  if(valore_uscita == 0) {
@@ -2821,7 +384,7 @@ Index: b/acetoneiso/sources/messages.h
  						"To mount the converted file, open a terminal and run as root:\n"
  						"modprobe hfsplus\n"
  						"mount -t hfsplus -o loop <converted-image.img> /folder_you_want"));
-@@ -250,7 +250,7 @@
+@@ -250,7 +250,7 @@ void acetoneiso::printOutbackaudio(int,
  	  restore_all_button_processes(); //riabilita tutti i bottoni disattivati
  	int valore_uscita = BAckaudio->exitCode();
  	if( valore_uscita == 0 ) {
@@ -2830,7 +393,7 @@ Index: b/acetoneiso/sources/messages.h
  	}
  	else {
  	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) + tr("\nDid you insert correct CD/DVD device?") );
-@@ -264,7 +264,7 @@
+@@ -264,7 +264,7 @@ void acetoneiso::printOutpsx(int, QProce
  	restore_all_button_processes(); //riabilita tutti i bottoni disattivati
  	int valore_uscita = PSxrip->exitCode(); 
  	if(valore_uscita == 0) {
@@ -2839,7 +402,7 @@ Index: b/acetoneiso/sources/messages.h
  	}
  	else {
  	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) +  tr("\nDid you insert correct CD/DVD device?") );
-@@ -279,7 +279,7 @@
+@@ -279,7 +279,7 @@ void acetoneiso::printOutRAR(int, QProce
  	    pushButton_6->setEnabled(true);
  	int valore_uscita = RAR->exitCode();
  	if(valore_uscita == 0)
@@ -2852,7 +415,7 @@ Index: b/acetoneiso/sources/split.h
 ===================================================================
 --- a/acetoneiso/sources/split.h
 +++ b/acetoneiso/sources/split.h
-@@ -22,7 +22,7 @@
+@@ -22,7 +22,7 @@ void acetoneiso::split()
    split.setFileName("7z");
  
    QDir Home = QDir::home();
@@ -2865,16 +428,16 @@ Index: b/acetoneiso/sources/vidgen.h
 ===================================================================
 --- a/acetoneiso/sources/vidgen.h
 +++ b/acetoneiso/sources/vidgen.h
-@@ -143,7 +143,7 @@
+@@ -143,7 +143,7 @@ void acetoneiso::printOutrip(int, QProce
  	pushButton_6->setEnabled(true);
  int valore_uscita = RIp->exitCode();
  if(valore_uscita == 0) {
 -   QMessageBox::information(this, "AcetoneISO",tr("Encoding Pass 1 has succesfully finished.\nPass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video."));
 +   QMessageBox::information(this, "AcetoneISO",tr("Encoding Pass 1 has successfully finished.\nPass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video."));
     bool ok;
-    int i = QInputDialog::getInteger(this, tr("AcetoneISO::Bitrate"),tr("Please insert Bitrate. Higher bitrate means more quality but will generate a bigger file."), 896, 384, 4096, 128, &ok);
+    int i = QInputDialog::getInt(this, tr("AcetoneISO::Bitrate"),tr("Please insert Bitrate. Higher bitrate means more quality but will generate a bigger file."), 896, 384, 4096, 128, &ok);
     if (!ok) {
-@@ -184,7 +184,7 @@
+@@ -184,7 +184,7 @@ void acetoneiso::printOutrip2(int, QProc
  	pushButton_6->setEnabled(true);
  int valore_uscita = RIp2->exitCode();
  if(valore_uscita == 0)
@@ -2887,7 +450,7 @@ Index: b/acetoneiso/ui/acetoneiso.ui
 ===================================================================
 --- a/acetoneiso/ui/acetoneiso.ui
 +++ b/acetoneiso/ui/acetoneiso.ui
-@@ -270,7 +270,7 @@
+@@ -270,7 +270,7 @@ selection-color: rgb(82, 1, 93);</string
            <item>
             <widget class="QPushButton" name="removeHistoryButton">
              <property name="toolTip">
@@ -2896,7 +459,7 @@ Index: b/acetoneiso/ui/acetoneiso.ui
              </property>
              <property name="text">
               <string>Remove</string>
-@@ -1004,7 +1004,7 @@
+@@ -955,7 +955,7 @@ selection-background-color: rgb(85, 0, 2
         <normaloff>:/images/xvid.png</normaloff>:/images/xvid.png</iconset>
       </property>
       <addaction name="actionSplit"/>
@@ -2905,7 +468,7 @@ Index: b/acetoneiso/ui/acetoneiso.ui
      </widget>
      <widget class="QMenu" name="menuCompress_Image_2">
       <property name="title">
-@@ -1496,7 +1496,7 @@
+@@ -1447,7 +1447,7 @@ selection-background-color: rgb(147, 255
       <normaloff>:/images/amerge.png</normaloff>:/images/amerge.png</iconset>
     </property>
     <property name="text">
@@ -2914,7 +477,7 @@ Index: b/acetoneiso/ui/acetoneiso.ui
     </property>
    </action>
    <action name="pushButton_Encrypt_2">
-@@ -1905,13 +1905,13 @@
+@@ -1856,13 +1856,13 @@ selection-background-color: rgb(147, 255
      <string>Split</string>
     </property>
    </action>
@@ -2925,8 +488,8 @@ Index: b/acetoneiso/ui/acetoneiso.ui
       <normaloff>:/images/amerge.png</normaloff>:/images/amerge.png</iconset>
     </property>
     <property name="text">
--    <string>Merge Splitted Image</string>
-+    <string>Merge Split Image</string>
+-    <string>&amp;Merge Splitted Image</string>
++    <string>&amp;Merge Split Image</string>
     </property>
    </action>
    <action name="actionSplit">
@@ -2934,7 +497,7 @@ Index: b/acetoneiso/ui/options.ui
 ===================================================================
 --- a/acetoneiso/ui/options.ui
 +++ b/acetoneiso/ui/options.ui
-@@ -417,7 +417,7 @@
+@@ -416,7 +416,7 @@
          </rect>
         </property>
         <property name="text">
@@ -2943,3 +506,15 @@ Index: b/acetoneiso/ui/options.ui
         </property>
        </widget>
        <widget class="QLabel" name="label_3">
+Index: b/acetoneiso/manual/page3.html
+===================================================================
+--- a/acetoneiso/manual/page3.html
++++ b/acetoneiso/manual/page3.html
+@@ -1,5 +1,5 @@
+ <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+ <html><head><meta content="text/html; charset=ISO-8859-1" http-equiv="content-type"><title>page3</title></head>
+-<body><br><a href="manual.html"><span style="text-decoration: underline;">Main Features</span><br></a><a href="page2.html">Utilities</a><br>Convertions<br><a href="page4.html">Boot</a><br><a href="page5.html">Video!</a><br><br><br><span style="font-weight: bold; text-decoration: underline;">Convert image to ISO feature:</span><br><br>- the first time you run it, it will ask you to download poweriso. you must download it<br>- poweriso is a 32-bit only binary.<br><br>note: 64-bit users must have installed <span style="font-style: italic;">libc6-i386</span> package and maybe some others to make it work.<br><br>- the image will be converted to ISO<br><br>note: if it gives error as soon it starts converting, maybe it is allready an ISO format.<br>&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;Solution: rename it to <span style="font-style: italic;">image.iso</span> and try to normally mount it with AcetoneISO.<br><br>note2: converting to ISO means loosing some possibly existing tracks of the image. <br>&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp; it is advised to convert to ISO only normal data images (ex. pc games). <br>&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp; VCD and Super VCD images could cause problems. <br>&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp; console games (psx,ps2,xbox etc) can give problems converting to ISO.<br><br><br><span style="font-weight: bold; text-decoration: underline;">Convert MacOS *.dmg feature:</span><br><br>- select *.dmg to convert.<br>- after it's converted, open a terminal and as root user type:<br>&nbsp;<span style="font-style: italic;"> &nbsp;"modprobe hfsplus"</span><br style="font-style: italic;"><span style="font-style: italic;">&nbsp;&nbsp;&nbsp;"mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want"<br><br><br></span><span style="font-weight: bold; text-decoration: underline;">Extract image to folder feature:</span><br><br>- the first time it will download poweriso (see above Convert image to ISO feature: for more information about it)<br>- choose the folder where the image will be extracted<br><span style="font-style: italic;"><br><br></span><span style="font-weight: bold; text-decoration: underline;">Generate ISO from CD/DVD feature:<br><br></span>- insert a CD/DVD.<br>- choose where to save the ISO image<br><br>note: it will only work with normal data CD/DVD.<br>&nbsp;&nbsp;&nbsp;
++<body><br><a href="manual.html"><span style="text-decoration: underline;">Main Features</span><br></a><a href="page2.html">Utilities</a><br>Convertions<br><a href="page4.html">Boot</a><br><a href="page5.html">Video!</a><br><br><br><span style="font-weight: bold; text-decoration: underline;">Convert image to ISO feature:</span><br><br>- the first time you run it, it will ask you to download poweriso. you must download it<br>- poweriso is a 32-bit only binary.<br><br>note: 64-bit users must have installed <span style="font-style: italic;">libc6-i386</span> package and maybe some others to make it work.<br><br>- the image will be converted to ISO<br><br>note: if it gives error as soon it starts converting, maybe it is already an ISO format.<br>&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;Solution: rename it to <span style="font-style: italic;">image.iso</span> and try to normally mount it with AcetoneISO.<br><br>note2: converting to ISO means loosing some possibly existing tracks of the image. <br>&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp; it is advised to convert to ISO only normal data images (ex. pc games). <br>&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp; VCD and Super VCD images could cause problems. <br>&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp; console games (psx,ps2,xbox etc) can give problems converting to ISO.<br><br><br><span style="font-weight: bold; text-decoration: underline;">Convert MacOS *.dmg feature:</span><br><br>- select *.dmg to convert.<br>- after it's converted, open a terminal and as root user type:<br>&nbsp;<span style="font-style: italic;"> &nbsp;"modprobe hfsplus"</span><br style="font-style: italic;"><span style="font-style: italic;">&nbsp;&nbsp;&nbsp;"mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want"<br><br><br></span><span style="font-weight: bold; text-decoration: underline;">Extract image to folder feature:</span><br><br>- the first time it will download poweriso (see above Convert image to ISO feature: for more information about it)<br>- choose the folder where the image will be extracted<br><span style="font-style: italic;"><br><br></span><span style="font-weight: bold; text-decoration: underline;">Generate ISO from CD/DVD feature:<br><br></span>- insert a CD/DVD.<br>- choose where to save the ISO image<br><br>note: it will only work with normal data CD/DVD.<br>&nbsp;&nbsp;&nbsp;
+ &nbsp;&nbsp;&nbsp; &nbsp;it won't work with copyprotected cds and audio
+ cd (look under for generating an image of audio cd)<br><span style="font-weight: bold;"></span><span style="font-style: italic;"><br><br></span><span style="font-weight: bold; text-decoration: underline;">Generate ISO from folder feature:</span><span style="font-style: italic;"><br><br></span>- select the folder to convert to ISO and where to save it.<br>- the ISO generated is Joliet and Rock Ridge type.<br><br>note: by default the ISO will have no specified ID. you can change this in "<span style="font-style: italic;">File -&gt; Options</span>" <br><span style="font-style: italic;"><br><br></span><span style="font-weight: bold; text-decoration: underline;">Rip a PSX game for epsxe/psx emulators:</span><span style="font-style: italic;"><br><br></span>- insert the psx game cd and choose where to save the image-<br>- the generated image in *.bin format will be compatible for epsxe/psx emulators<br><br>note: some games like <span style="font-style: italic;">Final Fantasy 9</span> maybe won't work<span style="font-style: italic;"><br></span><span style="font-style: italic;"><br></span><br style="font-weight: bold; text-decoration: underline;"><span style="font-weight: bold; text-decoration: underline;">Backup Audio CD:</span><span style="font-style: italic;"><br></span><br>- insert the audio cd<br>- it will generate a bin/toc image<br><br>note: the image is not readable in any way, you can however burn it later with <span style="font-style: italic;">cdrdao</span> command<span style="font-style: italic;"><br><br></span>next page: <a href="page4.html">Boot</a><br><br>back to: <a href="page2.html">Utilities</a><br><span style="font-style: italic;"><br><br><br></span></body></html>
+\ No newline at end of file

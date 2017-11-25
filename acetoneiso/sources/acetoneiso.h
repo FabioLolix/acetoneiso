@@ -133,6 +133,7 @@ private slots:
     void open_mounted(QListWidgetItem *item);
     void status_mounted();
     void get_poweriso();
+    QFile & find_poweriso_exec();
     void extract_poweriso();
     void messaggio_poweriso();
     void message_extract_finish();
@@ -141,10 +142,10 @@ private slots:
     void mergeMSG(int, QProcess::ExitStatus);
     void Monta( QString &image, QString &destination );
     void openBrowser( QString &destination, QString onlyfile, float divide, QString &temporary, QString image_with_path );
-    void on_options_nda_activated();
+    void on_options_nda_triggered();
     void createOption();
-    void on_actionAbout_activated();
-    void on_actionManual_activated();
+    void on_actionAbout_triggered();
+    void on_actionManual_triggered();
     void printOutvidgen(int, QProcess::ExitStatus);
     void printOutflv(int, QProcess::ExitStatus);
     void printOututube(int, QProcess::ExitStatus);
@@ -224,7 +225,7 @@ private slots:
     void quitto();
     void mountdisplayClicked();
     void burniso2_cd();
-    int utubedownload();
+    bool has_youtube_dl();
     void removeHistory();
     
     //torrent

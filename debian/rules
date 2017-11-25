@@ -1,6 +1,7 @@
 #!/usr/bin/make -f
 	
 export DEB_BUILD_MAINT_OPTIONS = hardening=+all
+export QT_SELECT = 5
 
 include /usr/share/cdbs/1/rules/debhelper.mk
 include /usr/share/cdbs/1/class/qmake.mk

@@ -47,7 +47,7 @@ void acetoneiso::printOutflv(int, QProcess::ExitStatus)
 	QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
 	}
 	else {
-	QMessageBox::critical(this, "AcetoneISO",tr("An error has occured.\nPlease try converting the FLV video with Convert generic video to Xvid AVI feature") );
+	QMessageBox::critical(this, "AcetoneISO",tr("An error has occurred.\nPlease try converting the FLV video with Convert generic video to Xvid AVI feature") );
 	}
 	pushButton_6->setEnabled(true);
 	}

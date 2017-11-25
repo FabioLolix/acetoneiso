@@ -14,7 +14,7 @@
 //    You should have received a copy of the GNU General Public License
 //    along with AcetoneISO.  If not, see <http://www.gnu.org/licenses/>.
 
-#include <QtGui>
+#include <QtWidgets>
 #include <QTabWidget>
 #include <QThread>
 #include <QWebView>
@@ -243,7 +243,7 @@ void acetoneiso::closeProg()
 prog.close();
 }
 
-void acetoneiso::on_options_nda_activated()
+void acetoneiso::on_options_nda_triggered()
 {
 QMainWindow::showNormal();
 optionsDiag *opt=new optionsDiag;
@@ -260,7 +260,7 @@ void acetoneiso::call_database_options() {
       QTextStream out_adv(&advanced);
       out_adv << ( "must call option directly in database settings\n" );
       advanced.close();
-on_options_nda_activated();  
+on_options_nda_triggered();
 }
 
 
@@ -295,20 +295,20 @@ if( !file.exists() ) {
    file.close();
  advanced.remove();
 QMessageBox::warning(this, "AcetoneISO::First Launch",tr("This is the first time you launch AcetoneISO software.\nIn the next dialog you can set your default file manager, set database and some other things.\nHappy AcetoneISO usage from the team:)"));
-on_options_nda_activated();
+on_options_nda_triggered();
    }
 
 }
 
 
-void acetoneiso::on_actionAbout_activated()
+void acetoneiso::on_actionAbout_triggered()
 {
 QMainWindow::showNormal();
 aboutDiag *abt=new aboutDiag;
 abt->exec();
 }
 
-void acetoneiso::on_actionManual_activated()
+void acetoneiso::on_actionManual_triggered()
 {
 manualDiag *man=new manualDiag;
 man->exec();

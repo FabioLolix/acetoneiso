@@ -130,7 +130,7 @@ void acetoneiso::remove_non_images_history(int boot) {
 	      return;
 	    }
 	    else {
-	      QMessageBox::information(this, "AcetoneISO",tr("All images in History physically exist!"));  
+	      QMessageBox::information(this, "AcetoneISO",tr("All images in History physically exist!"));
 	 
 	     }
 	  }
@@ -270,7 +270,7 @@ QString tray = fileT.readAll();
     history->clear();
   }
   else {
-   history_remove_nonexistent_images(); 
+   history_remove_nonexistent_images();
   }
   
 fileT.close();  

@@ -53,8 +53,8 @@
            <rect>
             <x>0</x>
             <y>0</y>
-            <width>131</width>
-            <height>54</height>
+            <width>557</width>
+            <height>192</height>
            </rect>
           </property>
           <attribute name="icon">
@@ -68,10 +68,10 @@
            <item row="0" column="0">
             <widget class="QRadioButton" name="radioButton_5">
              <property name="toolTip">
-              <string/>
+              <string notr="true"/>
              </property>
              <property name="text">
-              <string>Standard Settings</string>
+              <string>Stan&amp;dard Settings</string>
              </property>
             </widget>
            </item>
@@ -81,7 +81,7 @@
               <string>will let you add an ID to the ISO</string>
              </property>
              <property name="text">
-              <string>User Settings</string>
+              <string>&amp;User Settings</string>
              </property>
             </widget>
            </item>
@@ -92,8 +92,8 @@
            <rect>
             <x>0</x>
             <y>0</y>
-            <width>105</width>
-            <height>79</height>
+            <width>557</width>
+            <height>192</height>
            </rect>
           </property>
           <attribute name="icon">
@@ -107,7 +107,7 @@
            <item row="0" column="0">
             <widget class="QRadioButton" name="radioButton_7">
              <property name="text">
-              <string>Kaffeine</string>
+              <string>&amp;Kaffeine</string>
              </property>
              <property name="icon">
               <iconset resource="../acetoneiso.qrc">
@@ -118,7 +118,7 @@
            <item row="1" column="0">
             <widget class="QRadioButton" name="radioButton_8">
              <property name="text">
-              <string>Vlc</string>
+              <string>Vl&amp;c</string>
              </property>
              <property name="icon">
               <iconset resource="../acetoneiso.qrc">
@@ -129,7 +129,7 @@
            <item row="2" column="0">
             <widget class="QRadioButton" name="radioButton">
              <property name="text">
-              <string>SMPlayer</string>
+              <string>S&amp;MPlayer</string>
              </property>
              <property name="icon">
               <iconset resource="../acetoneiso.qrc">
@@ -144,8 +144,8 @@
            <rect>
             <x>0</x>
             <y>0</y>
-            <width>565</width>
-            <height>223</height>
+            <width>557</width>
+            <height>192</height>
            </rect>
           </property>
           <attribute name="icon">
@@ -162,7 +162,7 @@
               <string>it will use kde's default file manager</string>
              </property>
              <property name="text">
-              <string>Dolphin</string>
+              <string>&amp;Dolphin</string>
              </property>
              <property name="icon">
               <iconset resource="../acetoneiso.qrc">
@@ -176,7 +176,7 @@
               <string>it will use Nautilus file manager</string>
              </property>
              <property name="text">
-              <string>Nautilus</string>
+              <string>Na&amp;utilus</string>
              </property>
              <property name="icon">
               <iconset resource="../acetoneiso.qrc">
@@ -187,7 +187,7 @@
            <item row="2" column="0">
             <widget class="QRadioButton" name="radioButton_2">
              <property name="text">
-              <string>Thunar</string>
+              <string>&amp;Thunar</string>
              </property>
              <property name="icon">
               <iconset resource="../acetoneiso.qrc">
@@ -198,7 +198,7 @@
            <item row="4" column="0">
             <widget class="QRadioButton" name="radioButton_3">
              <property name="text">
-              <string>Don't Open a file manager</string>
+              <string>Don't Open a &amp;file manager</string>
              </property>
              <property name="icon">
               <iconset resource="../acetoneiso.qrc">
@@ -209,7 +209,7 @@
            <item row="3" column="0">
             <widget class="QRadioButton" name="radioButton_4">
              <property name="text">
-              <string>Lxde</string>
+              <string>L&amp;xde</string>
              </property>
              <property name="icon">
               <iconset resource="../acetoneiso.qrc">
@@ -224,8 +224,8 @@
            <rect>
             <x>0</x>
             <y>0</y>
-            <width>100</width>
-            <height>30</height>
+            <width>557</width>
+            <height>192</height>
            </rect>
           </property>
           <attribute name="icon">
@@ -258,7 +258,7 @@
             </rect>
            </property>
            <property name="text">
-            <string/>
+            <string notr="true"/>
            </property>
            <property name="icon">
             <iconset resource="../acetoneiso.qrc">
@@ -290,11 +290,10 @@
             </rect>
            </property>
            <property name="html">
-            <string>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
-p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Ubuntu'; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans';&quot;&gt;If you activate Scan Subdirectories checkbox, avoid setting database root folder directly to your ~home folder or system folders.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+            <string>
+			 &lt;html&gt;&lt;head/&gt;&lt;body&gt;
+			 If you activate Scan Subdirectories checkbox, avoid setting database root folder directly to your ~home folder or system folders.&lt;/body&gt;&lt;/html&gt;
+			</string>
            </property>
           </widget>
           <widget class="QLabel" name="label">
@@ -333,7 +332,7 @@ p, li { white-space: pre-wrap; }
             <cursorShape>PointingHandCursor</cursorShape>
            </property>
            <property name="text">
-            <string/>
+            <string notr="true"/>
            </property>
            <property name="icon">
             <iconset resource="../acetoneiso.qrc">

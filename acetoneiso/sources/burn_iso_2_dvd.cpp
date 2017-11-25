@@ -13,7 +13,7 @@
 //
 //    You should have received a copy of the GNU General Public License
 //    along with AcetoneISO.  If not, see <http://www.gnu.org/licenses/>.
-#include <QtGui>
+#include <QtWidgets>
 #include <QByteArray>
 #include <QProcess>
 #include <QDBusConnection>
@@ -29,8 +29,8 @@
 
 
 //
-burniso2dvd::burniso2dvd( QWidget * parent, Qt::WFlags f) 
-	: QDialog(parent, f)
+burniso2dvd::burniso2dvd( QWidget * parent )
+	: QDialog(parent)
 {
 
     setupUi(this);

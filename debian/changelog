@@ -1,3 +1,34 @@
+acetoneiso (2.4-3) unstable; urgency=medium
+
+  * Port code to Qt 5 (Closes: #784449, #875929, #874814)
+  * Internationalization
+    - d/p/update_forms: Cleanup of translatable strings for UI forms
+    - Update po translation files
+    - Update translations from Launchpad (2017-03-22)
+      + Updated English (United Kingdom)
+      + Updated Polish
+      + Updated Russian
+      + Updated Ukrainian
+      + Added Indonesian
+      + Added Japanese
+      + Added Norwegian Nynorsk
+      + Added Occitan (post 1500)
+      + Added Serbian
+  * Dependency cleanup of external programs
+    - Move general CD/DVD handling related packages to Recommends
+    - Move extra format related packages to Suggests
+    - d/p/youtube_dl_system: Try to use system wide youtube-dl
+    - d/p/replace_poweriso: Do not automatically download and install
+      PowerISO (Closes: #609526)
+  * d/p/add_desktop_keywords: Add Keywords entry for provided .desktop file
+  * General package maintenance
+    - Add d/source/options to exclude non-release files
+    - Bump standards version to 4.1.1
+    - Use secure URLs for d/watch
+    - Update lintian overrides
+
+ -- Nick Andrik <nick.andrik@gmail.com>  Sat, 25 Nov 2017 21:14:29 +0100
+
 acetoneiso (2.4-2) unstable; urgency=low
 
   * Mark the package as linux-any, since fuseiso is not available in

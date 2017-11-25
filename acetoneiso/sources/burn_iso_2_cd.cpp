@@ -13,7 +13,7 @@
 //
 //    You should have received a copy of the GNU General Public License
 //    along with AcetoneISO.  If not, see <http://www.gnu.org/licenses/>.
-#include <QtGui>
+#include <QtWidgets>
 #include <QFileDialog>
 #include <QCoreApplication>
 #include <QByteArray>
@@ -38,8 +38,8 @@ dice il tipo di media inserito: hal-get-property "--key volume.disc.type --udi $
 */
 
 //
-burniso2cd::burniso2cd( QWidget * parent, Qt::WFlags f) 
-	: QDialog(parent, f)
+burniso2cd::burniso2cd( QWidget * parent )
+	: QDialog(parent)
 {
 
     setupUi(this);

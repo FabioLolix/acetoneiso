@@ -4,10 +4,6 @@
     <context>
         <name>about</name>
         <message>
-            <source>About AcetoneISO2</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>Authors</source>
             <translation>Autores</translation>
         </message>
@@ -18,10 +14,6 @@
         <message>
             <source>License</source>
             <translation>Licença</translation>
-        </message>
-        <message>
-            <source>ok</source>
-            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>About AcetoneISO</source>
@@ -39,41 +31,12 @@
             <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'DejaVu Sans'; font-size:8pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Translators:&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Italian: Original Authors&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Czech: Hanz&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Russian: Arseniy Muravyev&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Polish: Jarek&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Romanian: Aparaschivei Florin&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Hungarian: Sandor Lisovszki&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;German: Johannes Obermayr&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Special Thanks goes to:&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;All the people that made a donation!&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;All package mantainers.&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;All the people that submitted bug-reports and in some cases suggested even solutions to fix them.&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Irc #qt channel on irc.freenode.net for all their help on C++ and Qt4&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Trolltech for releasing such a wonderful framework, Qt4!&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;All the open source tools AcetoneISO uses, this includes: fuseiso, mencoder, mplayer, mencoder, dd, cdrdao, wodim, growisofs, youtube-dl, 7z, ffmpeg, gnupg, dvd+r-format and more!&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;To Poweriso, because even if they released a proprietary version of their software, it's free to use, works good and is feature-rich (too bad x86 only).&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Alcohol 120% software :) Yes, they inspired AcetoneISO's name :p&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;And finally... a big thanks goes to You for using our software! It's for people like you that we find the strength to continue working on AcetoneISO.&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Thanks to all of You,&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;The AcetoneISO Team&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
-p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Sans Serif'; font-size:8pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt;&quot;&gt;You can contact us by email at:&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;mailto:acetoneiso@gmail.com&quot;&gt;&lt;span style=&quot; font-size:9pt; text-decoration: underline; color:#0000ff;&quot;&gt;acetoneiso@gmail.com&lt;/span&gt;&lt;/a&gt;&lt;span style=&quot; font-size:9pt;&quot;&gt;&lt;br /&gt;&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt;&quot;&gt;Official Website:&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;http://www.acetoneteam.org/&quot;&gt;&lt;span style=&quot; font-size:9pt; text-decoration: underline; color:#0057ae;&quot;&gt;http://www.acetoneteam.org&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-            <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+            <translation type="obsolete">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Sans Serif'; font-size:8pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -225,7 +188,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;The hypothetical commands `show w' and `show c' should show the appropriate parts of the General Public License. Of course, your program's commands might be different; for a GUI interface, you would use an “about box”. &lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;You should also get your employer (if you work as a programmer) or school, if any, to sign a “copyright disclaimer” for the program, if necessary. For more information on this, and how to apply and follow the GNU GPL, see &amp;lt;http://www.gnu.org/licenses/&amp;gt;. &lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;The GNU General Public License does not permit incorporating your program into proprietary programs. If your program is a subroutine library, you may consider it more useful to permit linking proprietary applications with the library. If this is what you want to do, use the GNU Lesser General Public License instead of this License. But first, please read &amp;lt;http://www.gnu.org/philosophy/why-not-lgpl.htm&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-            <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+            <translation type="obsolete">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -379,7 +342,7 @@ p, li { white-space: pre-wrap; }
 &lt;p align=&quot;justify&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:10pt; font-style:italic;&quot;&gt;&lt;/p&gt;
 &lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Previous 2006-2009:&lt;/span&gt;&lt;span style=&quot; font-size:10pt; font-style:italic;&quot;&gt;&lt;br /&gt;Fabrizio Di Marco&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt; font-style:italic;&quot;&gt;Marco Di Antonio&lt;/span&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt; &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-            <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+            <translation type="obsolete">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -390,40 +353,111 @@ p, li { white-space: pre-wrap; }
 &lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt; font-style:italic;&quot;&gt;Marco Di Antonio&lt;/span&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt; &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
         </message>
         <message>
-            <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
-p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p align=&quot;justify&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt; font-weight:600;&quot;&gt;AcetoneISO Subversion&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;xx/01/2011&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+            <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;
+&lt;center&gt;
+&lt;b&gt;AcetoneISO&lt;/b&gt;&lt;br/&gt;
+2.4 30/10/2013
+&lt;/body&gt;&lt;/html&gt;</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;
+&lt;center&gt;
+You can contact me by email at:&lt;p&gt;
+&lt;a href=&quot;mailto:acetoneiso@gmail.com&quot;&gt;acetoneiso@gmail.com&lt;/a&gt;
+&lt;/body&gt;&lt;/html&gt;</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>
+           &lt;html&gt;&lt;head/&gt;&lt;body&gt;
+           &lt;p&gt;&lt;b&gt;Translators:&lt;/b&gt;&lt;/p&gt;
+           &lt;p&gt;Italian: Original Authors&lt;/p&gt;
+           &lt;p&gt;Czech: Hanz&lt;/p&gt;
+           &lt;p&gt;Russian: Oleg Koptev, Arseniy Muravyev&lt;/p&gt;
+           &lt;p&gt;Polish: Jarek&lt;/p&gt;
+           &lt;p&gt;Romanian: Aparaschivei Florin&lt;/p&gt;
+           &lt;p&gt;Hungarian: Sandor Lisovszki&lt;/p&gt;
+           &lt;p&gt;German: Johannes Obermayr&lt;/p&gt;
+           &lt;p&gt;Spanish: Otniel Watanabe&lt;/p&gt;
+           &lt;p&gt;Others: Launchpad Translation Team&lt;/p&gt;
+           &lt;p&gt;&lt;/p&gt;
+           &lt;p&gt;&lt;b&gt;Special Thanks goes to:&lt;/b&gt;&lt;/p&gt;
+           &lt;p&gt;All the people that made a donation!&lt;/p&gt;
+           &lt;p&gt;All package mantainers.&lt;/p&gt;
+           &lt;p&gt;All people that submitted bug-reports, patches and suggestions.&lt;/p&gt;
+           &lt;p&gt;Irc #qt channel on irc.freenode.net for all their help on C++ and Qt&lt;/p&gt;
+           &lt;p&gt;Trolltech for releasing such a wonderful framework, Qt!&lt;/p&gt;
+           &lt;p&gt;All the open source tools AcetoneISO uses, this includes: fuseiso, mencoder, mplayer, mencoder, dd, cdrdao, wodim, growisofs, youtube-dl, 7z, ffmpeg, gnupg, dvd+r-format and more!&lt;/p&gt;
+           &lt;p&gt;And finally... a big thanks goes to You for using our software!&lt;/p&gt;
+           &lt;p&gt;&lt;/p&gt;
+           &lt;p&gt;Thanks to all of You,&lt;/p&gt;
+           &lt;p&gt;&lt;b&gt;The AcetoneISO Team&lt;/b&gt;&lt;/p&gt;
+           &lt;/body&gt;&lt;/html&gt;
+          </source>
             <translation type="unfinished"></translation>
         </message>
         <message>
             <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt; font-weight:600;&quot;&gt;Translators:&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Italian: Original Authors&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Czech: Hanz&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Russian: Arseniy Muravyev&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Polish: Jarek&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Romanian: Aparaschivei Florin&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Hungarian: Sandor Lisovszki&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;German: Johannes Obermayr&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Spanish: Otniel Watanabe&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt; font-weight:600;&quot;&gt;Special Thanks goes to:&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;All the people that made a donation!&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;All package mantainers.&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;All people that submitted bug-reports, patches and suggestions.&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Irc #qt channel on irc.freenode.net for all their help on C++ and Qt4&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Trolltech for releasing such a wonderful framework, Qt4!&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;All the open source tools AcetoneISO uses, this includes: fuseiso, mencoder, mplayer, mencoder, dd, cdrdao, wodim, growisofs, youtube-dl, 7z, ffmpeg, gnupg, dvd+r-format and more!&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;And finally... a big thanks goes to You for using our software!&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt;&quot;&gt;Thanks to all of You,&lt;/span&gt;&lt;/p&gt;
-&lt;p align=&quot;center&quot; style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans'; font-size:8pt; font-weight:600;&quot;&gt;The AcetoneISO Team&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Ubuntu'; font-size:11pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt; font-weight:600;&quot;&gt;GNU GENERAL PUBLIC LICENSE&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;Version 3, 29 June 2007 &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;Copyright © 2007 Free Software Foundation, Inc. &amp;lt;http://fsf.org/&amp;gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;Everyone is permitted to copy and distribute verbatim copies of this license document, but changing it is not allowed. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a name=&quot;preamble&quot;&gt;&lt;/a&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt; font-weight:600;&quot;&gt;P&lt;/span&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt; font-weight:600;&quot;&gt;reamble &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;The GNU General Public License is a free, copyleft license for software and other kinds of works. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;The licenses for most software and other practical works are designed to take away your freedom to share and change the works. By contrast, the GNU General Public License is intended to guarantee your freedom to share and change all versions of a program--to make sure it remains free software for all its users. We, the Free Software Foundation, use the GNU General Public License for most of our software; it applies also to any other work released this way by its authors. You can apply it to your programs, too. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;When we speak of free software, we are referring to freedom, not price. Our General Public Licenses are designed to make sure that you have the freedom to distribute copies of free software (and charge for them if you wish), that you receive source code or can get it if you want it, that you can change the software or use pieces of it in new free programs, and that you know you can do these things. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;To protect your rights, we need to prevent others from denying you these rights or asking you to surrender the rights. Therefore, you have certain responsibilities if you distribute copies of the software, or if you modify it: responsibilities to respect the freedom of others. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;For example, if you distribute copies of such a program, whether gratis or for a fee, you must pass on to the recipients the same freedoms that you received. You must make sure that they, too, receive or can get the source code. And you must show them these terms so they know their rights. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;Developers that use the GNU GPL protect your rights with two steps: (1) assert copyright on the software, and (2) offer you this License giving you legal permission to copy, distribute and/or modify it. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;For the developers' and authors' protection, the GPL clearly explains that there is no warranty for this free software. For both users' and authors' sake, the GPL requires that modified versions be marked as changed, so that their problems will not be attributed erroneously to authors of previous versions. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;Some devices are designed to deny users access to install or run modified versions of the software inside them, although the manufacturer can do so. This is fundamentally incompatible with the aim of protecting users' freedom to change the software. The systematic pattern of such abuse occurs in the area of products for individuals to use, which is precisely where it is most unacceptable. Therefore, we have designed this version of the GPL to prohibit the practice for those products. If such problems arise substantially in other domains, we stand ready to extend this provision to those domains in future versions of the GPL, as needed to protect the freedom of users. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;Finally, every program is threatened constantly by software patents. States should not allow patents to restrict development and use of software on general-purpose computers, but in those that do, we wish to avoid the special danger that patents applied to a free program could make it effectively proprietary. To prevent this, the GPL assures that patents cannot be used to render the program non-free. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;The precise terms and conditions for copying, distribution and modification follow. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a name=&quot;terms&quot;&gt;&lt;/a&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt; font-weight:600;&quot;&gt;T&lt;/span&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt; font-weight:600;&quot;&gt;ERMS AND CONDITIONS &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a name=&quot;section0&quot;&gt;&lt;/a&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt; font-weight:600;&quot;&gt;0&lt;/span&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt; font-weight:600;&quot;&gt;. Definitions. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;“This License” refers to version 3 of the GNU General Public License. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;“Copyright” also means copyright-like laws that apply to other kinds of works, such as semiconductor masks. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;“The Program” refers to any copyrightable work licensed under this License. Each licensee is addressed as “you”. “Licensees” and “recipients” may be individuals or organizations. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;To “modify” a work means to copy from or adapt all or part of the work in a fashion requiring copyright permission, other than the making of an exact copy. The resulting work is called a “modified version” of the earlier work or a work “based on” the earlier work. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;A “covered work” means either the unmodified Program or a work based on the Program. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;To “propagate” a work means to do anything with it that, without permission, would make you directly or secondarily liable for infringement under applicable copyright law, except executing it on a computer or modifying a private copy. Propagation includes copying, distribution (with or without modification), making available to the public, and in some countries other activities as well. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;To “convey” a work means any kind of propagation that enables other parties to make or receive copies. Mere interaction with a user through a computer network, with no transfer of a copy, is not conveying. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;An interactive user interface displays “Appropriate Legal Notices” to the extent that it includes a convenient and prominently visible feature that (1) displays an appropriate copyright notice, and (2) tells the user that there is no warranty for the work (except to the extent that warranties are provided), that licensees may convey the work under this License, and how to view a copy of this License. If the interface presents a list of user commands or options, such as a menu, a prominent item in the list meets this criterion. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a name=&quot;section1&quot;&gt;&lt;/a&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt; font-weight:600;&quot;&gt;1&lt;/span&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt; font-weight:600;&quot;&gt;. Source Code. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;The “source code” for a work means the preferred form of the work for making modifications to it. “Object code” means any non-source form of a work. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;A “Standard Interface” means an interface that either is an official standard defined by a recognized standards body, or, in the case of interfaces specified for a particular programming language, one that is widely used among developers working in that language. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;The “System Libraries” of an executable work include anything, other than the work as a whole, that (a) is included in the normal form of packaging a Major Component, but which is not part of that Major Component, and (b) serves only to enable use of the work with that Major Component, or to implement a Standard Interface for which an implementation is available to the public in source code form. A “Major Component”, in this context, means a major essential component (kernel, window system, and so on) of the specific operating system (if any) on which the executable work runs, or a compiler used to produce the work, or an object code interpreter used to run it. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;The “Corresponding Source” for a work in object code form means all the source code needed to generate, install, and (for an executable work) run the object code and to modify the work, including scripts to control those activities. However, it does not include the work's System Libraries, or general-purpose tools or generally available free programs which are used unmodified in performing those activities but which are not part of the work. For example, Corresponding Source includes interface definition files associated with source files for the work, and the source code for shared libraries and dynamically linked subprograms that the work is specifically designed to require, such as by intimate data communication or control flow between those subprograms and other parts of the work. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;The Corresponding Source need not include anything that users can regenerate automatically from other parts of the Corresponding Source. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;The Corresponding Source for a work in source code form is that same work. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a name=&quot;section2&quot;&gt;&lt;/a&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt; font-weight:600;&quot;&gt;2&lt;/span&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt; font-weight:600;&quot;&gt;. Basic Permissions. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;All rights granted under this License are granted for the term of copyright on the Program, and are irrevocable provided the stated conditions are met. This License explicitly affirms your unlimited permission to run the unmodified Program. The output from running a covered work is covered by this License only if the output, given its content, constitutes a covered work. This License acknowledges your rights of fair use or other equivalent, as provided by copyright law. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;You may make, run and propagate covered works that you do not convey, without conditions so long as your license otherwise remains in force. You may convey covered works to others for the sole purpose of having them make modifications exclusively for you, or provide you with facilities for running those works, provided that you comply with the terms of this License in conveying all material for which you do not control copyright. Those thus making or running the covered works for you must do so exclusively on your behalf, under your direction and control, on terms that prohibit them from making any copies of your copyrighted material outside their relationship with you. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;Conveying under any other circumstances is permitted solely under the conditions stated below. Sublicensing is not allowed; section 10 makes it unnecessary. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a name=&quot;section3&quot;&gt;&lt;/a&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt; font-weight:600;&quot;&gt;3&lt;/span&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt; font-weight:600;&quot;&gt;. Protecting Users' Legal Rights From Anti-Circumvention Law. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;No covered work shall be deemed part of an effective technological measure under any applicable law fulfilling obligations under article 11 of the WIPO copyright treaty adopted on 20 December 1996, or similar laws prohibiting or restricting circumvention of such measures. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;When you convey a covered work, you waive any legal power to forbid circumvention of technological measures to the extent such circumvention is effected by exercising rights under this License with respect to the covered work, and you disclaim any intention to limit operation or modification of the work as a means of enforcing, against the work's users, your or third parties' legal rights to forbid circumvention of technological measures. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a name=&quot;section4&quot;&gt;&lt;/a&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt; font-weight:600;&quot;&gt;4&lt;/span&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt; font-weight:600;&quot;&gt;. Conveying Verbatim Copies. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;You may convey verbatim copies of the Program's source code as you receive it, in any medium, provided that you conspicuously and appropriately publish on each copy an appropriate copyright notice; keep intact all notices stating that this License and any non-permissive terms added in accord with section 7 apply to the code; keep intact all notices of the absence of any warranty; and give all recipients a copy of this License along with the Program. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;You may charge any price or no price for each copy that you convey, and you may offer support or warranty protection for a fee. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a name=&quot;section5&quot;&gt;&lt;/a&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt; font-weight:600;&quot;&gt;5&lt;/span&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt; font-weight:600;&quot;&gt;. Conveying Modified Source Versions. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:10pt;&quot;&gt;You may convey a work based on the Program, or the modifications to produce it from the Program, in the form of source code under the terms of section 4, provided that you also meet all of these conditions: &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;
+&lt;p&gt;The cd/dvd image manipulator for linux&lt;br/&gt;
+is created by:&lt;/p&gt;
+&lt;p&gt;Current: &lt;br/&gt;
+&lt;i&gt;Marco Di Antonio&lt;/i&gt;&lt;/p&gt;
+&lt;p&gt;Previous 2006-2009:&lt;br/&gt;
+&lt;i&gt;Fabrizio Di Marco&lt;br/&gt;
+Marco Di Antonio&lt;/i&gt;&lt;/p&gt;
+&lt;/body&gt;&lt;/html&gt;</source>
             <translation type="unfinished"></translation>
         </message>
     </context>
@@ -451,7 +485,7 @@ p, li { white-space: pre-wrap; }
         </message>
         <message>
             <source>database</source>
-            <translation>base de dados</translation>
+            <translation type="obsolete">base de dados</translation>
         </message>
         <message>
             <source>Double click to mount image</source>
@@ -502,10 +536,6 @@ p, li { white-space: pre-wrap; }
             <translation type="obsolete">ajuda</translation>
         </message>
         <message>
-            <source>Exit</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>Set Database</source>
             <translation>Definir Base de Dados</translation>
         </message>
@@ -519,11 +549,11 @@ p, li { white-space: pre-wrap; }
         </message>
         <message>
             <source>Generate to file</source>
-            <translation>Gerar para arquivo</translation>
+            <translation type="obsolete">Gerar para arquivo</translation>
         </message>
         <message>
             <source>Check</source>
-            <translation>Verificar</translation>
+            <translation type="obsolete">Verificar</translation>
         </message>
         <message>
             <source>DOS Boot</source>
@@ -539,11 +569,11 @@ p, li { white-space: pre-wrap; }
         </message>
         <message>
             <source>Manual</source>
-            <translation>Manual</translation>
+            <translation type="obsolete">Manual</translation>
         </message>
         <message>
             <source>About</source>
-            <translation>Sobre AcetoneISO</translation>
+            <translation type="obsolete">Sobre AcetoneISO</translation>
         </message>
         <message>
             <source>umount</source>
@@ -556,18 +586,6 @@ p, li { white-space: pre-wrap; }
         <message>
             <source>To DvD</source>
             <translation>Para DVD</translation>
-        </message>
-        <message>
-            <source>Click to mount an ISO MDF NRG BIN IMG image</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>please make a small donation for development!</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>play your DVD image of a film</source>
-            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Convert MacOs Image</source>
@@ -638,36 +656,8 @@ p, li { white-space: pre-wrap; }
             <translation type="obsolete">AcetoneISO2::Selecione o diretório do banco de dados</translation>
         </message>
         <message>
-            <source>AcetoneISO2::Select Image to decrypt</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>Encrypted Image ( *.gpg)</source>
             <translation>Criptografar Imagem ( *.gpg)</translation>
-        </message>
-        <message>
-            <source>Please be sure to have mkisofs installed in /usr/bin </source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>AcetoneISO2::Select Folder to transform in a bootable ISO</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>Select Boot File</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>Select Boot File Type:</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>GRUB</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>AcetoneISO2::Select Image to encrypt</source>
-            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>AcetoneISO2::Select where to extract image</source>
@@ -692,10 +682,6 @@ p, li { white-space: pre-wrap; }
         <message>
             <source>no mkisofs found in /usr/bin</source>
             <translation type="obsolete">não foi possível encontrar mkisofs em /usr/bin</translation>
-        </message>
-        <message>
-            <source>AcetoneISO2::Select *bin or *img</source>
-            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Image Files (*.bin *.img)</source>
@@ -744,11 +730,6 @@ p, li { white-space: pre-wrap; }
         <message>
             <source> is not mounted!</source>
             <translation> não esta montado</translation>
-        </message>
-        <message>
-            <source>Please note that this tool only works for normal DATA CD/DVD.
- It won't work with Audio CD and Game CopyProtected cd's</source>
-            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>AcetoneISO2::Select Image</source>
@@ -868,48 +849,20 @@ mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
             <translation>nenhum 7z encontrado em /usr/bin, por favor instale o pacote p7zip-full</translation>
         </message>
         <message>
-            <source>to donate go here: http://www.acetoneiso.netsons.org/viewpage.php?page_id=10</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>for the manual go here: http://www.acetoneiso.netsons.org/viewpage.php?page_id=4</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>Manual Umount</source>
             <translation>Desmontagem Manual</translation>
         </message>
         <message>
-            <source>Click to save the dvd cover</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>File</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>Utilities</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>Split Image</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>Encrypt Image</source>
-            <translation>Criptografar imagem</translation>
+            <translation type="obsolete">Criptografar imagem</translation>
         </message>
         <message>
             <source>Mount in a specified folder</source>
-            <translation>Montar em uma pasta especifica</translation>
+            <translation type="obsolete">Montar em uma pasta especifica</translation>
         </message>
         <message>
             <source>Compress Image</source>
-            <translation>Compactar Imagem</translation>
-        </message>
-        <message>
-            <source>Conversion</source>
-            <translation type="unfinished"></translation>
+            <translation type="obsolete">Compactar Imagem</translation>
         </message>
         <message>
             <source>MS-DOS Boot</source>
@@ -917,15 +870,11 @@ mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
         </message>
         <message>
             <source>Convert Image to ISO</source>
-            <translation>Converter imagem para ISO</translation>
-        </message>
-        <message>
-            <source>Generate ISO from CD/DVD</source>
-            <translation type="unfinished"></translation>
+            <translation type="obsolete">Converter imagem para ISO</translation>
         </message>
         <message>
             <source>Generate ISO from folder</source>
-            <translation>Gerar ISO para uma pasta</translation>
+            <translation type="obsolete">Gerar ISO para uma pasta</translation>
         </message>
         <message>
             <source>Rip a PSX1 game for epsxe/psx emulators</source>
@@ -957,7 +906,7 @@ mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
         </message>
         <message>
             <source>Extract Image Content to a folder</source>
-            <translation>Extrair o conteúdo de uma imagem para uma pasta</translation>
+            <translation type="obsolete">Extrair o conteúdo de uma imagem para uma pasta</translation>
         </message>
         <message>
             <source>Compress</source>
@@ -969,7 +918,7 @@ mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
         </message>
         <message>
             <source>Generate Cue for BIN/IMG images</source>
-            <translation>Gerar CUE para imagens BIN/IMG</translation>
+            <translation type="obsolete">Gerar CUE para imagens BIN/IMG</translation>
         </message>
         <message>
             <source>Options</source>
@@ -984,37 +933,8 @@ mount -t hfsplus -o loop &lt;converted-image.img&gt; /folder_you_want</source>
             <translation>Arquivos de Imagens (*.dmg)</translation>
         </message>
         <message>
-            <source>AcetoneISO2::Save DVD Cover</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>Images (*.jpg)</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>Boot</source>
-            <translation>Inicialização</translation>
-        </message>
-        <message>
-            <source>Please note this utility will generate a BIN image which could not be mounted or read in any way . 
-However You can burn it later with cdrdao command from terminal.</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>NOTE: If you want to mount an image in a root folder like /media/cdrom, please launch AcetoneISO2 as root user. </source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>Error, could not mount image.
-Solution:
-http://acetoneiso2.svn.sourceforge.net/viewvc/*checkout*/acetoneiso2/src/manual/manual.html</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>Do you want to download Poweriso?
-If you click yes you accept PowerISO's Freeware Licence.
-Remember: if you are running a 64-bit OS, you need libc6-i386 package and maybe others installed.</source>
-            <translation type="unfinished"></translation>
+            <translation type="obsolete">Inicialização</translation>
         </message>
         <message>
             <source>Please Unmount the movie first</source>
@@ -1035,29 +955,12 @@ O Método 1 geralmente funciona, se não, tente o Método 2.</translation>
             <translation>Método 2</translation>
         </message>
         <message>
-            <source>
-This is error is mostly because the image you are trying to convert is already ISO-9660.
-To check, open a terminal and type: file nameimage.xxx
-If it is already ISO-9660, there is no need to convert it. Simply Extract it or Mount with AcetoneISO2.</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>Mount UDF ISO</source>
             <translation>Monte ISO UDF</translation>
         </message>
         <message>
-            <source>UDF ISO are particular images that hold files bigger than 2GB.
-This utility will load the udf module and mount the ISO.
-Please note that administrator password is required.</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>Video!</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>Convert FLV 2 AVI</source>
-            <translation>Converter FLV para AVI</translation>
+            <translation type="obsolete">Converter FLV para AVI</translation>
         </message>
         <message>
             <source>Please be sure the DVD disc is inserted in device and then press OK.</source>
@@ -1069,16 +972,8 @@ Pass 2 will be done now. Please choose the bitrate in the next dialog and then c
             <translation type="unfinished"></translation>
         </message>
         <message>
-            <source>AcetoneISO2::Bitrate</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>Please insert Bitrate. Higher bitrate means more quality but will generate a bigger file.</source>
             <translation>Por favor insira o Bitrate. Maior bitrate significa maior qualidade, porem gerará um enorme arquivo.</translation>
-        </message>
-        <message>
-            <source>AcetoneISO2::Save Video file</source>
-            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Video (*.avi)</source>
@@ -1089,26 +984,18 @@ Pass 2 will be done now. Please choose the bitrate in the next dialog and then c
             <translation>Selecione um Video</translation>
         </message>
         <message>
-            <source>AcetoneISO2::Fixed Quant</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>Please insert the Fixed Quant number.
 Lowering the number will result in a higher quality video.</source>
             <translation>Por favor, insira um numero Quant Fixed.
 Diminuindo o numero resultará em uma qualidade maior de vídeo.</translation>
         </message>
         <message>
-            <source>Video Files (*.avi *.mpg *.mpeg *.mov *.wmv *.flv *.asf )</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>Convert generic video 2 Xvid AVI</source>
-            <translation>Converter vídeo genérico para Xvid AVI</translation>
+            <translation type="obsolete">Converter vídeo genérico para Xvid AVI</translation>
         </message>
         <message>
             <source>Rip DVD 2 Xvid AVI</source>
-            <translation>Ripar DVD para Xvid AVI</translation>
+            <translation type="obsolete">Ripar DVD para Xvid AVI</translation>
         </message>
         <message>
             <source>Select FLV Video</source>
@@ -1119,18 +1006,14 @@ Diminuindo o numero resultará em uma qualidade maior de vídeo.</translation>
             <translation>Arquivos de Vídeo (*.flv )</translation>
         </message>
         <message>
-            <source>An error has occured.
+            <source>An error has occurred.
 Please try converting the FLV video with Convert generic video to Xvid AVI feature</source>
             <translation>Ocorreu um erro.
 Por favor, tente converter o vídeo com o Conversor de vídeo genérico para o recurso Xvid AVI</translation>
         </message>
         <message>
             <source>YouTube Download Video</source>
-            <translation>Download de Vídeo do You Tube</translation>
-        </message>
-        <message>
-            <source>AcetoneISO2::YouTube</source>
-            <translation type="unfinished"></translation>
+            <translation type="obsolete">Download de Vídeo do You Tube</translation>
         </message>
         <message>
             <source>Insert YouTube's URL:
@@ -1140,11 +1023,6 @@ Note: YouTube's server is often very slow, big files can require a lot of time t
         <message>
             <source>Video (*.flv)</source>
             <translation>Vídeo (*.flv)</translation>
-        </message>
-        <message>
-            <source>An error occurred while unmounting.
-The image has been unmounted but you must close and reopen AcetoneISO2 to mount a new image.</source>
-            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>&amp;File</source>
@@ -1160,15 +1038,11 @@ The image has been unmounted but you must close and reopen AcetoneISO2 to mount 
         </message>
         <message>
             <source>Generate ISO from CD/DVD and it is:</source>
-            <translation>Gerar ISO de CD/DVD do tipo:</translation>
+            <translation type="obsolete">Gerar ISO de CD/DVD do tipo:</translation>
         </message>
         <message>
             <source>Play DVD image</source>
-            <translation>Reproduzir imagem de DVD</translation>
-        </message>
-        <message>
-            <source>&amp;Exit</source>
-            <translation type="unfinished"></translation>
+            <translation type="obsolete">Reproduzir imagem de DVD</translation>
         </message>
         <message>
             <source>O&amp;ptions</source>
@@ -1180,11 +1054,7 @@ The image has been unmounted but you must close and reopen AcetoneISO2 to mount 
         </message>
         <message>
             <source>Play</source>
-            <translation>Reproduzir</translation>
-        </message>
-        <message>
-            <source>Umount</source>
-            <translation type="unfinished"></translation>
+            <translation type="obsolete">Reproduzir</translation>
         </message>
         <message>
             <source>Donate</source>
@@ -1192,11 +1062,11 @@ The image has been unmounted but you must close and reopen AcetoneISO2 to mount 
         </message>
         <message>
             <source>Anonymous Login</source>
-            <translation>Login Anônimo</translation>
+            <translation type="obsolete">Login Anônimo</translation>
         </message>
         <message>
             <source>User Account Login</source>
-            <translation>Login do Usuário</translation>
+            <translation type="obsolete">Login do Usuário</translation>
         </message>
         <message>
             <source>Burn CUE</source>
@@ -1236,19 +1106,19 @@ The image has been unmounted but you must close and reopen AcetoneISO2 to mount 
         </message>
         <message>
             <source>a standard data CD/DVD</source>
-            <translation>um padrão de CD/DVD de dados</translation>
+            <translation type="obsolete">um padrão de CD/DVD de dados</translation>
         </message>
         <message>
             <source>a CD Audio</source>
-            <translation>um CD de Áudio</translation>
+            <translation type="obsolete">um CD de Áudio</translation>
         </message>
         <message>
             <source>a Playstation 1 Game</source>
-            <translation>um jogo de Playstation 1</translation>
+            <translation type="obsolete">um jogo de Playstation 1</translation>
         </message>
         <message>
             <source>a protected PC Game CD/DVD</source>
-            <translation>um CD/DVD de jogo de PC protegido</translation>
+            <translation type="obsolete">um CD/DVD de jogo de PC protegido</translation>
         </message>
         <message>
             <source>a DVD Video</source>
@@ -1277,11 +1147,6 @@ Você inseriu corretamente no dispositivo de CD/DVD?</translation>
 Please see the log file in   </source>
             <translation>
 Por favor, consulte o arquivo de log   </translation>
-        </message>
-        <message>
-            <source>
-If the log file says:&quot;No conversion is needed.&quot; then just rename the image to *.iso to mount, extract or burn it .</source>
-            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>You are about to delete </source>
@@ -1392,15 +1257,11 @@ Pontos de montagem tipicas são: /media/cdrom ou /media/cdrom0 ou /media/cdrom1 
         </message>
         <message>
             <source>Real time updates from the net</source>
-            <translation>Real time updates from the net</translation>
+            <translation type="obsolete">Real time updates from the net</translation>
         </message>
         <message>
             <source>http://www.acetoneteam.org/clients.html</source>
-            <translation>http://www.acetoneteam.org/clients.html</translation>
-        </message>
-        <message>
-            <source>Double click an image to open in file manager</source>
-            <translation type="unfinished"></translation>
+            <translation type="obsolete">http://www.acetoneteam.org/clients.html</translation>
         </message>
         <message>
             <source>Click to mount an image</source>
@@ -1423,12 +1284,8 @@ Pontos de montagem tipicas são: /media/cdrom ou /media/cdrom0 ou /media/cdrom1 
             <translation>&amp;Áudio</translation>
         </message>
         <message>
-            <source>Archive Manager</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>Split Image in Volumes</source>
-            <translation>Dividir imagens em Volumes</translation>
+            <translation type="obsolete">Dividir imagens em Volumes</translation>
         </message>
         <message>
             <source>search:</source>
@@ -1456,7 +1313,7 @@ Pontos de montagem tipicas são: /media/cdrom ou /media/cdrom0 ou /media/cdrom1 
         </message>
         <message>
             <source>MetaCafe Download Video</source>
-            <translation>Download de vídeos MetaCafe</translation>
+            <translation type="obsolete">Download de vídeos MetaCafe</translation>
         </message>
         <message>
             <source>Rip CD Audio 2 MP3</source>
@@ -1472,11 +1329,11 @@ Pontos de montagem tipicas são: /media/cdrom ou /media/cdrom0 ou /media/cdrom1 
         </message>
         <message>
             <source>Extract</source>
-            <translation>Extrair</translation>
+            <translation type="obsolete">Extrair</translation>
         </message>
         <message>
             <source>Extract a RAR password protected</source>
-            <translation>Extraia um RAR protegido por senha</translation>
+            <translation type="obsolete">Extraia um RAR protegido por senha</translation>
         </message>
         <message>
             <source>ISO 2 CSO</source>
@@ -1488,7 +1345,7 @@ Pontos de montagem tipicas são: /media/cdrom ou /media/cdrom0 ou /media/cdrom1 
         </message>
         <message>
             <source>Extract Audio from a Video file</source>
-            <translation>Extrair áudio a partir de um arquivo de Vídeo</translation>
+            <translation type="obsolete">Extrair áudio a partir de um arquivo de Vídeo</translation>
         </message>
         <message>
             <source>AcetoneISO::Insert cd/dvd device</source>
@@ -1577,11 +1434,6 @@ Lembre-se: Se você usa sistemas de 64-bit, você precisa do pacote ia32-libs in
             <translation>clique aqui para doar: http://www.acetoneteam.org/</translation>
         </message>
         <message>
-            <source>This feature is untested, we can't guarantee it will work.
-Sorry.</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>AcetoneISO::Select Image to encrypt</source>
             <translation>AcetoneISO::Selecione uma imagem para criptografar</translation>
         </message>
@@ -1628,10 +1480,6 @@ nota: isto não faz sentido usar este recurso com imagens multissetorias</transl
             <translation>AcetoneISO::Selecione uma pasta para desmontar</translation>
         </message>
         <message>
-            <source>AcetoneISO::Insert cd/dvd device</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>AcetoneISO::Byte Size</source>
             <translation>AcetoneISO::Tamanho em Bytes</translation>
         </message>
@@ -1649,24 +1497,10 @@ Find the file in </source>
             <translation type="unfinished"></translation>
         </message>
         <message>
-            <source> can't be mounted. You must convert it to ISO or extract content to a folder.
-Please choose what to do:
-note: in the next dialog, you will have to select again the image. Sorry about this.</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>An error occurred while unmounting.
 The image has been unmounted but it is highly recommended to close and reopen AcetoneISO to mount a new image.</source>
             <translation>Ocorreu um erro enquanto desmontava.
 A imagem foi desmontada, mas é altamente recomendável fechar e reabrir AcetoneISO para montar uma nova imagem.</translation>
-        </message>
-        <message>
-            <source>Error, could not mount image.
-Solution:
-Try converting the image to ISO or extract the content to a folder from the upper menu &quot;Image Conversion.&quot;
-NOTE: it is NOT possible to mount multi-sector images.
-For more information, please visit official website: http://www.acetoneteam.org</source>
-            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>AcetoneISO::Save BIN file</source>
@@ -1721,17 +1555,6 @@ For more information, please visit official website: http://www.acetoneteam.org<
             <translation>AcetoneISO::YouTube</translation>
         </message>
         <message>
-            <source>AcetoneISO::PornoTube</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>Insert PornoTube's URL:
-Note:
-The URL to insert is not the link in the address bar of the browser, but it is in the bottom of the video where it says &quot;Media URL&quot;.
-The correct URL has this type of format: http://pornotube.com/media.php?m=xyz .</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>AcetoneISO::MetaCafe</source>
             <translation>AcetoneISO::MetaCafe</translation>
         </message>
@@ -1740,16 +1563,6 @@ The correct URL has this type of format: http://pornotube.com/media.php?m=xyz .<
 </source>
             <translation>Inserir URL do MetaCafe:
 </translation>
-        </message>
-        <message>
-            <source>
-Typical problems:
-- URL is wrong.
-- The connection was cut suddenly for some reason.
-- Video no longer exists.
-- youtube/metacafe/pornotube changed their system, and the program no longer works.
-Please contact sarbalap+freshmeat@gmail.com so he can update his software. AcetoneISO will automatically download any new version.</source>
-            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>We highly recommend to NOT erase a DVD.
@@ -1790,10 +1603,6 @@ Você quer continuar de qualquer maneira?</translation>
             <translation>AcetoneISO::Selecione o Arquivo de Vídeo</translation>
         </message>
         <message>
-            <source>Video (*.avi *.mpg *.mpeg *.wmv *.flv *.mov *.asf *.rm)</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>AcetoneISO::Save WAV</source>
             <translation>AcetoneISO::Salvar WAV</translation>
         </message>
@@ -1822,11 +1631,6 @@ Você quer continuar de qualquer maneira?</translation>
             <translation>extrair</translation>
         </message>
         <message>
-            <source>Please note this utility will generate a BIN image which could not be mounted or read in any way.
-However You can burn it later with cdrdao command, generally &quot;cdrdao $namefile.toc&quot; should work.</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>Please specify your CD/DVD device. If you aren't sure just leave default.
 Typical devices are:
 /dev/cdrom or /dev/cdrom0 or /dev/cdrom1 or /dev/dvd and follow this symbolism.</source>
@@ -1847,26 +1651,12 @@ Se é uma imagem de jogo no formato MDF/IMG/CCD, você provavelmente você vai p
             <translation>Máxima atingida permitida de drivers para montar.</translation>
         </message>
         <message>
-            <source>
-Typical problems:
-- URL is wrong.
-- The connection was cut suddenly for some reason.
-- Video no longer exists.
-- youtube/metacafe changed their system, and the program no longer works.
-AcetoneISO will automatically update the software when a new release comes out!</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>Mount Images</source>
             <translation>Montar Imagens</translation>
         </message>
         <message>
-            <source>News &amp;&amp; Updates</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>&amp;Archive Manager</source>
-            <translation>&amp;Gerenciador de Arquivos</translation>
+            <translation type="obsolete">&amp;Gerenciador de Arquivos</translation>
         </message>
         <message>
             <source>Unmount Image</source>
@@ -1882,7 +1672,7 @@ AcetoneISO will automatically update the software when a new release comes out!<
         </message>
         <message>
             <source>Convert video for PSP™</source>
-            <translation>Converter vídeo para PSP™</translation>
+            <translation type="obsolete">Converter vídeo para PSP™</translation>
         </message>
         <message>
             <source>You decided to unmount:
@@ -1893,10 +1683,6 @@ AcetoneISO will automatically update the software when a new release comes out!<
         <message>
             <source>
 Are you sure?</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>Delete Image</source>
             <translation type="unfinished"></translation>
         </message>
         <message>
@@ -1946,10 +1732,6 @@ Limpar Histórico?</translation>
             <translation type="unfinished"></translation>
         </message>
         <message>
-            <source>Remove non-existent images from History</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>Clear History Display</source>
             <translation type="obsolete">Limpar Histórico de Exibição</translation>
         </message>
@@ -1971,7 +1753,7 @@ Limpar Histórico?</translation>
         </message>
         <message>
             <source>Quit</source>
-            <translation>Sair</translation>
+            <translation type="obsolete">Sair</translation>
         </message>
         <message>
             <source>Do the action specified in the combobox</source>
@@ -2008,7 +1790,7 @@ This will remove it from history and physically delete it.</source>
             <source>background-color: rgb(250, 248, 255);
 selection-background-color: rgb(248, 146, 255);
 selection-color: rgb(82, 1, 93);</source>
-            <translation>cor de fundo: rgb(250, 248, 255);
+            <translation type="obsolete">cor de fundo: rgb(250, 248, 255);
 seleção da cor de fundo: rgb(248, 146, 255);
 seleção de cor : rgb(82, 1, 93);</translation>
         </message>
@@ -2016,28 +1798,23 @@ seleção de cor : rgb(82, 1, 93);</translation>
             <source>background-color: rgb(244, 251, 255);
 selection-background-color: rgb(121, 123, 255);
 selection-color: rgb(1, 10, 134);</source>
-            <translation>cor de fundo: rgb(244, 251, 255);
+            <translation type="obsolete">cor de fundo: rgb(244, 251, 255);
 seleção da cor de fundo: rgb(121, 123, 255);
 seleção de cor: rgb(1, 10, 134);</translation>
         </message>
         <message>
             <source>background-color: rgb(244, 251, 255);
 selection-color: rgb(197, 24, 212);</source>
-            <translation>cor de fundo: rgb(244, 251, 255);
+            <translation type="obsolete">cor de fundo: rgb(244, 251, 255);
 seleção de cor: rgb(197, 24, 212);</translation>
         </message>
         <message>
             <source>background-color: rgb(246, 255, 248);
 selection-color: rgb(19, 89, 0);
 selection-background-color: rgb(147, 255, 151);</source>
-            <translation>cor de fundo: rgb(246, 255, 248);
+            <translation type="obsolete">cor de fundo: rgb(246, 255, 248);
 seleção de cor: rgb(19, 89, 0);
 seleção de cor de fundo: rgb(147, 255, 151);</translation>
-        </message>
-        <message>
-            <source>Even though the image is mounted, in the options you specified to not open a file manager.
-If you want to change this behaviour, please open Options and set file manager there.</source>
-            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>open image in file manager</source>
@@ -2113,7 +1890,7 @@ Por favor, instalar e ter certeza que está ligado para pasta /usr/bin.</transla
         <message>
             <source>background-color: rgb(255, 255, 238);
 selection-background-color: rgb(85, 0, 255);</source>
-            <translation>cor de fundo: rgb(255, 255, 238);
+            <translation type="obsolete">cor de fundo: rgb(255, 255, 238);
 seleção de cor de fundo: rgb(85, 0, 255);</translation>
         </message>
         <message>
@@ -2135,7 +1912,7 @@ it should be the same of the dvd (for example dolby 5.1)</source>
         </message>
         <message>
             <source>Updates</source>
-            <translation>Atualizações</translation>
+            <translation type="obsolete">Atualizações</translation>
         </message>
         <message>
             <source>Unable to find wodim in /usr/bin.
@@ -2158,40 +1935,24 @@ Please install dvd+rw-tools package.</source>
 Por favor instale o pacote dvd+rw-tools.</translation>
         </message>
         <message>
-            <source>Burn ISO image to CD</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>Burn ISO image to DVD</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>Create CD Data</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>Create DVD Data</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>Video (*.avi *.mpg *.mpeg *.wmv *.flv *.mov *.asf *.rm *.mp4)</source>
             <translation>Vídeo (*.avi *.mpg *.mpeg *.wmv *.flv *.mov *.asf *.rm *.mp4)</translation>
         </message>
         <message>
             <source>Calculate Md5-Sum</source>
-            <translation>Calcular Md5-Sum</translation>
+            <translation type="obsolete">Calcular Md5-Sum</translation>
         </message>
         <message>
             <source>Calculate Sha-Sum</source>
-            <translation>Calcular Sha-Sum</translation>
+            <translation type="obsolete">Calcular Sha-Sum</translation>
         </message>
         <message>
             <source>Sha1</source>
-            <translation>Sha1</translation>
+            <translation type="obsolete">Sha1</translation>
         </message>
         <message>
             <source>Sha256</source>
-            <translation>Sha256</translation>
+            <translation type="obsolete">Sha256</translation>
         </message>
         <message>
             <source>Image Files (*.iso *.bin *.mdf *.nrg *.img)</source>
@@ -2199,23 +1960,15 @@ Por favor instale o pacote dvd+rw-tools.</translation>
         </message>
         <message>
             <source>Sha384</source>
-            <translation>Sha384</translation>
+            <translation type="obsolete">Sha384</translation>
         </message>
         <message>
             <source>Erase CD-RW or DVD±RW :</source>
             <translation>Apagar CD-RW ou DVD±RW :</translation>
         </message>
         <message>
-            <source>Burn ISO Image to CD-R/RW or DVD±R/RW :</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>Select where to Save the Youtube Video</source>
             <translation>Selecione onde deseja Salvar o Vídeo do Youtube</translation>
-        </message>
-        <message>
-            <source>Burn ISO image to CD-R/RW</source>
-            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Burn ISO image to DVD±R/RW</source>
@@ -2233,7 +1986,7 @@ Por favor, instale o pacote growisofs.</translation>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'DejaVu Sans';&quot;&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-            <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+            <translation type="obsolete">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -2249,17 +2002,13 @@ Para montar esta imagem corretamente, abra um terminal como root e digite:</tran
             <source>Unable to download youtube-dl.
 Please try again and be sure your internet connection is alive.
 If the problem persists please contact us at acetoneiso@gmail.com .</source>
-            <translation>Não foi possível baixar youtube-dl.
+            <translation type="obsolete">Não foi possível baixar youtube-dl.
 Por favor tente novamente e certifique-se de que a sua conexão com a internet esta ativa.
 Se o problema persistir, favor contactar-nos em: acetoneiso@gmail.com .</translation>
         </message>
         <message>
             <source>Delete</source>
             <translation>Excluir</translation>
-        </message>
-        <message>
-            <source>Burn Image to CD-R/RW</source>
-            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Burn Image ISO/CUE/TOC to CD-R/RW or DVD±R/RW :</source>
@@ -2369,19 +2118,230 @@ Please install aria2 package.</source>
             <translation type="unfinished"></translation>
         </message>
         <message>
-            <source>AcetoneISO::Error</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>Completed</source>
             <translation type="unfinished"></translation>
         </message>
         <message>
-            <source>Click Mount button to mount an image.</source>
+            <source>Click Unmount button to unmount:</source>
             <translation type="unfinished"></translation>
         </message>
         <message>
-            <source>Click Unmount button to unmount:</source>
+            <source>Errors</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&lt;html&gt;&lt;head/&gt;&lt;body/&gt;&lt;/html&gt;</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>Calculate Md5-&amp;Sum</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Mount in a specified folder</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Boot</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Calculate Sha-Sum</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Generate ISO from CD/DVD and it is:</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Play DVD image</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;YouTube Download Video</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>Archive &amp;Manager</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Split Image in Volumes</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Compress Image</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Encrypt Image</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;database</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Generate to file</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Check</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Manual</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;About</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Extract Boot Image</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Convert Image to ISO</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>Convert &amp;MacOs Image</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>Generate &amp;ISO from folder</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Mount</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Unmount</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Extract Image Content to a folder</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Generate Cue for BIN/IMG images</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Rip DVD 2 Xvid AVI</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>Convert &amp;generic video 2 Xvid AVI</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Convert FLV 2 AVI</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Play</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Anonymous Login</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;User Account Login</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;a standard data CD/DVD</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>a &amp;CD Audio</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>a Playstation &amp;1 Game</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>a &amp;protected PC Game CD/DVD</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Mount Image</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;MetaCafe Download Video</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Merge Split Image</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Split</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Compress</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Extract</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Encrypt</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Decrypt</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>Extract a &amp;RAR password protected</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Extract Audio from a Video file</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Unmount Image</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>Convert &amp;video for PSP™</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Sha1</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>S&amp;ha256</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>Sha&amp;384</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>no xorrisofs found in /usr/bin</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>Images(*.iso)</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>Error, could not mount image.
+Solution:
+Try converting the image to ISO or extract the content to a folder from the upper menu &quot;Image Conversion.&quot;
+NOTE: it is NOT possible to mount multi-sector images.</source>
             <translation type="unfinished"></translation>
         </message>
     </context>
@@ -2390,49 +2350,20 @@ Please install aria2 package.</source>
         <message>
             <source>No CD/DVD device found.
 If you think this is a bug please report it.</source>
-            <translation type="unfinished"></translation>
+            <translation type="unfinished">Nenhum dispositivo de CD/DVD encontrado.
+Se você acha que isso é um bug, por favor reporte-o.</translation>
         </message>
         <message>
             <source>No CD/DVD device found</source>
             <translation>Nenhum dispositivo de CD/DVD encontrado</translation>
         </message>
         <message>
-            <source>No CD/DVD device found capable of writing to CD-RW discs.
-If you think this is a bug please report it.</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>The CD-RW is getting blanked...</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>Insert a CD-RW disc.</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>The disc isn't a CD-RW. Please insert a CD-RW disc.</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>CD-RW successfully found in device.</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>You decided to blank the CD-RW.
-Are you sure?</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>Process Successfully Finished!</source>
             <translation type="unfinished"></translation>
         </message>
         <message>
-            <source>Burn ISO to CD-R/RW</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>Device:</source>
-            <translation type="unfinished"></translation>
+            <translation type="unfinished">Dispositivo:</translation>
         </message>
         <message>
             <source>This combobox shows all the cdrom CD-RW capable devices found in your system</source>
@@ -2440,14 +2371,6 @@ Are you sure?</source>
         </message>
         <message>
             <source>Speed:</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>Select ISO to burn to CD-R/RW :</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>Start blanking your disc</source>
             <translation type="unfinished"></translation>
         </message>
         <message>
@@ -2463,25 +2386,13 @@ Are you sure?</source>
             <translation type="unfinished"></translation>
         </message>
         <message>
-            <source>Play sound notice at end</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>Progress:</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>This display shows the progress of the blanking process</source>
             <translation type="unfinished"></translation>
         </message>
         <message>
             <source>No CD/DVD device found capable of writing to CD-R/RW discs.
 If you think this is a bug please report it.</source>
             <translation>Nenhum dispositivo de CD/DVD encontrado capaz de gravar em discos de CD-R/RW. Se você acha que isso é um bug, por favor reporte-o.</translation>
-        </message>
-        <message>
-            <source>AcetoneISO is burning your ISO to the</source>
-            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Insert a CD-R/RW disc.</source>
@@ -2507,10 +2418,6 @@ Por favor inserir um disco CD-R/RW em branco, ou formatar o disco com a função
         </message>
         <message>
             <source>successfully found in device.</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>You decided to burn the</source>
             <translation type="unfinished"></translation>
         </message>
         <message>
@@ -2540,14 +2447,6 @@ Are you sure?</source>
         </message>
         <message>
             <source>Select Image to Burn</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>Image Files (*.iso *.bin *.img)</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>The Image you selected does not exist.</source>
             <translation type="unfinished"></translation>
         </message>
         <message>
@@ -2616,30 +2515,6 @@ Por favor instale o pacote cue2toc.</translation>
     <context>
         <name>burniso2dvd</name>
         <message>
-            <source>Erase DVD±RW</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>Selecting this will completely blank your DVD±RW. This is not recommended and may damage your media on if used several times</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>Blank  the entire disk (not recommended)</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>Quick Blank</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>This will eject your disc when the blank process ends</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>Eject the disk after doing the work</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>Progress:</source>
             <translation type="unfinished"></translation>
         </message>
@@ -2648,16 +2523,8 @@ Por favor instale o pacote cue2toc.</translation>
             <translation type="unfinished"></translation>
         </message>
         <message>
-            <source>Play sound notice at end</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>Device:</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>This combobox shows all the DVD±RW capable devices found in your system</source>
-            <translation type="unfinished"></translation>
+            <translation type="unfinished">Dispositivo:</translation>
         </message>
         <message>
             <source>Start</source>
@@ -2666,7 +2533,8 @@ Por favor instale o pacote cue2toc.</translation>
         <message>
             <source>No CD/DVD device found.
 If you think this is a bug please report it.</source>
-            <translation type="unfinished"></translation>
+            <translation type="unfinished">Nenhum dispositivo de CD/DVD encontrado.
+Se você acha que isso é um bug, por favor reporte-o.</translation>
         </message>
         <message>
             <source>No CD/DVD device found</source>
@@ -2675,14 +2543,6 @@ If you think this is a bug please report it.</source>
         <message>
             <source>No CD/DVD device found capable of writing to DVD-RW discs.
 If you think this is a bug please report it.</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>The</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>is getting blanked...</source>
             <translation type="unfinished"></translation>
         </message>
         <message>
@@ -2706,31 +2566,12 @@ If you think this is a bug please report it.</source>
             <translation>Você inseriu um </translation>
         </message>
         <message>
-            <source>You inserted a DVD+RW disc, however your CD/DVD device is uncapable of writing to DVD+RW discs.</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>successfully found in device.</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>You decided to blank the</source>
             <translation type="unfinished"></translation>
         </message>
         <message>
             <source>
 Are you sure?</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>is already formatted.
-There is no need to format it because you can simply overwrite the media.
-If you really want to blank it, choose Blank the Entire disc in the below window but we highly discourage you from doing so.
-Overwriting the</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>is the simplest and safest thing to do.</source>
             <translation type="unfinished"></translation>
         </message>
         <message>
@@ -2740,10 +2581,6 @@ Overwriting the</source>
         <message>
             <source> that is not Empty. Please put an empty DVD</source>
             <translation> isso não está Vazio. Por favor coloque um DVD vazio.</translation>
-        </message>
-        <message>
-            <source>This combobox shows all the cdrom CD-RW capable devices found in your system</source>
-            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Speed:</source>
@@ -2776,14 +2613,6 @@ Overwriting the</source>
         <message>
             <source> disc, however your CD/DVD device is uncapable of writing to such discs.</source>
             <translation> disco, contudo seu dispositivo de CD/DVD é incapaz de gravar para esses discos.</translation>
-        </message>
-        <message>
-            <source>Select Image to Burn</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>Image Files (*.iso *.bin *.img)</source>
-            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>The Image you selected does not exist.</source>
@@ -2882,10 +2711,6 @@ Are you sure?</source>
             <translation>Dispositivo:</translation>
         </message>
         <message>
-            <source>This combobox shows all the cdrom capable devices found in your system</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>Selecting this will completely blank your CD-RW</source>
             <translation type="unfinished"></translation>
         </message>
@@ -2928,10 +2753,6 @@ Are you sure?</source>
         <message>
             <source>No CD/DVD device found capable of writing to CD-RW discs.
 If you think this is a bug please report it.</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>Play sound notice at end</source>
             <translation type="unfinished"></translation>
         </message>
         <message>
@@ -2952,32 +2773,6 @@ Se você acha que isso é um bug, por favor reporte-o.</translation>
             <translation>Nenhum dispositivo de CD/DVD encontrado.</translation>
         </message>
         <message>
-            <source>No CD/DVD device found capable of writing to CD-RW discs.
-If you think this is a bug please report it.</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>The CD-RW is getting blanked...</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>Insert a CD-RW disc.</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>The disc isn't a CD-RW. Please insert a CD-RW disc.</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>CD-RW successfully found in device.</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>You decided to blank the CD-RW.
-Are you sure?</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>Process Successfully Finished!</source>
             <translation type="unfinished"></translation>
         </message>
@@ -2987,27 +2782,7 @@ Are you sure?</source>
         </message>
         <message>
             <source>Device:</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>This combobox shows all the cdrom capable devices found in your system</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>Selecting this will completely blank your CD-RW</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>Blank  the entire disk</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>This will not delete files but only PMA, TOC and the pregap</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>Minimally blank the entire disk (PMA, TOC, pregap)</source>
-            <translation type="unfinished"></translation>
+            <translation type="unfinished">Dispositivo:</translation>
         </message>
         <message>
             <source>This will eject your disc when the blank process ends</source>
@@ -3031,10 +2806,6 @@ Are you sure?</source>
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>Play sound notice at end</source>
             <translation type="unfinished"></translation>
         </message>
         <message>
@@ -3114,14 +2885,6 @@ Overwriting the</source>
     <context>
         <name>manual</name>
         <message>
-            <source>AcetoneISO2::Manual</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
-            <source>Exit</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>AcetoneISO::Manual</source>
             <translation>AcetoneISO::Manual</translation>
         </message>
@@ -3133,16 +2896,12 @@ Overwriting the</source>
     <context>
         <name>options</name>
         <message>
-            <source>AcetoneISO2::Options</source>
-            <translation type="unfinished"></translation>
-        </message>
-        <message>
             <source>Iso from folder</source>
             <translation>Pasta de ISO</translation>
         </message>
         <message>
             <source>Standard Settings</source>
-            <translation>Configurações Padrão</translation>
+            <translation type="obsolete">Configurações Padrão</translation>
         </message>
         <message>
             <source>will let you add an ID to the ISO</source>
@@ -3150,7 +2909,7 @@ Overwriting the</source>
         </message>
         <message>
             <source>User Settings</source>
-            <translation>Configurações do Usuário</translation>
+            <translation type="obsolete">Configurações do Usuário</translation>
         </message>
         <message>
             <source>Media player</source>
@@ -3158,15 +2917,15 @@ Overwriting the</source>
         </message>
         <message>
             <source>Kaffeine</source>
-            <translation>Kaffeine</translation>
+            <translation type="obsolete">Kaffeine</translation>
         </message>
         <message>
             <source>Vlc</source>
-            <translation>Vlc</translation>
+            <translation type="obsolete">Vlc</translation>
         </message>
         <message>
             <source>SMPlayer</source>
-            <translation>SMPlayer</translation>
+            <translation type="obsolete">SMPlayer</translation>
         </message>
         <message>
             <source>File manager</source>
@@ -3178,7 +2937,7 @@ Overwriting the</source>
         </message>
         <message>
             <source>Kde</source>
-            <translation>Kde</translation>
+            <translation type="obsolete">Kde</translation>
         </message>
         <message>
             <source>it will use Nautilus file manager</source>
@@ -3186,19 +2945,11 @@ Overwriting the</source>
         </message>
         <message>
             <source>Nautilus</source>
-            <translation>Nautilus</translation>
-        </message>
-        <message>
-            <source>ok</source>
-            <translation type="unfinished"></translation>
+            <translation type="obsolete">Nautilus</translation>
         </message>
         <message>
             <source>Database</source>
             <translation>Base de Dados</translation>
-        </message>
-        <message>
-            <source>Set database root folder</source>
-            <translation type="unfinished"></translation>
         </message>
         <message>
             <source>Reset options to default values.</source>
@@ -3222,11 +2973,11 @@ Overwriting the</source>
         </message>
         <message>
             <source>Thunar</source>
-            <translation>Thunar</translation>
+            <translation type="obsolete">Thunar</translation>
         </message>
         <message>
             <source>Don't Open a file manager</source>
-            <translation>Não abrir um gerenciador de arquivos</translation>
+            <translation type="obsolete">Não abrir um gerenciador de arquivos</translation>
         </message>
         <message>
             <source>What is Database?</source>
@@ -3278,7 +3029,7 @@ Overwriting the</source>
         </message>
         <message>
             <source>Lxde</source>
-            <translation>Lxde</translation>
+            <translation type="obsolete">Lxde</translation>
         </message>
         <message>
             <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
@@ -3286,11 +3037,58 @@ Overwriting the</source>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans';&quot;&gt;If you activate Scan Subdirectories checkbox, avoid setting database root folder directly to your ~home folder or system folders.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-            <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+            <translation type="obsolete">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'DejaVu Sans';&quot;&gt;Se você ativar a verificação de Subdiretórios checkbox, evite definir o banco de dados de sua pasta root diretamente para a sua pasta ~home ou pastas do sistema .&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        </message>
+        <message>
+            <source>Stan&amp;dard Settings</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;User Settings</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Kaffeine</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>Vl&amp;c</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>S&amp;MPlayer</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Dolphin</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>Na&amp;utilus</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>&amp;Thunar</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>Don't Open a &amp;file manager</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>L&amp;xde</source>
+            <translation type="unfinished"></translation>
+        </message>
+        <message>
+            <source>
+			&lt;html&gt;&lt;head/&gt;&lt;body&gt;
+			If you activate Scan Subdirectories checkbox, avoid setting database root folder directly to your ~home folder or system folders.&lt;/body&gt;&lt;/html&gt;
+			</source>
+            <translation type="unfinished"></translation>
         </message>
     </context>
     <context>
@@ -3310,10 +3108,6 @@ Você verá todas as imagens no visor. onde você pode rapidamente monta-los sim
     </context>
     <context>
         <name>progress</name>
-        <message>
-            <source>AcetoneISO2::Progress</source>
-            <translation type="unfinished"></translation>
-        </message>
         <message>
             <source>Please wait... work in progress</source>
             <translation>Por favor, espera... trabalho em progresso</translation>
