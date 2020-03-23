@@ -166,7 +166,7 @@ void acetoneiso::printOutaudiotools(int, QProcess::ExitStatus)
 	    QMainWindow::showNormal();
 	int valore_uscita = AUdio.exitCode();
 	if( valore_uscita == 0 )
-	QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
+	QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
 	else
 	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) + tr("\nPlease see the log file in   ") + QDir::home().path() + ("/.acetoneiso/acetoneiso.log"));
 	}
@@ -176,7 +176,7 @@ void acetoneiso::printOutripaudio(int, QProcess::ExitStatus)
 	    QMainWindow::showNormal();
 	int valore_uscita = RIpaudio.exitCode();
 	if( valore_uscita == 0 )
-	QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
+	QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
 	else
 	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
 	}
