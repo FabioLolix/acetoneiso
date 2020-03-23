@@ -1,3 +1,9 @@
+acetoneiso (2.4-3build1) focal; urgency=medium
+
+  * No-change rebuild for libgcc-s1 package name change.
+
+ -- Matthias Klose <doko@ubuntu.com>  Mon, 23 Mar 2020 07:09:16 +0100
+
 acetoneiso (2.4-3) unstable; urgency=medium
 
   * Port code to Qt 5 (Closes: #784449, #875929, #874814)
