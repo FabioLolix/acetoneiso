@@ -1,0 +1,2 @@
+  * debian/control: Change the Architecture field from linux-any to any as LP
+    doesn't support linux-any yet. 
