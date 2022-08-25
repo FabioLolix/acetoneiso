@@ -1,0 +1,9 @@
+  * Mark the package as linux-any, since fuseiso is not available in
+    non-linux platforms (Closes: #747457)
+  * Add appropriate lintian overrides, since upstream homepage is not
+    available any more
+  * Drop patches/add_desktop_categories since categories are now included in
+    upstream version
+  * Update translations from Launchpad (2014-03-05)
+    - Updated Russian one
+    - Included Slovakian one
