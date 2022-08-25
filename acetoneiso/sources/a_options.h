@@ -66,6 +66,10 @@ if( file.exists() ) {
       radioButton_2->setChecked(true);
      }     
 
+   if(str3.contains("lxde", Qt::CaseInsensitive)) {
+      radioButton_4->setChecked(true);
+     }
+
    if(str3.contains("nofilemanager", Qt::CaseInsensitive)) {
       radioButton_3->setChecked(true);
      } 
@@ -214,6 +218,11 @@ if( radioButton_2->isChecked() ) {
    out << ( "FILE_BROWSER = thunar \n" );
    }
   
+if( radioButton_4->isChecked() ) {
+   QTextStream out(&file);
+   out << ( "FILE_BROWSER = lxde \n" );
+   }
+
 if( radioButton_3->isChecked() ) {
    QTextStream out(&file);
    out << ( "FILE_BROWSER = nofilemanager \n" );

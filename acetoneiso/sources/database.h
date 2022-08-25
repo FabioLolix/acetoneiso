@@ -21,17 +21,19 @@ void acetoneiso::initial_get_database()
 		QDir Home = QDir::home();
 		QFile file(Home.path() + "/.acetoneiso/acetoneiso.conf");
 		file.open(QIODevice::ReadOnly);//lo apro in sola lettura
-		QString strd = (leggiRigo( 4, &file ));
+		QByteArray utf = (leggiRigo( 4, &file ));
+		QString strd = QString::fromUtf8(utf);
 		strd.remove(0,5);
 		strd.chop(1);
-		//qDebug() << strd;
+		
 		listWidget->clear();
 
 		//a questo punto mi ritrovo a linea 5 che corrisponde al settaggio database ricorsione
 		QTextStream in(&file);
 		QString str1 = in.readLine();
 		QDirIterator *it;
-
+		
+		
 		if (str1.contains("yesrecursive", Qt::CaseInsensitive)) {
 		   it = new QDirIterator(strd, QDir::Files, QDirIterator::Subdirectories);
 		}
@@ -42,7 +44,6 @@ void acetoneiso::initial_get_database()
 		
 		int position = 1;
 		while (it->hasNext() ) {		  
-		  
 		QString scan_file = it->next();
 
 		QFileInfo getinfo(scan_file);
@@ -55,6 +56,7 @@ void acetoneiso::initial_get_database()
 		    //qDebug() << scan_file;
 		    listWidget->insertItem(position, scan_file );
 		    position = position + 1 ;
+		    
 		  }
 		  
 		}
@@ -70,7 +72,8 @@ void acetoneiso::mdatabase(QListWidgetItem *item)
 QDir Home = QDir::home();
 QFile file(Home.path() + "/.acetoneiso/acetoneiso.conf");
 file.open(QIODevice::ReadOnly);//lo apro in sola lettura
-QString strd = (leggiRigo( 4, &file ));
+QByteArray utf = (leggiRigo( 4, &file ));
+QString strd = QString::fromUtf8(utf);
 strd.remove(0,5);
 strd.chop(1);
 //controllo che se strd finisce con / allora si deve togliere.
@@ -106,7 +109,8 @@ if ( !listWidget->currentItem() == 0 )
 QDir Home = QDir::home();
 QFile file(Home.path() + "/.acetoneiso/acetoneiso.conf");
 file.open(QIODevice::ReadOnly);//lo apro in sola lettura
-QString strd = (leggiRigo( 4, &file ));
+QByteArray utf = (leggiRigo( 4, &file ));
+QString strd = QString::fromUtf8(utf);
 strd.remove(0,5);
 strd.chop(1);
 //controllo che se strd finisce con / allora si deve togliere.
@@ -148,7 +152,8 @@ void acetoneiso::menuMount()
 QDir Home = QDir::home();
 QFile file(Home.path() + "/.acetoneiso/acetoneiso.conf");
 file.open(QIODevice::ReadOnly);//lo apro in sola lettura
-QString strd = (leggiRigo( 4, &file ));
+QByteArray utf = (leggiRigo( 4, &file ));
+QString strd = QString::fromUtf8(utf);
 strd.remove(0,5);
 strd.chop(1);
 //controllo che se strd finisce con / allora si deve togliere.
@@ -232,7 +237,12 @@ void acetoneiso::database_label() {
 QDir Homed = QDir::home();
 QFile filed(Homed.path() + "/.acetoneiso/acetoneiso.conf");
 filed.open(QIODevice::ReadOnly | QIODevice::Text);
-QString list = filed.readAll();
+QByteArray listb = filed.readAll();
+
+QString list = QString::fromUtf8(listb);
+//qDebug() << list ;
+
+
 QStringList database_list = list.split("\n");
 database_list = database_list[3].split("=",QString::SkipEmptyParts);
 //qDebug() << database_list[1];

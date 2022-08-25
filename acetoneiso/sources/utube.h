@@ -11,21 +11,40 @@
 //    GNU General Public License for more details.
 //
 //    You should have received a copy of the GNU General Public License
-//    along with AcetoneISO.  If not, see <http://www.gnu.org/licenses/>. 
-void acetoneiso::utube()
-{
+//    along with AcetoneISO.  If not, see <http://www.gnu.org/licenses/>.
 
-// faccio scaricare youtube-dl ogni volta perche' si aggiorna sempre. tanto il file occupa appena 10kb e fa subito a scaricarlo
-// con questa tecnica un utente che non aggiorna spesso acetoneiso è cmq abilitato a poter scaricare da youtube nel tempo.
-//youtube ha l'abitudine di cambiare metodo di download piu di una volta al mese quindi questa è la soluzione piu efficiente
-QDir Homeutube = QDir::home();
+int acetoneiso::utubedownload() {
+ QDir Homeutube = QDir::home();
 QFile yutubbodl(Homeutube.path() + "/.acetoneiso/youtube-dl");
 yutubbodl.remove();
 //system ("rm $HOME/.acetoneiso/youtube-dl > /dev/null 2>&1");
-system ("cd $HOME/.acetoneiso/;wget http://digilander.libero.it/bulletxt/youtube-dl > /dev/null 2>&1");
+if (system ("cd $HOME/.acetoneiso/;wget http://digilander.libero.it/bulletxt/youtube-dl > /dev/null 2>&1" )  ) {
+  
+}
 //system ("chmod 755 $HOME/.acetoneiso/youtube-dl > /dev/null 2>&1");
 
-yutubbodl.setPermissions(QFile::ReadOwner | QFile::WriteOwner | QFile::ExeOwner | QFile::ExeGroup | QFile::ReadGroup | QFile::ReadOther | QFile::ExeOther);
+yutubbodl.setPermissions(QFile::ReadOwner | QFile::WriteOwner | QFile::ExeOwner | QFile::ExeGroup | QFile::ReadGroup | QFile::ReadOther | QFile::ExeOther); 
+if (yutubbodl.exists()) {
+  return 0;
+}
+else {
+return 1;
+}
+
+}
+
+
+void acetoneiso::utube()
+{
+utubedownload();
+
+if (utubedownload() == 1) {
+       QMessageBox::warning(this, "AcetoneISO",tr("Unable to download youtube-dl.\nPlease try again and be sure your internet connection is alive.\nIf the problem persists please contact us at acetoneiso@gmail.com ."));
+       return;
+}
+
+QDir Homeutube = QDir::home();
+
 
 bool ok;
 QString text = QInputDialog::getText(this, tr("AcetoneISO::YouTube"),
@@ -51,7 +70,10 @@ return;
  	connect(UTube, SIGNAL(readyReadStandardOutput()), SLOT(updateProgressDisplay_UTube() )); 
 	connect( UTube, SIGNAL(finished(int, QProcess::ExitStatus)), this, SLOT(printOututube(int, QProcess::ExitStatus))); 
 	
-      UTube->setWorkingDirectory(QDir::home().path());
+	  QDir upath(folder);
+	  QString youtube_path = upath.filePath(folder);
+	  //qDebug() << youtube_path;
+	 UTube->setWorkingDirectory(youtube_path);
       UTube->start( utube_file.fileName(), QStringList() << "-b" << "-t" << text   );
 
      
@@ -62,15 +84,13 @@ return;
 
 void acetoneiso::utubeuser()
 {
-// faccio scaricare youtube-dl ogni volta perche' si aggiorna sempre. tanto il file occupa appena 10kb e fa subito a scaricarlo
-// con questa tecnica un utente che non aggiorna spesso acetoneiso è cmq abilitato a poter scaricare da youtube nel tempo.
-//youtube ha l'abitudine di cambiare metodo di download piu di una volta al mese quindi questa è la soluzione piu efficiente
+utubedownload();
+if (utubedownload() == 1) {
+       QMessageBox::warning(this, "AcetoneISO",tr("Unable to download youtube-dl.\nPlease try again and be sure your internet connection is alive.\nIf the problem persists please contact us at acetoneiso@gmail.com ."));
+       return;
+}
 QDir Homeutube = QDir::home();
-QFile yutubbodl(Homeutube.path() + "/.acetoneiso/youtube-dl");
-yutubbodl.remove();
-system ("cd $HOME/.acetoneiso/;wget http://digilander.libero.it/bulletxt/youtube-dl > /dev/null 2>&1");
-//system ("chmod 755 $HOME/.acetoneiso/youtube-dl > /dev/null 2>&1");
-yutubbodl.setPermissions(QFile::ReadOwner | QFile::WriteOwner | QFile::ExeOwner | QFile::ExeGroup | QFile::ReadGroup | QFile::ReadOther | QFile::ExeOther);
+
 
 bool ok;
 QString text = QInputDialog::getText(this, tr("AcetoneISO::YouTube"),
@@ -104,8 +124,11 @@ return;
 	 UTube->setProcessChannelMode(QProcess::MergedChannels);	
  	//connection to update the display
  	connect(UTube, SIGNAL(readyReadStandardOutput()), SLOT(updateProgressDisplay_UTube() )); 
-	connect( UTube, SIGNAL(finished(int, QProcess::ExitStatus)), this, SLOT(printOututube(int, QProcess::ExitStatus))); 
-	 UTube->setWorkingDirectory(QDir::home().path());
+	connect( UTube, SIGNAL(finished(int, QProcess::ExitStatus)), this, SLOT(printOututube(int, QProcess::ExitStatus)));
+	  QDir upath(folder);
+	  QString youtube_path = upath.filePath(folder);
+	  //qDebug() << youtube_path;
+	 UTube->setWorkingDirectory(youtube_path);
          UTube->start( utube_file.fileName(), QStringList()  << "-u" << text2 << "-p" << text3 << "-b" << "-t" << text  );
             
            }
@@ -126,7 +149,8 @@ QDir Homeutube = QDir::home();
 QFile yutubbodl(Homeutube.path() + "/.acetoneiso/metacafe-dl");
 yutubbodl.remove();
 //system ("rm $HOME/.acetoneiso/metacafe-dl > /dev/null 2>&1");
-system ("cd $HOME/.acetoneiso/;wget http://www.arrakis.es/~rggi3/metacafe-dl/metacafe-dl > /dev/null 2>&1");
+if (system ("cd $HOME/.acetoneiso/;wget http://www.arrakis.es/~rggi3/metacafe-dl/metacafe-dl > /dev/null 2>&1")) {
+}
 //system ("chmod 755 $HOME/.acetoneiso/metacafe-dl > /dev/null 2>&1");
 yutubbodl.setPermissions(QFile::ReadOwner | QFile::WriteOwner | QFile::ExeOwner | QFile::ExeGroup | QFile::ReadGroup | QFile::ReadOther | QFile::ExeOther);
 
