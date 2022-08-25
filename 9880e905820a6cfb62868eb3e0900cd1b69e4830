@@ -1,0 +1,6 @@
+  * Merge from debian (LP: #682496 )
+  * Remaining changes [Thanks to Michael Bienia]:
+    - debian/control:
+      + Help the buildd to pick the correct build dependency by dropping
+        libqt4-dev (<< 4:4.7.0~beta2). Our version of libqt4-dev is newer
+        due to bug #594916 the buildd doesn't use the alternative instead.
