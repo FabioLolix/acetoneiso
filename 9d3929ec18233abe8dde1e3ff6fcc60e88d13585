@@ -1,0 +1,10 @@
+  * debian/control:
+    - Removed or-build-dependency libqt4-phonon-dev, since it is covered by
+      libphonon-dev.
+    - Changed the order in the suggestion list of the file managers so that
+      nautilus (the usual default) is first.
+    - Updated the description to something more user friendly (Closes:
+      #591411, LP: #602688) [Thanks to Sense Hofstede]
+    - Updated debhelper dependency to version 7
+  * debian/compat:
+    - Bumped version to 7
