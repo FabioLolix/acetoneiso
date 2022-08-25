@@ -1,0 +1,9 @@
+  * Replace fuse-utils build-dep with fuse, since
+   the package has been renamed (Closes: #698120)
+  * Update translations from Launchpad
+  * Support for hardening
+    - Bumped compatibility level to 9
+    - Bumped debhelper build-dep version to 9
+    - Enabled hardening flags in debian/rules
+  * Updated debian/copyright in format 1.0
+  * Bumped standards version to 3.9.4
