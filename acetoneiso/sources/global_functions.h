@@ -15,77 +15,77 @@
 
 //donazione
 void acetoneiso::paypal() {
-  QUrl url("http://www.acetoneteam.org/donate.html");
+  QUrl url("http://www.acetoneteam.org/viewpage.php?page_id=3");
   QDesktopServices::openUrl(url);
 }
 
 
 //funzione che si occupa di vedere se c'e' una virtual drive libera, se c'e' chiama il mount passandogli il percorso dell immagine e del virtual drive libero
 void acetoneiso::global_functions_mount(QString immagine_con_percorso) {
-QFile fus;
-fus.setFileName("/usr/bin/fuseiso");
-if (!fus.exists()) {
-QMessageBox::critical(this, "AcetoneISO::Warning", "Error: /usr/bin/fuseiso not found.\nPlease install fuseiso package.");
-return;
-}
+  QFile fus;
+  fus.setFileName("/usr/bin/fuseiso");
+  if (!fus.exists()) {
+    QMessageBox::critical(this, "AcetoneISO::Warning", "Error: /usr/bin/fuseiso not found.\nPlease install fuseiso package.");
+    return;
+  }
   
-create_virtual_drives();
+  create_virtual_drives();
 
-QDir Home = QDir::home();
-QFile file(Home.path() + "/.acetoneiso/acetoneiso.conf");
-file.open(QIODevice::ReadOnly);//lo apro in sola lettura
-QString strd = (leggiRigo( 4, &file ));
-strd.remove(0,5);
-strd.chop(1);
-//controllo che se strd finisce con / allora si deve togliere.
-if( strd.endsWith( "/" ) ) {
-   strd.chop(1);
-   }
-QString isodamontare =  immagine_con_percorso;
+  QDir Home = QDir::home();
+  QFile file(Home.path() + "/.acetoneiso/acetoneiso.conf");
+  file.open(QIODevice::ReadOnly);//lo apro in sola lettura
+  QString strd = (leggiRigo( 4, &file ));
+  strd.remove(0,5);
+  strd.chop(1);
+  //controllo che se strd finisce con / allora si deve togliere.
+  if( strd.endsWith( "/" ) ) {
+    strd.chop(1);
+    }
+  QString isodamontare =  immagine_con_percorso;
 
-QDir Temp = QDir::temp();
-Temp.cd("acetoneiso");
-QString percorsoTemp = Temp.path();
-QFile Mtab("/etc/mtab");//dichiaro un file Mtab che sarebbe /etc/mtab
-Mtab.open(QIODevice::ReadOnly);//lo apro in sola lettura
-QString str1 = (Mtab.readAll());//leggo il contenuto del file mtab
+  QDir Temp = QDir::temp();
+  Temp.cd("acetoneiso");
+  QString percorsoTemp = Temp.path();
+  QFile Mtab("/etc/mtab");//dichiaro un file Mtab che sarebbe /etc/mtab
+  Mtab.open(QIODevice::ReadOnly);//lo apro in sola lettura
+  QString str1 = (Mtab.readAll());//leggo il contenuto del file mtab
 
-QFileInfo fi(isodamontare);
-QString onlyfile = fi.fileName();
-QString image_with_path = isodamontare;
-QFile getfile;
-getfile.setFileName(isodamontare);
-float bignum = getfile.size();
+  QFileInfo fi(isodamontare);
+  QString onlyfile = fi.fileName();
+  QString image_with_path = isodamontare;
+  QFile getfile;
+  getfile.setFileName(isodamontare);
+  float bignum = getfile.size();
 
-float divide;
-divide = (bignum / 1000) / 1000 ;
+  float divide;
+  divide = (bignum / 1000) / 1000 ;
 
-QString percorsovirtuale;
-int x = 1;
-while( x < 8 ) {
-   if( !str1.contains( Home.path() + "/virtual-drives/" + QString::number( x ) ) ) {
+  QString percorsovirtuale;
+  int x = 1;
+  while( x < 8 ) {
+    if( !str1.contains( Home.path() + "/virtual-drives/" + QString::number( x ) ) ) {
       percorsovirtuale = ( Home.path() + "/virtual-drives/" + QString::number( x ) );
       Monta( isodamontare, percorsovirtuale );
-         while( FUse.waitForFinished() ) { //aspetto che finisca il processo fuse per controllare se è stata montata
-         }
-         //check if udf filesystem
-         QFile checkUDF(percorsovirtuale + "/readme.txt");
-	 checkUDF.open(QIODevice::ReadOnly);
-	 QByteArray bcheckUDF = checkUDF.readAll();
-	 QString readUDF = bcheckUDF;
-	 if (readUDF.contains("This disc contains a \"UDF\" ", Qt::CaseInsensitive)  ) {
-	  QMessageBox::warning(this, "AcetoneISO::Warning",tr("This Image appears to have an UDF filesystem.\nTo correctly mount this image, open a terminal as root user and type:") + "\nmount -t auto -o loop \"" + image_with_path + "\" /$path_to_somwhere/ " );
-	 }
+      while( FUse.waitForFinished() ) { //aspetto che finisca il processo fuse per controllare se è stata montata
+      }
+      //check if udf filesystem
+      QFile checkUDF(percorsovirtuale + "/readme.txt");
+      checkUDF.open(QIODevice::ReadOnly);
+      QByteArray bcheckUDF = checkUDF.readAll();
+      QString readUDF = bcheckUDF;
+      if (readUDF.contains("This disc contains a \"UDF\" ", Qt::CaseInsensitive)  ) {
+	QMessageBox::warning(this, "AcetoneISO::Warning",tr("This Image appears to have an UDF filesystem.\nTo correctly mount this image, open a terminal as root user and type:") + "\nmount -t auto -o loop \"" + image_with_path + "\" /$path_to_somwhere/ " );
+      }
          
-         openBrowser( percorsovirtuale, onlyfile, divide, percorsoTemp, image_with_path );
+      openBrowser( percorsovirtuale, onlyfile, divide, percorsoTemp, image_with_path );
       break;
    }
-   else {
+    else {
       x++;
-   }
+    }
 }
-if( x == 8 ) {
-      QMessageBox::warning(this, "AcetoneISO::Warning",tr("All Virtual Drives are busy,\n"
+  if( x == 8 ) {
+    QMessageBox::warning(this, "AcetoneISO::Warning",tr("All Virtual Drives are busy,\n"
 							"Unmount some Virtual Drive first!"));
    }
    
@@ -98,28 +98,28 @@ if( x == 8 ) {
 //gestisce l'apertura del file manager in base alle opzioni
 void acetoneiso::openFileManager(QString immagine_con_percorso) {
 
-QDir Home = QDir::home();//entro nella home utente
-QFile file(Home.path() + "/.acetoneiso/acetoneiso.conf");
-   file.open(QIODevice::ReadOnly);//lo apro in sola lettura
-QString strc = (leggiRigo( 3, &file ));
+  QDir Home = QDir::home();//entro nella home utente
+  QFile file(Home.path() + "/.acetoneiso/acetoneiso.conf");
+  file.open(QIODevice::ReadOnly);//lo apro in sola lettura
+  QString strc = (leggiRigo( 3, &file ));
 
-QString vd = Home.path() + "/virtual-drives/" + immagine_con_percorso;
+  QString vd = Home.path() + "/virtual-drives/" + immagine_con_percorso;
       
-        if(strc.contains("kde", Qt::CaseInsensitive)) { 	// se nelle impostazioni ho come browser kde 
-	BRowser.startDetached("kfmclient",QStringList() << "exec" << vd );
-	}
+  if(strc.contains("kde", Qt::CaseInsensitive)) { 	// se nelle impostazioni ho come browser kde 
+    BRowser.startDetached("dolphin",QStringList() << vd );
+  }
 	
-	if(strc.contains("gnome", Qt::CaseInsensitive)) { 
-	BRowser.startDetached("nautilus",QStringList() << vd );
-	}
+  if(strc.contains("gnome", Qt::CaseInsensitive)) { 
+    BRowser.startDetached("nautilus",QStringList() << vd );
+  }
 	
-	if(strc.contains("thunar", Qt::CaseInsensitive)) { 
-	BRowser.startDetached("thunar",QStringList() << vd );
-	}
+  if(strc.contains("thunar", Qt::CaseInsensitive)) { 
+    BRowser.startDetached("thunar",QStringList() << vd );
+  }
 
-        if(strc.contains("lxde", Qt::CaseInsensitive)) {
-        BRowser.startDetached("pcmanfm",QStringList() << vd );
-        }
+  if(strc.contains("lxde", Qt::CaseInsensitive)) {
+    BRowser.startDetached("pcmanfm",QStringList() << vd );
+   }
 
 /*
 	if(strc.contains("nofilemanager", Qt::CaseInsensitive)) { 
@@ -128,28 +128,28 @@ QString vd = Home.path() + "/virtual-drives/" + immagine_con_percorso;
 	*/
 	
 	
-file.close();  
+  file.close();  
   
 }
 
 
 //funzione che smonta limmagine dal display del montaggio
 void acetoneiso::umount() {
-if (!listWidget_2->currentItem() == 0)
+  if (!listWidget_2->currentItem() == 0)
 
-{
-QString oggetto(listWidget_2->currentItem()->text());
-QChar periferica(oggetto[4]);
-QString f1_string(periferica);//
-QDir percorso = ( (QDir::home()).path() + "/virtual-drives/" + periferica );
-QDir Temp = QDir::temp();
+  {
+  QString oggetto(listWidget_2->currentItem()->text());
+  QChar periferica(oggetto[4]);
+  QString f1_string(periferica);//
+  QDir percorso = ( (QDir::home()).path() + "/virtual-drives/" + periferica );
+  QDir Temp = QDir::temp();
 
-QFile f1;
-f1.setFileName( Temp.path() + "/acetoneiso/" + f1_string );
+  QFile f1;
+  f1.setFileName( Temp.path() + "/acetoneiso/" + f1_string );
 
 
-QMessageBox msgBox;
-msgBox.setText(tr("You decided to unmount:\n") + oggetto + tr("\nAre you sure?"));
+  QMessageBox msgBox;
+  msgBox.setText(tr("You decided to unmount:\n") + oggetto + tr("\nAre you sure?"));
  msgBox.setStandardButtons(QMessageBox::Yes | QMessageBox::No);
  switch (msgBox.exec()) {
  case QMessageBox::Yes:
@@ -168,16 +168,16 @@ msgBox.setText(tr("You decided to unmount:\n") + oggetto + tr("\nAre you sure?")
  }
 
 
-FUsermount.start("fusermount",QStringList() << "-u" << "-z" << percorso.path() );
+  FUsermount.start("fusermount",QStringList() << "-u" << "-z" << percorso.path() );
 
-int riga = listWidget_2->currentRow() ;
-listWidget_2->takeItem( riga  );
-f1.remove();
-FUsermount.waitForFinished();
-remove_virtual_drives();
+  int riga = listWidget_2->currentRow() ;
+  listWidget_2->takeItem( riga  );
+  f1.remove();
+  FUsermount.waitForFinished();
+  remove_virtual_drives();
 }
 else {
-QMessageBox::warning(this, "AcetoneISO::Warning",tr( "select an image to unmount from the virtual-drives display" ));
+  QMessageBox::warning(this, "AcetoneISO::Warning",tr( "select an image to unmount from the virtual-drives display" ));
 }
 
 }
@@ -238,12 +238,12 @@ void acetoneiso::load_trayicon() {
     AboutAction->setIcon(about_icon);
     OptionsAction->setIcon(options_icon);
 
-tray_has_loaded = false;   
-//load tray icon
-QDir HomeT = QDir::home();
-QFile fileT(HomeT.path() + "/.acetoneiso/acetoneiso_advanced.conf");
-fileT.open(QIODevice::ReadOnly | QIODevice::Text);
-QString tray = fileT.readAll();
+  tray_has_loaded = false;   
+  //load tray icon
+  QDir HomeT = QDir::home();
+  QFile fileT(HomeT.path() + "/.acetoneiso/acetoneiso_advanced.conf");
+  fileT.open(QIODevice::ReadOnly | QIODevice::Text);
+  QString tray = fileT.readAll();
   if(tray.contains("enabletrayicon", Qt::CaseInsensitive)) {
     trayIcon = new QSystemTrayIcon();
     QIcon icon = QIcon(":/images/Acetino2.png");
@@ -262,13 +262,14 @@ QString tray = fileT.readAll();
     trayIconMenu->addAction(quitAction);
     trayIcon->setContextMenu(trayIconMenu);    
     tray_has_loaded = true;
-connect(trayIcon, SIGNAL(activated(QSystemTrayIcon::ActivationReason)), this, SLOT(iconActivated(QSystemTrayIcon::ActivationReason)));
+    connect(trayIcon, SIGNAL(activated(QSystemTrayIcon::ActivationReason)), this, SLOT(iconActivated(QSystemTrayIcon::ActivationReason)));
   }  
 }
 
 //gestisco cosa fare quando lutente clicca su esci della tray icon
 void acetoneiso::quitto() {
  remove_virtual_drives();
+ closeAllTorrents();
  QCoreApplication::quit(); 
 }
 
@@ -279,32 +280,32 @@ void acetoneiso::mountdisplayClicked() {
   
   int size = listWidget_2->selectedItems().size();  
   if (size < 1) {
-    pushButton_2->setText(tr("Unmount"));
+    unmountLabel->setText("");
     actionUnmount_Image->setText(tr("Unmount Image"));
     pushButton_2->setEnabled(false);
     actionUnmount_Image->setEnabled(false);
    return; 
   }
 
-pushButton_2->setEnabled(true); 
-actionUnmount_Image->setEnabled(true);
-QString testo(listWidget_2->selectedItems()[0]->text()) ;
-QStringList smonta = testo.split(QRegExp("\\s+"));
-//gestisce lo spazio nel nome altrimenti lo taglia
-       int strl = smonta.size();
-       smonta.removeAt(strl - 1);
-       smonta.removeAt(0);
-       smonta.removeAt(0);
-       strl = smonta.size();
-       QString h = "";
-       int ss = 0;
-       while (ss < strl) {
-	 h = h.append(smonta[ss]);
-	 ss = ss + 1;
-       }
-h = tr("Unmount") + " " + h;
-pushButton_2->setText(h);
-actionUnmount_Image->setText(h);
+  pushButton_2->setEnabled(true); 
+  actionUnmount_Image->setEnabled(true);
+  QString testo(listWidget_2->selectedItems()[0]->text()) ;
+  QStringList smonta = testo.split(QRegExp("\\s+"));
+  //gestisce lo spazio nel nome altrimenti lo taglia
+  int strl = smonta.size();
+  smonta.removeAt(strl - 1);
+  smonta.removeAt(0);
+  smonta.removeAt(0);
+  strl = smonta.size();
+  QString h = "";
+  int ss = 0;
+  while (ss < strl) {
+    h = h.append(smonta[ss]);
+    ss = ss + 1;
+   }
+  h = tr("Click Unmount button to unmount:") + " " + h;
+  unmountLabel->setText(h);
+  actionUnmount_Image->setText(h);
   
 }
 
@@ -312,12 +313,12 @@ actionUnmount_Image->setText(h);
 
 //nasconde display del processo
 void acetoneiso::hide_process_display() {
-textBrowser->clear();
-textBrowser->hide();
-pushButton_6->setEnabled(false);
-pushButton_6->hide();
-label_6->hide();
-verticalSpacer->changeSize( 0,0,QSizePolicy::Ignored ); 
+  textBrowser->clear();
+  textBrowser->hide();
+  pushButton_6->setEnabled(false);
+  pushButton_6->hide();
+  label_6->hide();
+  verticalSpacer->changeSize( 0,0,QSizePolicy::Ignored ); 
 }
 
 //mostra il display del processo in esecuzione e i relativi bottoni, label ecc
@@ -352,66 +353,64 @@ void acetoneiso::restore_all_button_processes() {
 
 //fa il display del processo vidgen
 void acetoneiso::updateProgressDisplay_vidgen() {
-process_output = VIdgen->readAllStandardOutput(); 
-textBrowser->setPlainText(process_output);
+  process_output = VIdgen->readAllStandardOutput(); 
+  textBrowser->setPlainText(process_output);
 }
 //fa il display del processo flv
 void acetoneiso::updateProgressDisplay_flv() {
-process_output = FLv->readAllStandardOutput(); 
-textBrowser->setPlainText(process_output);
+  process_output = FLv->readAllStandardOutput(); 
+  textBrowser->setPlainText(process_output);
 }
 //fa il display del processo extractaudiofromvideo
 void acetoneiso::updateProgressDisplay_extractaudiofromvideo() {
-process_output = extractaudiofromvideo->readAllStandardOutput(); 
-textBrowser->setPlainText(process_output);
+  process_output = extractaudiofromvideo->readAllStandardOutput(); 
+  textBrowser->setPlainText(process_output);
 }
 //fa il display del processo utube
 void acetoneiso::updateProgressDisplay_UTube() {
-process_output = UTube->readAllStandardOutput(); 
-textBrowser->setPlainText(process_output);
+  process_output = UTube->readAllStandardOutput(); 
+  textBrowser->setPlainText(process_output);
 }
 //fa il display di mkisofs
 void acetoneiso::updateProgressDisplay_MKisofs() {
-process_output = MKisofs->readAllStandardOutput(); 
-textBrowser->setPlainText(process_output); 
+  process_output = MKisofs->readAllStandardOutput(); 
+  textBrowser->setPlainText(process_output); 
 }
 //fa il display di convert to iso e extract (poweriso)
 void acetoneiso::updateProgressDisplay_POweriso() {
-process_output = POweriso->readAllStandardOutput(); 
-textBrowser->setPlainText(process_output);  
+  process_output = POweriso->readAllStandardOutput(); 
+  textBrowser->setPlainText(process_output);  
 }
 //fa il display del convertitore mac dmg ad iso(macimg)
 void acetoneiso::updateProgressDisplay_MAcimg() {
-process_output = MAcimg->readAllStandardOutput(); 
-textBrowser->setPlainText(process_output);   
+  process_output = MAcimg->readAllStandardOutput(); 
+  textBrowser->setPlainText(process_output);   
 }
 //fa il display del backup cd audio
 void acetoneiso::updateProgressDisplay_BAckaudio() {
-process_output = BAckaudio->readAllStandardOutput(); 
-textBrowser->setPlainText(process_output);   
+  process_output = BAckaudio->readAllStandardOutput(); 
+  textBrowser->setPlainText(process_output);   
 }
 //fa il display del rip cd psx
 void acetoneiso::updateProgressDisplay_PSxrip() {
-process_output = PSxrip->readAllStandardOutput(); 
-textBrowser->setPlainText(process_output);     
+  process_output = PSxrip->readAllStandardOutput(); 
+  textBrowser->setPlainText(process_output);     
 }
 //display del rip dvd a xvid pass 1
 void acetoneiso::updateProgressDisplay_RIp() {
-process_output = RIp->readAllStandardOutput(); 
-textBrowser->setPlainText(process_output);  
+  process_output = RIp->readAllStandardOutput(); 
+  textBrowser->setPlainText(process_output);  
 }
 //display del rip dvd a xvid pass 2
 void acetoneiso::updateProgressDisplay_RIp2() {
-process_output = RIp2->readAllStandardOutput(); 
-textBrowser->setPlainText(process_output);  
+  process_output = RIp2->readAllStandardOutput(); 
+  textBrowser->setPlainText(process_output);  
 }
 //fa display del rar password
 void acetoneiso::updateProgressDisplay_RAR() {
-process_output = RAR->readAllStandardOutput(); 
-textBrowser->setPlainText(process_output);  
+  process_output = RAR->readAllStandardOutput(); 
+  textBrowser->setPlainText(process_output);  
 }
-
-
 
 
 

@@ -93,7 +93,15 @@
     <file>images/document-revert.png</file>
     <file>images/edit-delete.png</file>
     <file>images/application-exit.png</file>
-    <file>audio/success.ogg</file>
-    <file>audio/error.ogg</file>
+
+
+
+    <file>images/downloading.png</file>
+    <file>images/document-open.png</file>
+    <file>images/document-open-remote.png</file>
+    <file>images/pause.png</file>
+    <file>images/go-down.png</file>
+
+
   </qresource>
 </RCC>
