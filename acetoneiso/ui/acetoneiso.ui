@@ -1,0 +1,1788 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <author>Fabrizio Di Marco</author>
+ <class>acetoneiso</class>
+ <widget class="QMainWindow" name="acetoneiso">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>840</width>
+    <height>538</height>
+   </rect>
+  </property>
+  <property name="sizePolicy">
+   <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+    <horstretch>0</horstretch>
+    <verstretch>0</verstretch>
+   </sizepolicy>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>694</width>
+    <height>345</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>16777215</width>
+    <height>16777215</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>AcetoneISO</string>
+  </property>
+  <property name="windowIcon">
+   <iconset resource="../acetoneiso.qrc">
+    <normaloff>:/images/Acetino2.png</normaloff>:/images/Acetino2.png</iconset>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <property name="minimumSize">
+    <size>
+     <width>0</width>
+     <height>0</height>
+    </size>
+   </property>
+   <layout class="QGridLayout" name="gridLayout_2">
+    <item row="0" column="0">
+     <widget class="QTabWidget" name="tabWidget">
+      <property name="minimumSize">
+       <size>
+        <width>344</width>
+        <height>0</height>
+       </size>
+      </property>
+      <property name="maximumSize">
+       <size>
+        <width>16777215</width>
+        <height>16777215</height>
+       </size>
+      </property>
+      <property name="tabShape">
+       <enum>QTabWidget::Rounded</enum>
+      </property>
+      <property name="currentIndex">
+       <number>0</number>
+      </property>
+      <property name="elideMode">
+       <enum>Qt::ElideNone</enum>
+      </property>
+      <property name="tabsClosable">
+       <bool>false</bool>
+      </property>
+      <property name="movable">
+       <bool>false</bool>
+      </property>
+      <widget class="QWidget" name="tab">
+       <attribute name="icon">
+        <iconset resource="../acetoneiso.qrc">
+         <normaloff>:/images/cdwriter_mount.png</normaloff>:/images/cdwriter_mount.png</iconset>
+       </attribute>
+       <attribute name="title">
+        <string>Mount Images</string>
+       </attribute>
+       <layout class="QGridLayout" name="gridLayout">
+        <item row="0" column="0" colspan="3">
+         <widget class="QListWidget" name="listWidget_2">
+          <property name="sizePolicy">
+           <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+            <horstretch>14</horstretch>
+            <verstretch>0</verstretch>
+           </sizepolicy>
+          </property>
+          <property name="minimumSize">
+           <size>
+            <width>200</width>
+            <height>0</height>
+           </size>
+          </property>
+          <property name="cursor" stdset="0">
+           <cursorShape>PointingHandCursor</cursorShape>
+          </property>
+          <property name="contextMenuPolicy">
+           <enum>Qt::CustomContextMenu</enum>
+          </property>
+          <property name="toolTip">
+           <string>Double click an image to open in file manager.
+Right click for Context Menu.</string>
+          </property>
+          <property name="styleSheet">
+           <string>background-color: rgb(250, 248, 255);
+selection-background-color: rgb(248, 146, 255);
+selection-color: rgb(82, 1, 93);</string>
+          </property>
+          <property name="dragDropMode">
+           <enum>QAbstractItemView::DropOnly</enum>
+          </property>
+         </widget>
+        </item>
+        <item row="1" column="0" colspan="3">
+         <layout class="QHBoxLayout" name="horizontalLayout">
+          <item>
+           <widget class="QPushButton" name="pushButton">
+            <property name="palette">
+             <palette>
+              <active/>
+              <inactive/>
+              <disabled/>
+             </palette>
+            </property>
+            <property name="cursor">
+             <cursorShape>PointingHandCursor</cursorShape>
+            </property>
+            <property name="toolTip">
+             <string>Click to mount an image</string>
+            </property>
+            <property name="text">
+             <string>Mount</string>
+            </property>
+            <property name="icon">
+             <iconset resource="../acetoneiso.qrc">
+              <normaloff>:/images/cdwriter_mount.png</normaloff>:/images/cdwriter_mount.png</iconset>
+            </property>
+            <property name="flat">
+             <bool>false</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="pushButton_2">
+            <property name="palette">
+             <palette>
+              <active/>
+              <inactive/>
+              <disabled/>
+             </palette>
+            </property>
+            <property name="cursor">
+             <cursorShape>PointingHandCursor</cursorShape>
+            </property>
+            <property name="toolTip">
+             <string>Click a mounted image on the display to unmount it</string>
+            </property>
+            <property name="text">
+             <string>Unmount</string>
+            </property>
+            <property name="icon">
+             <iconset resource="../acetoneiso.qrc">
+              <normaloff>:/images/document-revert.png</normaloff>:/images/document-revert.png</iconset>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item row="2" column="0">
+         <widget class="QLabel" name="label_3">
+          <property name="sizePolicy">
+           <sizepolicy hsizetype="Fixed" vsizetype="Preferred">
+            <horstretch>0</horstretch>
+            <verstretch>0</verstretch>
+           </sizepolicy>
+          </property>
+          <property name="text">
+           <string/>
+          </property>
+          <property name="pixmap">
+           <pixmap resource="../acetoneiso.qrc">:/images/history.png</pixmap>
+          </property>
+         </widget>
+        </item>
+        <item row="2" column="1">
+         <widget class="QLabel" name="label_2">
+          <property name="text">
+           <string>History:</string>
+          </property>
+         </widget>
+        </item>
+        <item row="3" column="0" colspan="3">
+         <widget class="QListWidget" name="history">
+          <property name="sizePolicy">
+           <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+            <horstretch>14</horstretch>
+            <verstretch>0</verstretch>
+           </sizepolicy>
+          </property>
+          <property name="minimumSize">
+           <size>
+            <width>200</width>
+            <height>0</height>
+           </size>
+          </property>
+          <property name="cursor" stdset="0">
+           <cursorShape>PointingHandCursor</cursorShape>
+          </property>
+          <property name="contextMenuPolicy">
+           <enum>Qt::CustomContextMenu</enum>
+          </property>
+          <property name="toolTip">
+           <string>Double click to mount. Right click for context menu</string>
+          </property>
+          <property name="styleSheet">
+           <string>background-color: rgb(244, 251, 255);
+selection-background-color: rgb(121, 123, 255);
+selection-color: rgb(1, 10, 134);</string>
+          </property>
+          <property name="dragDropMode">
+           <enum>QAbstractItemView::DropOnly</enum>
+          </property>
+         </widget>
+        </item>
+        <item row="4" column="0" colspan="3">
+         <layout class="QHBoxLayout" name="horizontalLayout_4">
+          <item>
+           <widget class="QLabel" name="label_5">
+            <property name="sizePolicy">
+             <sizepolicy hsizetype="Fixed" vsizetype="Preferred">
+              <horstretch>0</horstretch>
+              <verstretch>0</verstretch>
+             </sizepolicy>
+            </property>
+            <property name="text">
+             <string>search:</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QLineEdit" name="search_history_lineedit">
+            <property name="toolTip">
+             <string>type a letter/s to filter the search</string>
+            </property>
+            <property name="styleSheet">
+             <string>background-color: rgb(244, 251, 255);
+selection-color: rgb(197, 24, 212);</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item row="5" column="0" colspan="2">
+         <widget class="QComboBox" name="comboBox">
+          <item>
+           <property name="text">
+            <string>Clear History Display</string>
+           </property>
+           <property name="icon">
+            <iconset resource="../acetoneiso.qrc">
+             <normaloff>:/images/document-revert.png</normaloff>:/images/document-revert.png</iconset>
+           </property>
+          </item>
+          <item>
+           <property name="text">
+            <string>Remove non-existant images from History</string>
+           </property>
+           <property name="icon">
+            <iconset resource="../acetoneiso.qrc">
+             <normaloff>:/images/edit-delete.png</normaloff>:/images/edit-delete.png</iconset>
+           </property>
+          </item>
+         </widget>
+        </item>
+        <item row="5" column="2">
+         <widget class="QPushButton" name="pushButton_3">
+          <property name="sizePolicy">
+           <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+            <horstretch>0</horstretch>
+            <verstretch>0</verstretch>
+           </sizepolicy>
+          </property>
+          <property name="cursor">
+           <cursorShape>PointingHandCursor</cursorShape>
+          </property>
+          <property name="toolTip">
+           <string>Do the action specified in the combobox</string>
+          </property>
+          <property name="text">
+           <string/>
+          </property>
+          <property name="icon">
+           <iconset resource="../acetoneiso.qrc">
+            <normaloff>:/images/dialog-ok-apply.png</normaloff>:/images/dialog-ok-apply.png</iconset>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="tab_3">
+       <attribute name="icon">
+        <iconset resource="../acetoneiso.qrc">
+         <normaloff>:/images/burn_media.png</normaloff>:/images/burn_media.png</iconset>
+       </attribute>
+       <attribute name="title">
+        <string>Burn CD/DVD</string>
+       </attribute>
+       <widget class="QComboBox" name="erase_combobox">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>40</y>
+          <width>241</width>
+          <height>31</height>
+         </rect>
+        </property>
+        <item>
+         <property name="text">
+          <string>Erase CD-RW</string>
+         </property>
+         <property name="icon">
+          <iconset resource="../acetoneiso.qrc">
+           <normaloff>:/images/erase_media.png</normaloff>:/images/erase_media.png</iconset>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Erase DVD±RW</string>
+         </property>
+         <property name="icon">
+          <iconset resource="../acetoneiso.qrc">
+           <normaloff>:/images/format_media.png</normaloff>:/images/format_media.png</iconset>
+         </property>
+        </item>
+       </widget>
+       <widget class="QPushButton" name="erase_combobox_action">
+        <property name="geometry">
+         <rect>
+          <x>260</x>
+          <y>40</y>
+          <width>41</width>
+          <height>31</height>
+         </rect>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="toolTip">
+         <string>Do the action specified in the combobox</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="icon">
+         <iconset resource="../acetoneiso.qrc">
+          <normaloff>:/images/eraser.png</normaloff>:/images/eraser.png</iconset>
+        </property>
+        <property name="iconSize">
+         <size>
+          <width>20</width>
+          <height>20</height>
+         </size>
+        </property>
+       </widget>
+       <widget class="QComboBox" name="comboBox_2">
+        <property name="enabled">
+         <bool>false</bool>
+        </property>
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>150</y>
+          <width>241</width>
+          <height>31</height>
+         </rect>
+        </property>
+        <item>
+         <property name="text">
+          <string>Burn ISO image to CD-R/RW</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Burn ISO image to DVD±R/RW</string>
+         </property>
+        </item>
+       </widget>
+       <widget class="QPushButton" name="pushButton_7">
+        <property name="enabled">
+         <bool>false</bool>
+        </property>
+        <property name="geometry">
+         <rect>
+          <x>260</x>
+          <y>150</y>
+          <width>41</width>
+          <height>31</height>
+         </rect>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="toolTip">
+         <string>Do the action specified in the combobox</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="icon">
+         <iconset resource="../acetoneiso.qrc">
+          <normaloff>:/images/burn_media.png</normaloff>:/images/burn_media.png</iconset>
+        </property>
+        <property name="iconSize">
+         <size>
+          <width>20</width>
+          <height>20</height>
+         </size>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_7">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>20</y>
+          <width>421</width>
+          <height>21</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Erase CD-RW or DVD±RW :</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_8">
+        <property name="enabled">
+         <bool>false</bool>
+        </property>
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>130</y>
+          <width>421</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Burn ISO Image to CD-R/RW or DVD±R/RW :</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_9">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>110</y>
+          <width>181</width>
+          <height>16</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Coming in next release:</string>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QWidget" name="tab_2">
+       <attribute name="icon">
+        <iconset resource="../acetoneiso.qrc">
+         <normaloff>:/images/splash.png</normaloff>:/images/splash.png</iconset>
+       </attribute>
+       <attribute name="title">
+        <string>Updates</string>
+       </attribute>
+       <layout class="QGridLayout" name="gridLayout_4">
+        <item row="0" column="0">
+         <widget class="QWebView" name="webView">
+          <property name="sizePolicy">
+           <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+            <horstretch>0</horstretch>
+            <verstretch>0</verstretch>
+           </sizepolicy>
+          </property>
+          <property name="minimumSize">
+           <size>
+            <width>260</width>
+            <height>100</height>
+           </size>
+          </property>
+          <property name="maximumSize">
+           <size>
+            <width>6000</width>
+            <height>6000</height>
+           </size>
+          </property>
+          <property name="toolTip">
+           <string>Real time updates from the net</string>
+          </property>
+          <property name="url">
+           <url>
+            <string>http://www.acetoneteam.org/clients.html</string>
+           </url>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </widget>
+    </item>
+    <item row="0" column="1">
+     <spacer name="horizontalSpacer">
+      <property name="orientation">
+       <enum>Qt::Horizontal</enum>
+      </property>
+      <property name="sizeHint" stdset="0">
+       <size>
+        <width>14</width>
+        <height>20</height>
+       </size>
+      </property>
+     </spacer>
+    </item>
+    <item row="1" column="0">
+     <spacer name="verticalSpacer">
+      <property name="orientation">
+       <enum>Qt::Vertical</enum>
+      </property>
+      <property name="sizeType">
+       <enum>QSizePolicy::Fixed</enum>
+      </property>
+      <property name="sizeHint" stdset="0">
+       <size>
+        <width>20</width>
+        <height>18</height>
+       </size>
+      </property>
+     </spacer>
+    </item>
+    <item row="2" column="0">
+     <layout class="QHBoxLayout" name="horizontalLayout_2">
+      <item>
+       <widget class="QLabel" name="label_6">
+        <property name="text">
+         <string>Process Progress:</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="pushButton_6">
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="toolTip">
+         <string>Hides the Process Display</string>
+        </property>
+        <property name="text">
+         <string>Hide Process display</string>
+        </property>
+        <property name="icon">
+         <iconset resource="../acetoneiso.qrc">
+          <normaloff>:/images/buttTG.png</normaloff>:/images/buttTG.png</iconset>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item row="3" column="0">
+     <widget class="QTextBrowser" name="textBrowser">
+      <property name="sizePolicy">
+       <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+        <horstretch>0</horstretch>
+        <verstretch>0</verstretch>
+       </sizepolicy>
+      </property>
+      <property name="maximumSize">
+       <size>
+        <width>16777215</width>
+        <height>120</height>
+       </size>
+      </property>
+      <property name="toolTip">
+       <string>This display shows you the current progress of the process in action</string>
+      </property>
+      <property name="styleSheet">
+       <string>background-color: rgb(255, 255, 238);
+selection-background-color: rgb(85, 0, 255);</string>
+      </property>
+      <property name="html">
+       <string>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'DejaVu Sans'; font-size:8pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:9pt;&quot;&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+      </property>
+      <property name="textInteractionFlags">
+       <set>Qt::TextSelectableByMouse</set>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>840</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <property name="mouseTracking">
+    <bool>true</bool>
+   </property>
+   <widget class="QMenu" name="menuFile">
+    <property name="title">
+     <string>&amp;File</string>
+    </property>
+    <addaction name="actionMount_Image"/>
+    <addaction name="actionUnmount_Image"/>
+    <addaction name="options_nda"/>
+    <addaction name="actionExit"/>
+   </widget>
+   <widget class="QMenu" name="menuUtilities">
+    <property name="title">
+     <string>&amp;Utilities</string>
+    </property>
+    <widget class="QMenu" name="menuMd5_Sum">
+     <property name="title">
+      <string>Calculate Md5-Sum</string>
+     </property>
+     <property name="icon">
+      <iconset resource="../acetoneiso.qrc">
+       <normaloff>:/images/cpu.png</normaloff>:/images/cpu.png</iconset>
+     </property>
+     <addaction name="actionGenerate_Md5"/>
+     <addaction name="actionCheck_Md5"/>
+    </widget>
+    <widget class="QMenu" name="menuMount_in_a_specified_folder">
+     <property name="title">
+      <string>Mount in a specified folder</string>
+     </property>
+     <property name="icon">
+      <iconset resource="../acetoneiso.qrc">
+       <normaloff>:/images/cdwriter_mount.png</normaloff>:/images/cdwriter_mount.png</iconset>
+     </property>
+     <addaction name="actionGeneric_Mount_2"/>
+     <addaction name="actionGeneric_Umount_2"/>
+    </widget>
+    <widget class="QMenu" name="menuBool">
+     <property name="title">
+      <string>Boot</string>
+     </property>
+     <property name="icon">
+      <iconset resource="../acetoneiso.qrc">
+       <normaloff>:/images/boot.png</normaloff>:/images/boot.png</iconset>
+     </property>
+     <addaction name="actionExtract_Boot_Image_2"/>
+    </widget>
+    <widget class="QMenu" name="menuSha_Sum">
+     <property name="title">
+      <string>Calculate Sha-Sum</string>
+     </property>
+     <property name="icon">
+      <iconset resource="../acetoneiso.qrc">
+       <normaloff>:/images/cpu.png</normaloff>:/images/cpu.png</iconset>
+     </property>
+     <addaction name="actionSha1_check"/>
+     <addaction name="actionSha256_check"/>
+     <addaction name="actionSha512_check"/>
+    </widget>
+    <addaction name="menuMount_in_a_specified_folder"/>
+    <addaction name="separator"/>
+    <addaction name="menuSha_Sum"/>
+    <addaction name="menuMd5_Sum"/>
+    <addaction name="separator"/>
+    <addaction name="menuBool"/>
+    <addaction name="separator"/>
+    <addaction name="pushButton_GenCUE"/>
+   </widget>
+   <widget class="QMenu" name="menuHelp">
+    <property name="title">
+     <string>&amp;Help</string>
+    </property>
+    <addaction name="separator"/>
+    <addaction name="actionManual"/>
+    <addaction name="actionMake_a_small_donation"/>
+    <addaction name="actionAbout"/>
+   </widget>
+   <widget class="QMenu" name="menuConversion">
+    <property name="title">
+     <string>&amp;Image Conversion</string>
+    </property>
+    <widget class="QMenu" name="menuGenerate_ISO_from_CD_DVD_and_it_is">
+     <property name="title">
+      <string>Generate ISO from CD/DVD and it is:</string>
+     </property>
+     <property name="icon">
+      <iconset resource="../acetoneiso.qrc">
+       <normaloff>:/images/cdrom_unmount.png</normaloff>:/images/cdrom_unmount.png</iconset>
+     </property>
+     <addaction name="pushButton_IsoFromFolder_3"/>
+     <addaction name="button_backup_audio_2"/>
+     <addaction name="actionA_protected_CD_DVD"/>
+     <addaction name="pushButton_PSX_Rip"/>
+    </widget>
+    <addaction name="pushButton_Omni_3"/>
+    <addaction name="actionConvert_MacOs_Image_2"/>
+    <addaction name="pushButton_4"/>
+    <addaction name="separator"/>
+    <addaction name="menuGenerate_ISO_from_CD_DVD_and_it_is"/>
+    <addaction name="pushButton_IsoFromFolder_2"/>
+   </widget>
+   <widget class="QMenu" name="menuXvid_Videos">
+    <property name="title">
+     <string>&amp;Video</string>
+    </property>
+    <widget class="QMenu" name="menuPlay_DVD_image">
+     <property name="title">
+      <string>Play DVD image</string>
+     </property>
+     <property name="icon">
+      <iconset resource="../acetoneiso.qrc">
+       <normaloff>:/images/default.png</normaloff>:/images/default.png</iconset>
+     </property>
+     <addaction name="actionPlay"/>
+     <addaction name="actionUmount_2"/>
+    </widget>
+    <widget class="QMenu" name="menuYouTube_Download_Video">
+     <property name="title">
+      <string>YouTube Download Video</string>
+     </property>
+     <property name="icon">
+      <iconset resource="../acetoneiso.qrc">
+       <normaloff>:/images/utube.png</normaloff>:/images/utube.png</iconset>
+     </property>
+     <addaction name="actionWithout_Account"/>
+     <addaction name="actionUser_Account_Login"/>
+    </widget>
+    <addaction name="actionRip_DVD_2_Xvid"/>
+    <addaction name="separator"/>
+    <addaction name="actionConvert_FLV_2_AVI"/>
+    <addaction name="actionConvert_generic_video"/>
+    <addaction name="actionConvert_video_for_PSP"/>
+    <addaction name="separator"/>
+    <addaction name="menuYouTube_Download_Video"/>
+    <addaction name="actionMetaCafe_Download_Video"/>
+    <addaction name="separator"/>
+    <addaction name="menuPlay_DVD_image"/>
+   </widget>
+   <widget class="QMenu" name="menuAudio">
+    <property name="title">
+     <string>&amp;Audio</string>
+    </property>
+    <addaction name="actionExtract_Audio_from_any_Video_file"/>
+   </widget>
+   <widget class="QMenu" name="menuArchive_Manager">
+    <property name="title">
+     <string>&amp;Archive Manager</string>
+    </property>
+    <widget class="QMenu" name="menuSplit_Image">
+     <property name="title">
+      <string>Split Image in Volumes</string>
+     </property>
+     <property name="icon">
+      <iconset resource="../acetoneiso.qrc">
+       <normaloff>:/images/xvid.png</normaloff>:/images/xvid.png</iconset>
+     </property>
+     <addaction name="actionSplit"/>
+     <addaction name="actionMerge_Splitted_Image"/>
+    </widget>
+    <widget class="QMenu" name="menuCompress_Image_2">
+     <property name="title">
+      <string>Compress Image</string>
+     </property>
+     <property name="icon">
+      <iconset resource="../acetoneiso.qrc">
+       <normaloff>:/images/a7z.png</normaloff>:/images/a7z.png</iconset>
+     </property>
+     <addaction name="actionCompress"/>
+     <addaction name="actionExtract"/>
+    </widget>
+    <widget class="QMenu" name="menuEncrypt_Image">
+     <property name="title">
+      <string>Encrypt Image</string>
+     </property>
+     <property name="icon">
+      <iconset resource="../acetoneiso.qrc">
+       <normaloff>:/images/kgpg.png</normaloff>:/images/kgpg.png</iconset>
+     </property>
+     <addaction name="actionEncrypt"/>
+     <addaction name="actionDecrypt"/>
+    </widget>
+    <addaction name="menuSplit_Image"/>
+    <addaction name="separator"/>
+    <addaction name="menuCompress_Image_2"/>
+    <addaction name="separator"/>
+    <addaction name="menuEncrypt_Image"/>
+    <addaction name="separator"/>
+    <addaction name="actionExtract_a_RAR_password_protectd"/>
+    <addaction name="separator"/>
+   </widget>
+   <addaction name="menuFile"/>
+   <addaction name="menuConversion"/>
+   <addaction name="menuUtilities"/>
+   <addaction name="menuArchive_Manager"/>
+   <addaction name="menuXvid_Videos"/>
+   <addaction name="menuAudio"/>
+   <addaction name="menuHelp"/>
+  </widget>
+  <widget class="QDockWidget" name="dockWidget1">
+   <property name="sizePolicy">
+    <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+     <horstretch>0</horstretch>
+     <verstretch>0</verstretch>
+    </sizepolicy>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>326</width>
+     <height>269</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>2036</width>
+     <height>524287</height>
+    </size>
+   </property>
+   <property name="features">
+    <set>QDockWidget::DockWidgetFloatable|QDockWidget::DockWidgetMovable</set>
+   </property>
+   <property name="allowedAreas">
+    <set>Qt::LeftDockWidgetArea|Qt::RightDockWidgetArea</set>
+   </property>
+   <property name="windowTitle">
+    <string>database</string>
+   </property>
+   <attribute name="dockWidgetArea">
+    <number>1</number>
+   </attribute>
+   <widget class="QWidget" name="dockWidgetContents">
+    <layout class="QGridLayout" name="gridLayout_3">
+     <item row="0" column="0" colspan="3">
+      <layout class="QHBoxLayout" name="horizontalLayout_3">
+       <item>
+        <widget class="QLabel" name="label">
+         <property name="text">
+          <string>search:</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLineEdit" name="lineEdit">
+         <property name="font">
+          <font>
+           <italic>true</italic>
+           <strikeout>false</strikeout>
+          </font>
+         </property>
+         <property name="toolTip">
+          <string>type a letter/s to filter the search</string>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">background-color: rgb(246, 255, 248);
+selection-color: rgb(197, 24, 212);</string>
+         </property>
+         <property name="text">
+          <string comment="search"/>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+     <item row="1" column="0" colspan="3">
+      <widget class="QListWidget" name="listWidget">
+       <property name="cursor" stdset="0">
+        <cursorShape>PointingHandCursor</cursorShape>
+       </property>
+       <property name="contextMenuPolicy">
+        <enum>Qt::CustomContextMenu</enum>
+       </property>
+       <property name="toolTip">
+        <string>Double click to mount. Right click for context menu</string>
+       </property>
+       <property name="styleSheet">
+        <string>background-color: rgb(246, 255, 248);
+selection-color: rgb(19, 89, 0);
+selection-background-color: rgb(147, 255, 151);</string>
+       </property>
+       <property name="lineWidth">
+        <number>10</number>
+       </property>
+      </widget>
+     </item>
+     <item row="2" column="0" colspan="3">
+      <widget class="QLabel" name="label_4">
+       <property name="text">
+        <string>Database set to:</string>
+       </property>
+      </widget>
+     </item>
+     <item row="3" column="0" colspan="3">
+      <widget class="QLabel" name="label_database">
+       <property name="text">
+        <string/>
+       </property>
+      </widget>
+     </item>
+     <item row="4" column="0">
+      <widget class="QPushButton" name="pushButton_delImage">
+       <property name="cursor">
+        <cursorShape>PointingHandCursor</cursorShape>
+       </property>
+       <property name="toolTip">
+        <string>select an image on display to delete</string>
+       </property>
+       <property name="styleSheet">
+        <string notr="true"/>
+       </property>
+       <property name="text">
+        <string>Delete Image</string>
+       </property>
+       <property name="icon">
+        <iconset resource="../acetoneiso.qrc">
+         <normaloff>:/images/edit-delete.png</normaloff>:/images/edit-delete.png</iconset>
+       </property>
+      </widget>
+     </item>
+     <item row="4" column="1">
+      <widget class="QPushButton" name="pushButton_5">
+       <property name="maximumSize">
+        <size>
+         <width>30</width>
+         <height>16777215</height>
+        </size>
+       </property>
+       <property name="cursor">
+        <cursorShape>PointingHandCursor</cursorShape>
+       </property>
+       <property name="toolTip">
+        <string>Options</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="icon">
+        <iconset resource="../acetoneiso.qrc">
+         <normaloff>:/images/aoptions.png</normaloff>:/images/aoptions.png</iconset>
+       </property>
+      </widget>
+     </item>
+     <item row="4" column="2">
+      <widget class="QPushButton" name="pushButton_updateDB">
+       <property name="cursor">
+        <cursorShape>PointingHandCursor</cursorShape>
+       </property>
+       <property name="toolTip">
+        <string>Click to update  database's display</string>
+       </property>
+       <property name="styleSheet">
+        <string notr="true"/>
+       </property>
+       <property name="text">
+        <string>Refresh</string>
+       </property>
+       <property name="icon">
+        <iconset resource="../acetoneiso.qrc">
+         <normaloff>:/images/reload.png</normaloff>:/images/reload.png</iconset>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </widget>
+  </widget>
+  <action name="actionExit">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/application-exit.png</normaloff>:/images/application-exit.png</iconset>
+   </property>
+   <property name="text">
+    <string>Quit</string>
+   </property>
+  </action>
+  <action name="actionSet_Database">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/db_comit.png</normaloff>:/images/db_comit.png</iconset>
+   </property>
+   <property name="text">
+    <string>Set Database</string>
+   </property>
+  </action>
+  <action name="actionGeneric_Umount">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/cdwriter_mount.png</normaloff>:/images/cdwriter_mount.png</iconset>
+   </property>
+   <property name="text">
+    <string>Manual Umount</string>
+   </property>
+  </action>
+  <action name="actionImage_Info">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/zoom2.png</normaloff>:/images/zoom2.png</iconset>
+   </property>
+   <property name="text">
+    <string>Image Info</string>
+   </property>
+  </action>
+  <action name="actionExtract_Boot_Image">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/buttTG.png</normaloff>:/images/buttTG.png</iconset>
+   </property>
+   <property name="text">
+    <string>Extract Boot Image</string>
+   </property>
+  </action>
+  <action name="actionGenerate_Md5">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/amd5.png</normaloff>:/images/amd5.png</iconset>
+   </property>
+   <property name="text">
+    <string>Generate to file</string>
+   </property>
+  </action>
+  <action name="actionCheck_Md5">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/zoom2.png</normaloff>:/images/zoom2.png</iconset>
+   </property>
+   <property name="text">
+    <string>Check</string>
+   </property>
+  </action>
+  <action name="actionDOS_Boot">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/configure.png</normaloff>:/images/configure.png</iconset>
+   </property>
+   <property name="text">
+    <string>DOS Boot</string>
+   </property>
+  </action>
+  <action name="actionGeneric_Floppy_Emulation">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/configure.png</normaloff>:/images/configure.png</iconset>
+   </property>
+   <property name="text">
+    <string>Generic Floppy-Emulation</string>
+   </property>
+  </action>
+  <action name="actionGeneric_No_Emulation">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/configure.png</normaloff>:/images/configure.png</iconset>
+   </property>
+   <property name="text">
+    <string>Generic No-Emulation</string>
+   </property>
+  </action>
+  <action name="actionManual">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/manual.png</normaloff>:/images/manual.png</iconset>
+   </property>
+   <property name="text">
+    <string>Manual</string>
+   </property>
+  </action>
+  <action name="actionAbout">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/Acetino2.png</normaloff>:/images/Acetino2.png</iconset>
+   </property>
+   <property name="text">
+    <string>About</string>
+   </property>
+  </action>
+  <action name="actionUmount">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/cdrom_unmount.png</normaloff>:/images/cdrom_unmount.png</iconset>
+   </property>
+   <property name="text">
+    <string>umount</string>
+   </property>
+  </action>
+  <action name="actionMount">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/cdwriter_mount.png</normaloff>:/images/cdwriter_mount.png</iconset>
+   </property>
+   <property name="text">
+    <string>mount</string>
+   </property>
+  </action>
+  <action name="actionTo_CD">
+   <property name="text">
+    <string>To CD</string>
+   </property>
+  </action>
+  <action name="actionTo_DvD">
+   <property name="text">
+    <string>To DvD</string>
+   </property>
+  </action>
+  <action name="actionConvert_MacOs_Image">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/mac.gif</normaloff>:/images/mac.gif</iconset>
+   </property>
+   <property name="text">
+    <string>Convert MacOs Image</string>
+   </property>
+  </action>
+  <action name="actionExtract_Boot_Image_2">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/buttTG.png</normaloff>:/images/buttTG.png</iconset>
+   </property>
+   <property name="text">
+    <string>Extract Boot Image</string>
+   </property>
+  </action>
+  <action name="actionDOS_Boot_2">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../.designer/backup</normaloff>../../../../../../.designer/backup</iconset>
+   </property>
+   <property name="text">
+    <string>MS-DOS Boot</string>
+   </property>
+  </action>
+  <action name="actionGeneric_Floppy_Emulation_2">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/afloppy.png</normaloff>:/images/afloppy.png</iconset>
+   </property>
+   <property name="text">
+    <string>Generic Floppy-Emulation</string>
+   </property>
+  </action>
+  <action name="actionGeneric_No_Emulation_2">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/ataco.png</normaloff>:/images/ataco.png</iconset>
+   </property>
+   <property name="text">
+    <string>Generic No-Emulation</string>
+   </property>
+  </action>
+  <action name="pushButton_Omni_3">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/gdm.png</normaloff>:/images/gdm.png</iconset>
+   </property>
+   <property name="text">
+    <string>Convert Image to ISO</string>
+   </property>
+  </action>
+  <action name="actionConvert_MacOs_Image_2">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/mac.gif</normaloff>:/images/mac.gif</iconset>
+   </property>
+   <property name="text">
+    <string>Convert MacOs Image</string>
+   </property>
+  </action>
+  <action name="pushButton_IsoFromFolder_2">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/afolder.png</normaloff>:/images/afolder.png</iconset>
+   </property>
+   <property name="text">
+    <string>Generate ISO from folder</string>
+   </property>
+  </action>
+  <action name="pushButton_PSX_Rip_2">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/apsx.png</normaloff>:/images/apsx.png</iconset>
+   </property>
+   <property name="text">
+    <string>Rip a PSX1 game for epsxe/psx emulators</string>
+   </property>
+  </action>
+  <action name="pushButton_SplitIso_2">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/xvid.png</normaloff>:/images/xvid.png</iconset>
+   </property>
+   <property name="text">
+    <string>Split</string>
+   </property>
+  </action>
+  <action name="pushButton_Merge_2">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/amerge.png</normaloff>:/images/amerge.png</iconset>
+   </property>
+   <property name="text">
+    <string>Merge Splitted Image</string>
+   </property>
+  </action>
+  <action name="pushButton_Encrypt_2">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/kgpg.png</normaloff>:/images/kgpg.png</iconset>
+   </property>
+   <property name="text">
+    <string>Encrypt</string>
+   </property>
+  </action>
+  <action name="pushButton_Decrypt_2">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/password.png</normaloff>:/images/password.png</iconset>
+   </property>
+   <property name="text">
+    <string>Decrypt</string>
+   </property>
+  </action>
+  <action name="actionGeneric_Mount_2">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/cdwriter_mount.png</normaloff>:/images/cdwriter_mount.png</iconset>
+   </property>
+   <property name="text">
+    <string>Mount</string>
+   </property>
+  </action>
+  <action name="actionGeneric_Umount_2">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/document-revert.png</normaloff>:/images/document-revert.png</iconset>
+   </property>
+   <property name="text">
+    <string>Unmount</string>
+   </property>
+  </action>
+  <action name="pushButton_4">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/extract.png</normaloff>:/images/extract.png</iconset>
+   </property>
+   <property name="text">
+    <string>Extract Image Content to a folder</string>
+   </property>
+  </action>
+  <action name="button_backup_audio">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/cdwriter_mount.png</normaloff>:/images/cdwriter_mount.png</iconset>
+   </property>
+   <property name="text">
+    <string>Backup CD-Audio</string>
+   </property>
+  </action>
+  <action name="pushButton_Compress">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/a7z.png</normaloff>:/images/a7z.png</iconset>
+   </property>
+   <property name="text">
+    <string>Compress</string>
+   </property>
+  </action>
+  <action name="pushButton_Ucompress">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/db_comit.png</normaloff>:/images/db_comit.png</iconset>
+   </property>
+   <property name="text">
+    <string>Uncompress</string>
+   </property>
+  </action>
+  <action name="pushButton_GenCUE">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/Startup Wizard.png</normaloff>:/images/Startup Wizard.png</iconset>
+   </property>
+   <property name="text">
+    <string>Generate Cue for BIN/IMG images</string>
+   </property>
+  </action>
+  <action name="options_nda">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/aoptions.png</normaloff>:/images/aoptions.png</iconset>
+   </property>
+   <property name="text">
+    <string>O&amp;ptions</string>
+   </property>
+  </action>
+  <action name="actionMount_UDF_ISO">
+   <property name="text">
+    <string>Mount UDF ISO</string>
+   </property>
+  </action>
+  <action name="actionMount_UDF_ISO_2">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/udf.png</normaloff>:/images/udf.png</iconset>
+   </property>
+   <property name="text">
+    <string>Mount UDF ISO</string>
+   </property>
+  </action>
+  <action name="actionRip_DVD_2_Xvid">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/xvid2.png</normaloff>:/images/xvid2.png</iconset>
+   </property>
+   <property name="text">
+    <string>Rip DVD 2 Xvid AVI</string>
+   </property>
+  </action>
+  <action name="actionConvert_generic_video">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/xvid2.png</normaloff>:/images/xvid2.png</iconset>
+   </property>
+   <property name="text">
+    <string>Convert generic video 2 Xvid AVI</string>
+   </property>
+  </action>
+  <action name="actionConvert_FLV_2_AVI">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/aflv.png</normaloff>:/images/aflv.png</iconset>
+   </property>
+   <property name="text">
+    <string>Convert FLV 2 AVI</string>
+   </property>
+  </action>
+  <action name="actionOpen">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/cdwriter_mount.png</normaloff>:/images/cdwriter_mount.png</iconset>
+   </property>
+   <property name="text">
+    <string>&amp;Open</string>
+   </property>
+  </action>
+  <action name="actionPlay">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/aplay.png</normaloff>:/images/aplay.png</iconset>
+   </property>
+   <property name="text">
+    <string>Play</string>
+   </property>
+  </action>
+  <action name="actionUmount_2">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/document-revert.png</normaloff>:/images/document-revert.png</iconset>
+   </property>
+   <property name="text">
+    <string>Unmount</string>
+   </property>
+  </action>
+  <action name="actionDonate">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/x-click-but04.gif</normaloff>:/images/x-click-but04.gif</iconset>
+   </property>
+   <property name="text">
+    <string>Donate</string>
+   </property>
+  </action>
+  <action name="actionWithout_Account">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/anonimo.png</normaloff>:/images/anonimo.png</iconset>
+   </property>
+   <property name="text">
+    <string>Anonymous Login</string>
+   </property>
+  </action>
+  <action name="actionUser_Account_Login">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/account.png</normaloff>:/images/account.png</iconset>
+   </property>
+   <property name="text">
+    <string>User Account Login</string>
+   </property>
+  </action>
+  <action name="actionBurn_CUe">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/aburnercue.png</normaloff>:/images/aburnercue.png</iconset>
+   </property>
+   <property name="text">
+    <string>Burn CUE</string>
+   </property>
+  </action>
+  <action name="actionCD">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/cdrom_unmount.png</normaloff>:/images/cdrom_unmount.png</iconset>
+   </property>
+   <property name="text">
+    <string>CD</string>
+   </property>
+  </action>
+  <action name="actionDVD">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/dvd_unmount.png</normaloff>:/images/dvd_unmount.png</iconset>
+   </property>
+   <property name="text">
+    <string>DVD</string>
+   </property>
+  </action>
+  <action name="actionTo_CD_2">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/cdrom_unmount.png</normaloff>:/images/cdrom_unmount.png</iconset>
+   </property>
+   <property name="text">
+    <string>to CD</string>
+   </property>
+  </action>
+  <action name="actionTo_DVD">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/dvd_unmount.png</normaloff>:/images/dvd_unmount.png</iconset>
+   </property>
+   <property name="text">
+    <string>to DVD</string>
+   </property>
+  </action>
+  <action name="actionTo_CD_3">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/cdrom_unmount.png</normaloff>:/images/cdrom_unmount.png</iconset>
+   </property>
+   <property name="text">
+    <string>to CD</string>
+   </property>
+  </action>
+  <action name="actionTo_DVD_2">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/dvd_unmount.png</normaloff>:/images/dvd_unmount.png</iconset>
+   </property>
+   <property name="text">
+    <string>to DVD</string>
+   </property>
+  </action>
+  <action name="actionBurn_TOC">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/amd5.png</normaloff>:/images/amd5.png</iconset>
+   </property>
+   <property name="text">
+    <string>Burn TOC</string>
+   </property>
+  </action>
+  <action name="actionCopy_a_CD_DVD">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/cdrom_unmount.png</normaloff>:/images/cdrom_unmount.png</iconset>
+   </property>
+   <property name="text">
+    <string>Copy a normal CD/DVD data</string>
+   </property>
+  </action>
+  <action name="actionCopy_a_CD_Audio">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/cdaudio.png</normaloff>:/images/cdaudio.png</iconset>
+   </property>
+   <property name="text">
+    <string>Copy a CD Audio</string>
+   </property>
+  </action>
+  <action name="actionCopy_a_protected_CD_DVD">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/kgpg.png</normaloff>:/images/kgpg.png</iconset>
+   </property>
+   <property name="text">
+    <string>Copy a protected PC Game CD/DVD</string>
+   </property>
+  </action>
+  <action name="pushButton_IsoFromFolder_3">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/cdrom_unmount.png</normaloff>:/images/cdrom_unmount.png</iconset>
+   </property>
+   <property name="text">
+    <string>a standard data CD/DVD</string>
+   </property>
+  </action>
+  <action name="button_backup_audio_2">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/cdaudio.png</normaloff>:/images/cdaudio.png</iconset>
+   </property>
+   <property name="text">
+    <string>a CD Audio</string>
+   </property>
+  </action>
+  <action name="pushButton_PSX_Rip">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/apsx.png</normaloff>:/images/apsx.png</iconset>
+   </property>
+   <property name="text">
+    <string>a Playstation 1 Game</string>
+   </property>
+  </action>
+  <action name="actionA_protected_CD_DVD">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/kgpg.png</normaloff>:/images/kgpg.png</iconset>
+   </property>
+   <property name="text">
+    <string>a protected PC Game CD/DVD</string>
+   </property>
+  </action>
+  <action name="actionA_DVD_Video">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/default.png</normaloff>:/images/default.png</iconset>
+   </property>
+   <property name="text">
+    <string>a DVD Video</string>
+   </property>
+  </action>
+  <action name="actionCopy_a_DVD_Video">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/default.png</normaloff>:/images/default.png</iconset>
+   </property>
+   <property name="text">
+    <string>Copy a DVD Video</string>
+   </property>
+  </action>
+  <action name="actionCopy_a_Playstation_1_Game">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/apsx.png</normaloff>:/images/apsx.png</iconset>
+   </property>
+   <property name="text">
+    <string>Copy a Playstation 1 Game</string>
+   </property>
+  </action>
+  <action name="actionMount_Image">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/cdwriter_mount.png</normaloff>:/images/cdwriter_mount.png</iconset>
+   </property>
+   <property name="text">
+    <string>Mount Image</string>
+   </property>
+  </action>
+  <action name="actionPornTube_Download_Video">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/pornotube.png</normaloff>:/images/pornotube.png</iconset>
+   </property>
+   <property name="text">
+    <string>PornoTube Download Video</string>
+   </property>
+  </action>
+  <action name="actionMetaCafe_Download_Video">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/metacafe.png</normaloff>:/images/metacafe.png</iconset>
+   </property>
+   <property name="text">
+    <string>MetaCafe Download Video</string>
+   </property>
+  </action>
+  <action name="actionRip_CD_Audio_2_MP">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/cdaudio.png</normaloff>:/images/cdaudio.png</iconset>
+   </property>
+   <property name="text">
+    <string>Rip CD Audio 2 MP3</string>
+   </property>
+  </action>
+  <action name="actionConvert_WMA_2_MP3">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/wma.png</normaloff>:/images/wma.png</iconset>
+   </property>
+   <property name="text">
+    <string>Convert WMA 2 MP3</string>
+   </property>
+  </action>
+  <action name="actionConvert_WAV_2_MP3">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/wav.png</normaloff>:/images/wav.png</iconset>
+   </property>
+   <property name="text">
+    <string>Convert WAV 2 MP3</string>
+   </property>
+  </action>
+  <action name="pushButton_SplitIso_3">
+   <property name="text">
+    <string>Split</string>
+   </property>
+  </action>
+  <action name="actionMerge_Splitted_Image">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/amerge.png</normaloff>:/images/amerge.png</iconset>
+   </property>
+   <property name="text">
+    <string>Merge Splitted Image</string>
+   </property>
+  </action>
+  <action name="actionSplit">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/xvid.png</normaloff>:/images/xvid.png</iconset>
+   </property>
+   <property name="text">
+    <string>Split</string>
+   </property>
+  </action>
+  <action name="actionCompress">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/a7z.png</normaloff>:/images/a7z.png</iconset>
+   </property>
+   <property name="text">
+    <string>Compress</string>
+   </property>
+  </action>
+  <action name="actionExtract">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/extract.png</normaloff>:/images/extract.png</iconset>
+   </property>
+   <property name="text">
+    <string>Extract</string>
+   </property>
+  </action>
+  <action name="actionEncrypt">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/kgpg.png</normaloff>:/images/kgpg.png</iconset>
+   </property>
+   <property name="text">
+    <string>Encrypt</string>
+   </property>
+  </action>
+  <action name="actionDecrypt">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/password.png</normaloff>:/images/password.png</iconset>
+   </property>
+   <property name="text">
+    <string>Decrypt</string>
+   </property>
+  </action>
+  <action name="actionExtract_a_RAR_password_protectd">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/winrar.png</normaloff>:/images/winrar.png</iconset>
+   </property>
+   <property name="text">
+    <string>Extract a RAR password protected</string>
+   </property>
+  </action>
+  <action name="actionISO_2_CSO">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/psp.png</normaloff>:/images/psp.png</iconset>
+   </property>
+   <property name="text">
+    <string>ISO 2 CSO</string>
+   </property>
+  </action>
+  <action name="actionCSO_2_ISO">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/db_comit.png</normaloff>:/images/db_comit.png</iconset>
+   </property>
+   <property name="text">
+    <string>CSO 2 ISO</string>
+   </property>
+  </action>
+  <action name="actionExtract_Audio_from_any_Video_file">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/audio.png</normaloff>:/images/audio.png</iconset>
+   </property>
+   <property name="text">
+    <string>Extract Audio from a Video file</string>
+   </property>
+  </action>
+  <action name="actionUnmount_Image">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/document-revert.png</normaloff>:/images/document-revert.png</iconset>
+   </property>
+   <property name="text">
+    <string>Unmount Image</string>
+   </property>
+  </action>
+  <action name="actionConvert_video_for_PSP">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/psp.png</normaloff>:/images/psp.png</iconset>
+   </property>
+   <property name="text">
+    <string>Convert video for PSP™</string>
+   </property>
+  </action>
+  <action name="actionRip_CD_Audio_to_WAV">
+   <property name="enabled">
+    <bool>false</bool>
+   </property>
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/cdaudio.png</normaloff>:/images/cdaudio.png</iconset>
+   </property>
+   <property name="text">
+    <string>Rip CD-Audio to WAV</string>
+   </property>
+  </action>
+  <action name="actionMake_a_small_donation">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/x-click-but04.gif</normaloff>:/images/x-click-but04.gif</iconset>
+   </property>
+   <property name="text">
+    <string>Make a small donation</string>
+   </property>
+  </action>
+  <action name="actionSha1_check">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/zoom2.png</normaloff>:/images/zoom2.png</iconset>
+   </property>
+   <property name="text">
+    <string>Sha1</string>
+   </property>
+  </action>
+  <action name="actionSha256_check">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/zoom2.png</normaloff>:/images/zoom2.png</iconset>
+   </property>
+   <property name="text">
+    <string>Sha256</string>
+   </property>
+  </action>
+  <action name="actionSha512_check">
+   <property name="icon">
+    <iconset resource="../acetoneiso.qrc">
+     <normaloff>:/images/zoom2.png</normaloff>:/images/zoom2.png</iconset>
+   </property>
+   <property name="text">
+    <string>Sha384</string>
+   </property>
+  </action>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>QWebView</class>
+   <extends>QWidget</extends>
+   <header>QtWebKit/QWebView</header>
+  </customwidget>
+ </customwidgets>
+ <tabstops>
+  <tabstop>listWidget_2</tabstop>
+ </tabstops>
+ <resources>
+  <include location="../acetoneiso.qrc"/>
+ </resources>
+ <connections/>
+</ui>
