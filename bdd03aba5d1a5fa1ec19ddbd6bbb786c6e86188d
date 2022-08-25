@@ -1,0 +1,8 @@
+  * New upstream release
+    - Unofficial version taken from SVN at 2011-11-18
+    - Include only acetoneiso from the subfolders
+    - Removed *.qm translation files since they are recreated automatically
+  * Update the copyright file to include all HTML manuals
+  * Allow build for any architecture (it was linux-any)
+  * Update translations from Launchpad
+  * Remove references to defunct homepage (Closes: #706741, LP: #1179127)
