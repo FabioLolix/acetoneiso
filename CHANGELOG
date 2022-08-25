@@ -1,5 +1,5 @@
 
-Version 2.4 SVN
+Version 2.4 25/10/2013
 - converted genisoimage to xorriso for "Folder to ISO" feature
 - default kde file manager now set to dolphin, removed kmfclient usage
 - fixed youtube-dl "-b" option not working anymore
@@ -8,6 +8,7 @@ Version 2.4 SVN
 - removed phonon dependency
 - updated Russian translation, thanks to Oleg Koptev 
 - added spanish translation thanks to Otniel Watanabe
+- ui changes, disabled all uncomplete features (burning,torrent) and disabled updates tab
 
 
 Version 2.3 15/11/2010
