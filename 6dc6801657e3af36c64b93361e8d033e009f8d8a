@@ -1,0 +1,3 @@
+  * debian/control:
+    - Added libwebkit-dev build-dependency, since libqt4-dev
+      [>= 4:4.7.0~beta2-1] does not included QT Webkit any more
