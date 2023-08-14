@@ -206,7 +206,7 @@
 Right click for Context Menu.</string>
           </property>
           <property name="styleSheet">
-           <string>background-color: rgb(250, 248, 255);
+           <string notr="true">background-color: rgb(250, 248, 255);
 selection-background-color: rgb(248, 146, 255);
 selection-color: rgb(82, 1, 93);</string>
           </property>
@@ -317,7 +317,7 @@ selection-color: rgb(82, 1, 93);</string>
            <string>Double click to mount. Right click for context menu</string>
           </property>
           <property name="styleSheet">
-           <string>background-color: rgb(244, 251, 255);
+           <string notr="true">background-color: rgb(244, 251, 255);
 selection-background-color: rgb(121, 123, 255);
 selection-color: rgb(1, 10, 134);</string>
           </property>
@@ -353,7 +353,7 @@ selection-color: rgb(1, 10, 134);</string>
              <string>type a letter/s to filter the search</string>
             </property>
             <property name="styleSheet">
-             <string>background-color: rgb(244, 251, 255);
+             <string notr="true">background-color: rgb(244, 251, 255);
 selection-color: rgb(197, 24, 212);</string>
             </property>
            </widget>
@@ -695,50 +695,6 @@ color: rgb(0, 0, 0);</string>
         </item>
        </layout>
       </widget>
-      <!--widget class="QWidget" name="tab_2">
-       <attribute name="icon">
-        <iconset resource="../acetoneiso.qrc">
-         <normaloff>:/images/splash.png</normaloff>:/images/splash.png</iconset>
-       </attribute>
-       <attribute name="title">
-        <string>Updates</string>
-       </attribute>
-       <layout class="QGridLayout" name="gridLayout_4">
-        <item row="0" column="0">
-         <widget class="QWebView" name="webView" native="true">
-          <property name="enabled">
-           <bool>false</bool>
-          </property>
-          <property name="sizePolicy">
-           <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
-            <horstretch>0</horstretch>
-            <verstretch>0</verstretch>
-           </sizepolicy>
-          </property>
-          <property name="minimumSize">
-           <size>
-            <width>260</width>
-            <height>100</height>
-           </size>
-          </property>
-          <property name="maximumSize">
-           <size>
-            <width>6000</width>
-            <height>6000</height>
-           </size>
-          </property>
-          <property name="toolTip">
-           <string>Real time updates from the net</string>
-          </property>
-          <property name="url" stdset="0">
-           <url>
-            <string/>
-           </url>
-          </property>
-         </widget>
-        </item>
-       </layout>
-      </widget-->
      </widget>
     </item>
     <item row="1" column="0">
@@ -818,15 +774,11 @@ color: rgb(0, 0, 0);</string>
        <string>This display shows you the current progress of the process in action</string>
       </property>
       <property name="styleSheet">
-       <string>background-color: rgb(255, 255, 238);
+       <string notr="true">background-color: rgb(255, 255, 238);
 selection-background-color: rgb(85, 0, 255);</string>
       </property>
       <property name="html">
-       <string>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
-p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Ubuntu'; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'DejaVu Sans';&quot;&gt;&lt;br /&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+       <string>&lt;html&gt;&lt;head/&gt;&lt;body/&gt;&lt;/html&gt;</string>
       </property>
       <property name="textInteractionFlags">
        <set>Qt::TextSelectableByMouse</set>
@@ -843,7 +795,7 @@ p, li { white-space: pre-wrap; }
      <x>0</x>
      <y>0</y>
      <width>862</width>
-     <height>21</height>
+     <height>25</height>
     </rect>
    </property>
    <property name="mouseTracking">
@@ -864,7 +816,7 @@ p, li { white-space: pre-wrap; }
     </property>
     <widget class="QMenu" name="menuMd5_Sum">
      <property name="title">
-      <string>Calculate Md5-Sum</string>
+      <string>Calculate Md5-&amp;Sum</string>
      </property>
      <property name="icon">
       <iconset resource="../acetoneiso.qrc">
@@ -875,7 +827,7 @@ p, li { white-space: pre-wrap; }
     </widget>
     <widget class="QMenu" name="menuMount_in_a_specified_folder">
      <property name="title">
-      <string>Mount in a specified folder</string>
+      <string>&amp;Mount in a specified folder</string>
      </property>
      <property name="icon">
       <iconset resource="../acetoneiso.qrc">
@@ -886,7 +838,7 @@ p, li { white-space: pre-wrap; }
     </widget>
     <widget class="QMenu" name="menuBool">
      <property name="title">
-      <string>Boot</string>
+      <string>&amp;Boot</string>
      </property>
      <property name="icon">
       <iconset resource="../acetoneiso.qrc">
@@ -896,7 +848,7 @@ p, li { white-space: pre-wrap; }
     </widget>
     <widget class="QMenu" name="menuSha_Sum">
      <property name="title">
-      <string>Calculate Sha-Sum</string>
+      <string>&amp;Calculate Sha-Sum</string>
      </property>
      <property name="icon">
       <iconset resource="../acetoneiso.qrc">
@@ -921,7 +873,6 @@ p, li { white-space: pre-wrap; }
     </property>
     <addaction name="separator"/>
     <addaction name="actionManual"/>
-    <!--addaction name="actionMake_a_small_donation"/-->
     <addaction name="actionAbout"/>
    </widget>
    <widget class="QMenu" name="menuConversion">
@@ -930,7 +881,7 @@ p, li { white-space: pre-wrap; }
     </property>
     <widget class="QMenu" name="menuGenerate_ISO_from_CD_DVD_and_it_is">
      <property name="title">
-      <string>Generate ISO from CD/DVD and it is:</string>
+      <string>&amp;Generate ISO from CD/DVD and it is:</string>
      </property>
      <property name="icon">
       <iconset resource="../acetoneiso.qrc">
@@ -954,7 +905,7 @@ p, li { white-space: pre-wrap; }
     </property>
     <widget class="QMenu" name="menuPlay_DVD_image">
      <property name="title">
-      <string>Play DVD image</string>
+      <string>&amp;Play DVD image</string>
      </property>
      <property name="icon">
       <iconset resource="../acetoneiso.qrc">
@@ -965,7 +916,7 @@ p, li { white-space: pre-wrap; }
     </widget>
     <widget class="QMenu" name="menuYouTube_Download_Video">
      <property name="title">
-      <string>YouTube Download Video</string>
+      <string>&amp;YouTube Download Video</string>
      </property>
      <property name="icon">
       <iconset resource="../acetoneiso.qrc">
@@ -993,11 +944,11 @@ p, li { white-space: pre-wrap; }
    </widget>
    <widget class="QMenu" name="menuArchive_Manager">
     <property name="title">
-     <string>&amp;Archive Manager</string>
+     <string>Archive &amp;Manager</string>
     </property>
     <widget class="QMenu" name="menuSplit_Image">
      <property name="title">
-      <string>Split Image in Volumes</string>
+      <string>&amp;Split Image in Volumes</string>
      </property>
      <property name="icon">
       <iconset resource="../acetoneiso.qrc">
@@ -1008,7 +959,7 @@ p, li { white-space: pre-wrap; }
     </widget>
     <widget class="QMenu" name="menuCompress_Image_2">
      <property name="title">
-      <string>Compress Image</string>
+      <string>&amp;Compress Image</string>
      </property>
      <property name="icon">
       <iconset resource="../acetoneiso.qrc">
@@ -1019,7 +970,7 @@ p, li { white-space: pre-wrap; }
     </widget>
     <widget class="QMenu" name="menuEncrypt_Image">
      <property name="title">
-      <string>Encrypt Image</string>
+      <string>&amp;Encrypt Image</string>
      </property>
      <property name="icon">
       <iconset resource="../acetoneiso.qrc">
@@ -1059,7 +1010,7 @@ p, li { white-space: pre-wrap; }
     <set>Qt::LeftDockWidgetArea|Qt::RightDockWidgetArea</set>
    </property>
    <property name="windowTitle">
-    <string>database</string>
+    <string>&amp;database</string>
    </property>
    <attribute name="dockWidgetArea">
     <number>2</number>
@@ -1127,7 +1078,7 @@ selection-color: rgb(197, 24, 212);</string>
         <string>Double click to mount. Right click for context menu</string>
        </property>
        <property name="styleSheet">
-        <string>background-color: rgb(246, 255, 248);
+        <string notr="true">background-color: rgb(246, 255, 248);
 selection-color: rgb(19, 89, 0);
 selection-background-color: rgb(147, 255, 151);</string>
        </property>
@@ -1270,7 +1221,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/application-exit.png</normaloff>:/images/application-exit.png</iconset>
    </property>
    <property name="text">
-    <string>Quit</string>
+    <string>&amp;Quit</string>
    </property>
   </action>
   <action name="actionSet_Database">
@@ -1315,7 +1266,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/amd5.png</normaloff>:/images/amd5.png</iconset>
    </property>
    <property name="text">
-    <string>Generate to file</string>
+    <string>&amp;Generate to file</string>
    </property>
   </action>
   <action name="actionCheck_Md5">
@@ -1324,7 +1275,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/zoom2.png</normaloff>:/images/zoom2.png</iconset>
    </property>
    <property name="text">
-    <string>Check</string>
+    <string>&amp;Check</string>
    </property>
   </action>
   <action name="actionDOS_Boot">
@@ -1360,7 +1311,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/manual.png</normaloff>:/images/manual.png</iconset>
    </property>
    <property name="text">
-    <string>Manual</string>
+    <string>&amp;Manual</string>
    </property>
   </action>
   <action name="actionAbout">
@@ -1369,7 +1320,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/Acetino2.png</normaloff>:/images/Acetino2.png</iconset>
    </property>
    <property name="text">
-    <string>About</string>
+    <string>&amp;About</string>
    </property>
   </action>
   <action name="actionUmount">
@@ -1415,7 +1366,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/buttTG.png</normaloff>:/images/buttTG.png</iconset>
    </property>
    <property name="text">
-    <string>Extract Boot Image</string>
+    <string>&amp;Extract Boot Image</string>
    </property>
   </action>
   <action name="actionDOS_Boot_2">
@@ -1451,7 +1402,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/gdm.png</normaloff>:/images/gdm.png</iconset>
    </property>
    <property name="text">
-    <string>Convert Image to ISO</string>
+    <string>&amp;Convert Image to ISO</string>
    </property>
   </action>
   <action name="actionConvert_MacOs_Image_2">
@@ -1460,7 +1411,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/mac.gif</normaloff>:/images/mac.gif</iconset>
    </property>
    <property name="text">
-    <string>Convert MacOs Image</string>
+    <string>Convert &amp;MacOs Image</string>
    </property>
   </action>
   <action name="pushButton_IsoFromFolder_2">
@@ -1469,7 +1420,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/afolder.png</normaloff>:/images/afolder.png</iconset>
    </property>
    <property name="text">
-    <string>Generate ISO from folder</string>
+    <string>Generate &amp;ISO from folder</string>
    </property>
   </action>
   <action name="pushButton_PSX_Rip_2">
@@ -1523,7 +1474,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/cdwriter_mount.png</normaloff>:/images/cdwriter_mount.png</iconset>
    </property>
    <property name="text">
-    <string>Mount</string>
+    <string>&amp;Mount</string>
    </property>
   </action>
   <action name="actionGeneric_Umount_2">
@@ -1532,7 +1483,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/document-revert.png</normaloff>:/images/document-revert.png</iconset>
    </property>
    <property name="text">
-    <string>Unmount</string>
+    <string>&amp;Unmount</string>
    </property>
   </action>
   <action name="pushButton_4">
@@ -1541,7 +1492,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/extract.png</normaloff>:/images/extract.png</iconset>
    </property>
    <property name="text">
-    <string>Extract Image Content to a folder</string>
+    <string>&amp;Extract Image Content to a folder</string>
    </property>
   </action>
   <action name="button_backup_audio">
@@ -1577,7 +1528,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/Startup Wizard.png</normaloff>:/images/Startup Wizard.png</iconset>
    </property>
    <property name="text">
-    <string>Generate Cue for BIN/IMG images</string>
+    <string>&amp;Generate Cue for BIN/IMG images</string>
    </property>
   </action>
   <action name="options_nda">
@@ -1609,7 +1560,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/xvid2.png</normaloff>:/images/xvid2.png</iconset>
    </property>
    <property name="text">
-    <string>Rip DVD 2 Xvid AVI</string>
+    <string>&amp;Rip DVD 2 Xvid AVI</string>
    </property>
   </action>
   <action name="actionConvert_generic_video">
@@ -1618,7 +1569,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/xvid2.png</normaloff>:/images/xvid2.png</iconset>
    </property>
    <property name="text">
-    <string>Convert generic video 2 Xvid AVI</string>
+    <string>Convert &amp;generic video 2 Xvid AVI</string>
    </property>
   </action>
   <action name="actionConvert_FLV_2_AVI">
@@ -1627,7 +1578,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/aflv.png</normaloff>:/images/aflv.png</iconset>
    </property>
    <property name="text">
-    <string>Convert FLV 2 AVI</string>
+    <string>&amp;Convert FLV 2 AVI</string>
    </property>
   </action>
   <action name="actionOpen">
@@ -1645,7 +1596,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/aplay.png</normaloff>:/images/aplay.png</iconset>
    </property>
    <property name="text">
-    <string>Play</string>
+    <string>&amp;Play</string>
    </property>
   </action>
   <action name="actionUmount_2">
@@ -1654,7 +1605,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/document-revert.png</normaloff>:/images/document-revert.png</iconset>
    </property>
    <property name="text">
-    <string>Unmount</string>
+    <string>&amp;Unmount</string>
    </property>
   </action>
   <action name="actionDonate">
@@ -1672,7 +1623,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/anonimo.png</normaloff>:/images/anonimo.png</iconset>
    </property>
    <property name="text">
-    <string>Anonymous Login</string>
+    <string>&amp;Anonymous Login</string>
    </property>
   </action>
   <action name="actionUser_Account_Login">
@@ -1681,7 +1632,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/account.png</normaloff>:/images/account.png</iconset>
    </property>
    <property name="text">
-    <string>User Account Login</string>
+    <string>&amp;User Account Login</string>
    </property>
   </action>
   <action name="actionBurn_CUe">
@@ -1789,7 +1740,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/cdrom_unmount.png</normaloff>:/images/cdrom_unmount.png</iconset>
    </property>
    <property name="text">
-    <string>a standard data CD/DVD</string>
+    <string>&amp;a standard data CD/DVD</string>
    </property>
   </action>
   <action name="button_backup_audio_2">
@@ -1798,7 +1749,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/cdaudio.png</normaloff>:/images/cdaudio.png</iconset>
    </property>
    <property name="text">
-    <string>a CD Audio</string>
+    <string>a &amp;CD Audio</string>
    </property>
   </action>
   <action name="pushButton_PSX_Rip">
@@ -1807,7 +1758,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/apsx.png</normaloff>:/images/apsx.png</iconset>
    </property>
    <property name="text">
-    <string>a Playstation 1 Game</string>
+    <string>a Playstation &amp;1 Game</string>
    </property>
   </action>
   <action name="actionA_protected_CD_DVD">
@@ -1816,7 +1767,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/kgpg.png</normaloff>:/images/kgpg.png</iconset>
    </property>
    <property name="text">
-    <string>a protected PC Game CD/DVD</string>
+    <string>a &amp;protected PC Game CD/DVD</string>
    </property>
   </action>
   <action name="actionA_DVD_Video">
@@ -1852,7 +1803,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/cdwriter_mount.png</normaloff>:/images/cdwriter_mount.png</iconset>
    </property>
    <property name="text">
-    <string>Mount Image</string>
+    <string>&amp;Mount Image</string>
    </property>
   </action>
   <action name="actionPornTube_Download_Video">
@@ -1870,7 +1821,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/metacafe.png</normaloff>:/images/metacafe.png</iconset>
    </property>
    <property name="text">
-    <string>MetaCafe Download Video</string>
+    <string>&amp;MetaCafe Download Video</string>
    </property>
   </action>
   <action name="actionRip_CD_Audio_2_MP">
@@ -1911,7 +1862,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/amerge.png</normaloff>:/images/amerge.png</iconset>
    </property>
    <property name="text">
-    <string>Merge Splitted Image</string>
+    <string>&amp;Merge Splitted Image</string>
    </property>
   </action>
   <action name="actionSplit">
@@ -1920,7 +1871,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/xvid.png</normaloff>:/images/xvid.png</iconset>
    </property>
    <property name="text">
-    <string>Split</string>
+    <string>&amp;Split</string>
    </property>
   </action>
   <action name="actionCompress">
@@ -1929,7 +1880,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/a7z.png</normaloff>:/images/a7z.png</iconset>
    </property>
    <property name="text">
-    <string>Compress</string>
+    <string>&amp;Compress</string>
    </property>
   </action>
   <action name="actionExtract">
@@ -1938,7 +1889,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/extract.png</normaloff>:/images/extract.png</iconset>
    </property>
    <property name="text">
-    <string>Extract</string>
+    <string>&amp;Extract</string>
    </property>
   </action>
   <action name="actionEncrypt">
@@ -1947,7 +1898,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/kgpg.png</normaloff>:/images/kgpg.png</iconset>
    </property>
    <property name="text">
-    <string>Encrypt</string>
+    <string>&amp;Encrypt</string>
    </property>
   </action>
   <action name="actionDecrypt">
@@ -1956,7 +1907,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/password.png</normaloff>:/images/password.png</iconset>
    </property>
    <property name="text">
-    <string>Decrypt</string>
+    <string>&amp;Decrypt</string>
    </property>
   </action>
   <action name="actionExtract_a_RAR_password_protectd">
@@ -1965,7 +1916,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/winrar.png</normaloff>:/images/winrar.png</iconset>
    </property>
    <property name="text">
-    <string>Extract a RAR password protected</string>
+    <string>Extract a &amp;RAR password protected</string>
    </property>
   </action>
   <action name="actionISO_2_CSO">
@@ -1992,7 +1943,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/audio.png</normaloff>:/images/audio.png</iconset>
    </property>
    <property name="text">
-    <string>Extract Audio from a Video file</string>
+    <string>&amp;Extract Audio from a Video file</string>
    </property>
   </action>
   <action name="actionUnmount_Image">
@@ -2001,7 +1952,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/document-revert.png</normaloff>:/images/document-revert.png</iconset>
    </property>
    <property name="text">
-    <string>Unmount Image</string>
+    <string>&amp;Unmount Image</string>
    </property>
   </action>
   <action name="actionConvert_video_for_PSP">
@@ -2010,7 +1961,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/psp.png</normaloff>:/images/psp.png</iconset>
    </property>
    <property name="text">
-    <string>Convert video for PSP™</string>
+    <string>Convert &amp;video for PSP™</string>
    </property>
   </action>
   <action name="actionRip_CD_Audio_to_WAV">
@@ -2040,7 +1991,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/zoom2.png</normaloff>:/images/zoom2.png</iconset>
    </property>
    <property name="text">
-    <string>Sha1</string>
+    <string>&amp;Sha1</string>
    </property>
   </action>
   <action name="actionSha256_check">
@@ -2049,7 +2000,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/zoom2.png</normaloff>:/images/zoom2.png</iconset>
    </property>
    <property name="text">
-    <string>Sha256</string>
+    <string>S&amp;ha256</string>
    </property>
   </action>
   <action name="actionSha512_check">
@@ -2058,17 +2009,10 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/zoom2.png</normaloff>:/images/zoom2.png</iconset>
    </property>
    <property name="text">
-    <string>Sha384</string>
+    <string>Sha&amp;384</string>
    </property>
   </action>
  </widget>
- <customwidgets>
-  <customwidget>
-   <class>QWebView</class>
-   <extends>QWidget</extends>
-   <header>QtWebKit/QWebView</header>
-  </customwidget>
- </customwidgets>
  <tabstops>
   <tabstop>listWidget_2</tabstop>
  </tabstops>
