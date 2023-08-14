@@ -42,7 +42,7 @@ void acetoneiso::connections() {
     connect( actionDecrypt, SIGNAL( triggered() ), this, SLOT( decrypt() ) );
     connect( actionEncrypt, SIGNAL( triggered() ), this, SLOT( encrypt() ) );
     connect( pushButton_IsoFromFolder_3, SIGNAL( triggered() ), this, SLOT( isocd() ) );
-    connect( actionMerge_Splitted_Image, SIGNAL( triggered() ), this, SLOT( merge() ) );
+    connect( actionMerge_Split_Image, SIGNAL( triggered() ), this, SLOT( merge() ) );
     connect( actionSplit, SIGNAL( triggered() ), this, SLOT( split() ) );
     connect( actionExtract, SIGNAL( triggered() ), this, SLOT( uncompress() ) );
     connect( actionPlay, SIGNAL( triggered() ), this, SLOT( play() ) );
