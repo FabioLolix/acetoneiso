@@ -1,13 +1,10 @@
 Source: acetoneiso
 Section: otherosfs
 Priority: optional
-Maintainer: Nick Andrik <nick.andrik@gmail.com>
-Vcs-Bzr: lp:acetoneiso
-Vcs-Browser: https://code.launchpad.net/~andrikos/acetoneiso/acetoneiso
+Maintainer: Debian QA Group <packages@qa.debian.org>
 Build-Depends: cdbs, debhelper (>= 9),
   qttools5-dev-tools, libqt5webkit5-dev, libphonon4qt5-dev
 Standards-Version: 4.1.1
-# Homepage: http://www.acetoneteam.org/
 
 Package: acetoneiso
 Architecture: linux-any
@@ -17,7 +14,7 @@ Recommends: fuseiso,
   gnupg2, gpg-agent
 Suggests: mencoder, ffmpeg,
   nautilus | konqueror | thunar | dolphin,
-  p7zip-full, unrar, youtube-dl, aria, ciso
+  p7zip-full, unrar, yt-dlp, aria, ciso
 Description: feature-rich application to mount and manage CD and DVD images
  AcetoneISO makes it possible to easily use various kinds of CD and
  DVD images on your computer as if they were burned to real CDs. You can use
