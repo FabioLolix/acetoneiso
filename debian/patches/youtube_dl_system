@@ -41,9 +41,9 @@ Index: b/acetoneiso/sources/utube.h
 -}
 -
 +bool acetoneiso::has_youtube_dl() {
-+	QFileInfo info("/usr/bin/youtube-dl");
++	QFileInfo info("/usr/bin/yt-dlp");
 +	if (! info.exists() ) {
-+		QMessageBox::critical(this, "AcetoneISO",tr("Unable to find") + " youtube-dl " + tr("in /usr/bin.\nPlease install it and be sure it's linked to /usr/bin folder.") );
++		QMessageBox::critical(this, "AcetoneISO",tr("Unable to find") + " yt-dlp " + tr("in /usr/bin.\nPlease install it and be sure it's linked to /usr/bin folder.") );
 +		return false;
 +	}
 +	return true;

@@ -6,6 +6,8 @@ export QT_SELECT = 5
 include /usr/share/cdbs/1/rules/debhelper.mk
 include /usr/share/cdbs/1/class/qmake.mk
 
+export QMAKE
+
 DEB_BUILDDIR = acetoneiso
 DEB_INSTALL_CHANGELOGS_ALL = CHANGELOG
 DEB_INSTALL_MANPAGES_acetoneiso = acetoneiso/manual/acetoneiso.1
