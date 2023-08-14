@@ -15,8 +15,8 @@
 #include "progress.h"
 
 //
-progressDiag::progressDiag( QWidget * parent, Qt::WFlags f) 
-	: QDialog(parent, f)
+progressDiag::progressDiag( QWidget * parent )
+	: QDialog(parent)
 {
 	setupUi(this);
 }

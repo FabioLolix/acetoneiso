@@ -13,7 +13,7 @@
 //
 //    You should have received a copy of the GNU General Public License
 //    along with AcetoneISO.  If not, see <http://www.gnu.org/licenses/>.
-#include <QtGui>
+#include <QtWidgets>
 #include <QByteArray>
 #include <QProcess>
 #include <QDBusConnection>
@@ -33,8 +33,8 @@ dice il tipo di media inserito: hal-get-property "--key volume.disc.type --udi $
 */
 
 //
-erasedvd::erasedvd( QWidget * parent, Qt::WFlags f) 
-	: QDialog(parent, f)
+erasedvd::erasedvd( QWidget * parent )
+	: QDialog(parent)
 {
 
     setupUi(this);
