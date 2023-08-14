@@ -1,0 +1,7 @@
+  * QA upload
+  * Suggest yt-dlp (Closes: #1024231)
+  * Drop Vcs fields
+  * Neutralize the MetaCafe download (Closes: #1028567)
+  [ Dmitry Shachnev ]
+  * debian/rules: Export QMAKE that is set by cdbs. This is needed for
+    lrelease to work properly on cross builds (Closes: #889752)
