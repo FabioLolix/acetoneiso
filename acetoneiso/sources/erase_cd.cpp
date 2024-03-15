@@ -14,7 +14,7 @@
 //    You should have received a copy of the GNU General Public License
 //    along with AcetoneISO.  If not, see <http://www.gnu.org/licenses/>.
 
-#include <QtGui>
+#include <QtWidgets>
 #include <QCoreApplication>
 #include <QByteArray>
 #include <QProcess>
@@ -31,8 +31,8 @@ dice il tipo di media inserito: hal-get-property "--key volume.disc.type --udi $
 */
 
 //
-erasecd::erasecd( QWidget * parent, Qt::WFlags f) 
-	: QDialog(parent, f)
+erasecd::erasecd( QWidget * parent )
+	: QDialog(parent)
 {
 
     setupUi(this);
