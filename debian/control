@@ -1,7 +1,8 @@
 Source: acetoneiso
 Section: otherosfs
 Priority: optional
-Maintainer: Debian QA Group <packages@qa.debian.org>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+XSBC-Original-Maintainer: Debian QA Group <packages@qa.debian.org>
 Build-Depends: cdbs, debhelper (>= 9),
   qttools5-dev-tools, libqt5webkit5-dev, libphonon4qt5-dev
 Standards-Version: 4.1.1
