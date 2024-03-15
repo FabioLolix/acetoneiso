@@ -695,7 +695,7 @@ color: rgb(0, 0, 0);</string>
         </item>
        </layout>
       </widget>
-      <widget class="QWidget" name="tab_2">
+      <!--widget class="QWidget" name="tab_2">
        <attribute name="icon">
         <iconset resource="../acetoneiso.qrc">
          <normaloff>:/images/splash.png</normaloff>:/images/splash.png</iconset>
@@ -738,7 +738,7 @@ color: rgb(0, 0, 0);</string>
          </widget>
         </item>
        </layout>
-      </widget>
+      </widget-->
      </widget>
     </item>
     <item row="1" column="0">
@@ -921,7 +921,7 @@ p, li { white-space: pre-wrap; }
     </property>
     <addaction name="separator"/>
     <addaction name="actionManual"/>
-    <addaction name="actionMake_a_small_donation"/>
+    <!--addaction name="actionMake_a_small_donation"/-->
     <addaction name="actionAbout"/>
    </widget>
    <widget class="QMenu" name="menuConversion">
