@@ -13,35 +13,20 @@
 //    You should have received a copy of the GNU General Public License
 //    along with AcetoneISO.  If not, see <http://www.gnu.org/licenses/>.
 
-int acetoneiso::utubedownload() {
- QDir Homeutube = QDir::home();
-QFile yutubbodl(Homeutube.path() + "/.acetoneiso/youtube-dl");
-yutubbodl.remove();
-//system ("rm $HOME/.acetoneiso/youtube-dl > /dev/null 2>&1");
-if (system ("cd $HOME/.acetoneiso/;wget http://digilander.libero.it/bulletxt/youtube-dl > /dev/null 2>&1" )  ) {
-  
-}
-//system ("chmod 755 $HOME/.acetoneiso/youtube-dl > /dev/null 2>&1");
-
-yutubbodl.setPermissions(QFile::ReadOwner | QFile::WriteOwner | QFile::ExeOwner | QFile::ExeGroup | QFile::ReadGroup | QFile::ReadOther | QFile::ExeOther); 
-if (yutubbodl.exists()) {
-  return 0;
-}
-else {
-return 1;
-}
-
+bool acetoneiso::has_youtube_dl() {
+	QFileInfo info("/usr/bin/yt-dlp");
+	if (! info.exists() ) {
+		QMessageBox::critical(this, "AcetoneISO",tr("Unable to find") + " yt-dlp " + tr("in /usr/bin.\nPlease install it and be sure it's linked to /usr/bin folder.") );
+		return false;
+	}
+	return true;
 }
 
 
 void acetoneiso::utube()
 {
-utubedownload();
-
-if (utubedownload() == 1) {
-       QMessageBox::warning(this, "AcetoneISO",tr("Unable to download youtube-dl.\nPlease try again and be sure your internet connection is alive.\nIf the problem persists please contact us at acetoneiso@gmail.com ."));
-       return;
-}
+if (!has_youtube_dl())
+	return;
 
 QDir Homeutube = QDir::home();
 
@@ -84,10 +69,8 @@ return;
 
 void acetoneiso::utubeuser()
 {
-utubedownload();
-if (utubedownload() == 1) {
-       QMessageBox::warning(this, "AcetoneISO",tr("Unable to download youtube-dl.\nPlease try again and be sure your internet connection is alive.\nIf the problem persists please contact us at acetoneiso@gmail.com ."));
-       return;
+if (!has_youtube_dl()) {
+	return;
 }
 QDir Homeutube = QDir::home();
 
