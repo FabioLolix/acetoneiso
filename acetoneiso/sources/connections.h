@@ -23,7 +23,7 @@ void acetoneiso::connections() {
  
     connect( pushButton_6, SIGNAL( clicked() ), this, SLOT( hide_process_display() ) ); 
     
-    connect(actionMake_a_small_donation, SIGNAL( triggered() ), this, SLOT( paypal() ) );
+    //connect(actionMake_a_small_donation, SIGNAL( triggered() ), this, SLOT( paypal() ) );
     connect( pushButton_4, SIGNAL( triggered() ), this, SLOT( extract() ) ); 
     
     connect( actionSha1_check, SIGNAL( triggered() ), this, SLOT( sha1() ) ); 
@@ -31,7 +31,7 @@ void acetoneiso::connections() {
     connect( actionSha512_check, SIGNAL( triggered() ), this, SLOT( sha384() ) ); 
     
     connect( actionMount_Image, SIGNAL( triggered() ), this, SLOT( mount() ) );
-    connect( actionDonate, SIGNAL( triggered() ), this, SLOT( a_donate() ) );
+    //connect( actionDonate, SIGNAL( triggered() ), this, SLOT( a_donate() ) );
     connect( actionExit, SIGNAL( triggered() ), qApp, SLOT( quit() ) );
     connect( pushButton_Omni_3, SIGNAL( triggered() ), this, SLOT( converter() ) );
     connect( pushButton_IsoFromFolder_2, SIGNAL( triggered() ), this, SLOT( foldertoiso() ) );

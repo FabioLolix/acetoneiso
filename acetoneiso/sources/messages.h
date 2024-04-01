@@ -171,7 +171,7 @@ void acetoneiso::printOutfuseiso(int, QProcess::ExitStatus)
 	int valore_uscita = FUse.exitCode();
 	if(!valore_uscita == 0){
 	  status_mounted_no_boot();
-	  QMessageBox::critical (this, "AcetoneISO",tr("Error, could not mount image.\n\nSolution:\nTry converting the image to ISO or extract the content to a folder from the upper menu \"Image Conversion.\"\nNOTE: it is NOT possible to mount multi-sector images.\nFor more information, please visit official website: http://www.acetoneteam.org" ));
+	  QMessageBox::critical (this, "AcetoneISO",tr("Error, could not mount image.\n\nSolution:\nTry converting the image to ISO or extract the content to a folder from the upper menu \"Image Conversion.\"\nNOTE: it is NOT possible to mount multi-sector images." ));
 	}
 	else{
 	  status_mounted_no_boot();
