@@ -187,7 +187,7 @@ private slots:
     void database_label();
     void call_database_options();
     void history_autoclean();
-    void history_remove_nonexistant_images();
+    void history_remove_nonexistent_images();
     void historydoubleclickmount(QListWidgetItem *);
     void historycontextmenu(const QPoint & posh);
     void mountdisplaycontextmenu(const QPoint & posm);
