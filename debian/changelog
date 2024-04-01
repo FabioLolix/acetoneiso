@@ -1,3 +1,9 @@
+acetoneiso (2.4-4build2) noble; urgency=medium
+
+  * No-change rebuild for CVE-2024-3094
+
+ -- William Grant <wgrant@ubuntu.com>  Mon, 01 Apr 2024 16:01:10 +1100
+
 acetoneiso (2.4-4build1) noble; urgency=medium
 
   * No-change rebuild against libqt5core5t64
