@@ -141,10 +141,10 @@ private slots:
     void mergeMSG(int, QProcess::ExitStatus);
     void Monta( QString &image, QString &destination );
     void openBrowser( QString &destination, QString onlyfile, float divide, QString &temporary, QString image_with_path );
-    void on_options_nda_activated();
+    void on_options_nda_triggered();
     void createOption();
-    void on_actionAbout_activated();
-    void on_actionManual_activated();
+    void on_actionAbout_triggered();
+    void on_actionManual_triggered();
     void printOutvidgen(int, QProcess::ExitStatus);
     void printOutflv(int, QProcess::ExitStatus);
     void printOututube(int, QProcess::ExitStatus);

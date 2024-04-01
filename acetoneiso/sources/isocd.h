@@ -20,7 +20,7 @@ QString text = QInputDialog::getText(this, tr("AcetoneISO::Inser cd/dvd device")
                                           "/dev/cdrom", &ok);
 if (ok && !text.isEmpty()) {
    bool ok2;
-   int i = QInputDialog::getInteger(this, tr("AcetoneISO::Byte Size"),tr("Please insert the Byte Size.\nLeaving default is the best solution!"), 1024, 0, 100000, 2, &ok2);
+   int i = QInputDialog::getInt(this, tr("AcetoneISO::Byte Size"),tr("Please insert the Byte Size.\nLeaving default is the best solution!"), 1024, 0, 100000, 2, &ok2);
    if (!ok2) {
       return;
      }
