@@ -72,19 +72,40 @@ QT += webkitwidgets
 INSTALLS += target menuico menu
 
 
- TRANSLATIONS = locale/acetoneiso_it.ts \
-		locale/acetoneiso_fr.ts \
-		locale/acetoneiso_de.ts \
-		locale/acetoneiso_es.ts \
-		locale/acetoneiso_pl.ts \
-		locale/acetoneiso_hu.ts \
-		locale/acetoneiso_ru.ts \
-		locale/acetoneiso_ro.ts \
-		locale/acetoneiso_zh.ts \
-		locale/acetoneiso_da.ts \
+TRANSLATIONS = locale/acetoneiso_ca.ts \
 		locale/acetoneiso_cs.ts \
-		locale/acetoneiso_ta.ts 
-
+		locale/acetoneiso_da.ts \
+		locale/acetoneiso_de.ts \
+		locale/acetoneiso_el.ts \
+		locale/acetoneiso_en_GB.ts \
+		locale/acetoneiso_es.ts \
+		locale/acetoneiso_eu.ts \
+		locale/acetoneiso_fi.ts \
+		locale/acetoneiso_fit.ts \
+		locale/acetoneiso_fr.ts \
+		locale/acetoneiso_he.ts \
+		locale/acetoneiso_hu.ts \
+		locale/acetoneiso_id.ts \
+		locale/acetoneiso_it.ts \
+		locale/acetoneiso_ja.ts \
+		locale/acetoneiso_ky.ts \
+		locale/acetoneiso_ms.ts \
+		locale/acetoneiso_nn.ts \
+		locale/acetoneiso_oc.ts \
+		locale/acetoneiso_pl.ts \
+		locale/acetoneiso_pt.ts \
+		locale/acetoneiso_pt_BR.ts \
+		locale/acetoneiso_ro.ts \
+		locale/acetoneiso_ru.ts \
+		locale/acetoneiso_si.ts \
+		locale/acetoneiso_sk.ts \
+		locale/acetoneiso_sr.ts \
+		locale/acetoneiso_ta.ts \
+		locale/acetoneiso_tr.ts \
+		locale/acetoneiso_ug.ts \
+		locale/acetoneiso_uk.ts \
+		locale/acetoneiso_zh.ts \
+		locale/acetoneiso_zh_TW.ts
 
 
 
