@@ -1,0 +1,51 @@
+  * d/control:
+    - Adopt package setting Maintainer to myself (Closes: #1049354).
+    - Drop cdbs from Build-Depends.
+    - Switch to DH compat format and raise level to 13; consequently
+      drop d/compat.
+    - Under Recommends, replace gnupg2 with gnupg (Closes: #1055395)
+      and add xorisso, the "Folder to ISO" feature needs it.
+    - Under Suggests, replace p7zip-full with 7zip and 7zip-rar
+      (Closes: #1063541), replace aria with aria2.
+    - Add 'Rules-Requires-Root: no'.
+    - Add fields Vcs-Git and Vcs-Browser.
+    - Add field Homepage.
+    - Bump Standards-Version to 4.7.0.
+    - Apply 'wrap-and-sort -at'.
+  * d/rules:
+    - Rework it to rely on DH only, not using cdbs anymore.
+  * d/docs:
+    - Add file TODO.
+  * d/manpages:
+    - Add this file.
+  * d/gbp.conf:
+    - Introduce gbp configuration file.
+  * d/salsa-ci.yml:
+    - Introduce Salsa-Ci configuration file.
+  * d/watch:
+    - Update to version 4 and make it work again.
+  * d/p/*:
+    - Append .patch suffix to all patches.
+    - Revise all patch headers to comply with DEP-3.
+    - Update remove_defunct_homepage.patch:
+      - Fix spelling error Distribuited -> Distributed.
+    - Update translate.patch:
+      - Import updated translations from Launchpad (2023-04-12)
+        and extend header with instructions how to accomplish this.
+    - Extend qt5_port.patch:
+      - Fix deprecation warnings issued during build to comply with
+        Qt 5.15 LTS.
+    - Update add_desktop_keywords.patch:
+      - Add Comment and Comment[de] entries for the .desktop file.
+    - Rename add_desktop_keywords.patch to add_desktop_entries.patch.
+  * d/s/lintian-overrides:
+    - Introduce override for tag source-is-missing, drop all others.
+  * d/u/metadata:
+    - Added upstream metadata file.
+  * d/copyright:
+    - Use a secure URI in Format field.
+    - Remove commented out Source field.
+    - Adjust file pattern */manual/manual.html to acetoniso/manual/*.html.
+    - Push upstream's copyright years to 2013.
+    - Apply some reformatting to avoid lines longer then 80 characters.
+    - Update years and copyright holders regarding the debian/* stanza.
