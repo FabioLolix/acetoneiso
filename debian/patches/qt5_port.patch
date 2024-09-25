@@ -1,13 +1,15 @@
-Port code to Qt 5
-
-Based on ideas taken from:
-  https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=784449#31
-  http://sophie.zarb.org/rpms/ccf75da2539311195750bf02728b3e2c/files/8
-
+Description: Port code to Qt 5
+ [ Nick Andrik ]
+ Based on ideas taken from:
+ https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=784449#31
+ http://sophie.zarb.org/rpms/ccf75da2539311195750bf02728b3e2c/files/8
+ [ Sven Geuer ]
+ Fix several deprecation warnings to comply with Qt 5.15 LTS.
 Author: Nick Andrik <nick.andrik@gmail.com>
+Author: Sven Geuer <sge@debian.org>
+Forwarded: not-needed
+Last-Update: 2024-09-23
 
-Index: b/acetoneiso/acetoneiso.pro
-===================================================================
 --- a/acetoneiso/acetoneiso.pro
 +++ b/acetoneiso/acetoneiso.pro
 @@ -1,8 +1,8 @@
@@ -21,7 +23,7 @@ Index: b/acetoneiso/acetoneiso.pro
  
  # Input
  HEADERS += sources/acetoneiso.h \
-@@ -57,10 +57,10 @@ SOURCES += sources/acetoneiso.cpp source
+@@ -57,10 +57,10 @@
  
  RESOURCES = acetoneiso.qrc
  
@@ -34,8 +36,6 @@ Index: b/acetoneiso/acetoneiso.pro
  
  #install#
      target.path = /usr/bin
-Index: b/acetoneiso/sources/a_options.h
-===================================================================
 --- a/acetoneiso/sources/a_options.h
 +++ b/acetoneiso/sources/a_options.h
 @@ -16,7 +16,7 @@
@@ -47,8 +47,6 @@ Index: b/acetoneiso/sources/a_options.h
  void optionsDiag::optionss()
  {
    
-Index: b/acetoneiso/sources/about.cpp
-===================================================================
 --- a/acetoneiso/sources/about.cpp
 +++ b/acetoneiso/sources/about.cpp
 @@ -15,8 +15,8 @@
@@ -62,11 +60,9 @@ Index: b/acetoneiso/sources/about.cpp
  {
  	setupUi(this);
  }
-Index: b/acetoneiso/sources/about.h
-===================================================================
 --- a/acetoneiso/sources/about.h
 +++ b/acetoneiso/sources/about.h
-@@ -22,7 +22,7 @@ class aboutDiag : public QDialog, public
+@@ -22,7 +22,7 @@
  {
  Q_OBJECT
  public:
@@ -75,8 +71,6 @@ Index: b/acetoneiso/sources/about.h
  };
  #endif
  
-Index: b/acetoneiso/sources/acetoneiso.cpp
-===================================================================
 --- a/acetoneiso/sources/acetoneiso.cpp
 +++ b/acetoneiso/sources/acetoneiso.cpp
 @@ -14,7 +14,7 @@
@@ -88,7 +82,22 @@ Index: b/acetoneiso/sources/acetoneiso.cpp
  #include <QTabWidget>
  #include <QThread>
  #include <QWebView>
-@@ -243,7 +243,7 @@ void acetoneiso::closeProg()
+@@ -117,10 +117,10 @@
+   //set torrent widge coloum spaces
+   QHeaderView *header = torrentWidget->header();
+   QFontMetrics fm = fontMetrics();
+-  header->resizeSection(0, fm.width("typical-name-for-a-torrent.torrent_helloWorld_"));
+-  header->resizeSection(1, fm.width("Progress_100"));
+-  header->resizeSection(2, fm.width("999.9MiB/999.9Mib_999.9"));//size
+-  header->resizeSection(3, fm.width("999.9KiBs_999.9"));//speed
++  header->resizeSection(0, fm.horizontalAdvance("typical-name-for-a-torrent.torrent_helloWorld_"));
++  header->resizeSection(1, fm.horizontalAdvance("Progress_100"));
++  header->resizeSection(2, fm.horizontalAdvance("999.9MiB/999.9Mib_999.9"));//size
++  header->resizeSection(3, fm.horizontalAdvance("999.9KiBs_999.9"));//speed
+   //load torrents
+   readTorrentList() ;
+ 
+@@ -243,7 +243,7 @@
  prog.close();
  }
  
@@ -97,7 +106,7 @@ Index: b/acetoneiso/sources/acetoneiso.cpp
  {
  QMainWindow::showNormal();
  optionsDiag *opt=new optionsDiag;
-@@ -260,7 +260,7 @@ void acetoneiso::call_database_options()
+@@ -260,7 +260,7 @@
        QTextStream out_adv(&advanced);
        out_adv << ( "must call option directly in database settings\n" );
        advanced.close();
@@ -106,7 +115,7 @@ Index: b/acetoneiso/sources/acetoneiso.cpp
  }
  
  
-@@ -295,20 +295,20 @@ if( !file.exists() ) {
+@@ -295,20 +295,20 @@
     file.close();
   advanced.remove();
  QMessageBox::warning(this, "AcetoneISO::First Launch",tr("This is the first time you launch AcetoneISO software.\nIn the next dialog you can set your default file manager, set database and some other things.\nHappy AcetoneISO usage from the team:)"));
@@ -130,8 +139,6 @@ Index: b/acetoneiso/sources/acetoneiso.cpp
  {
  manualDiag *man=new manualDiag;
  man->exec();
-Index: b/acetoneiso/sources/burn_iso_2_cd.cpp
-===================================================================
 --- a/acetoneiso/sources/burn_iso_2_cd.cpp
 +++ b/acetoneiso/sources/burn_iso_2_cd.cpp
 @@ -13,7 +13,7 @@
@@ -143,7 +150,7 @@ Index: b/acetoneiso/sources/burn_iso_2_cd.cpp
  #include <QFileDialog>
  #include <QCoreApplication>
  #include <QByteArray>
-@@ -38,8 +38,8 @@ dice il tipo di media inserito: hal-get-
+@@ -38,8 +38,8 @@
  */
  
  //
@@ -154,11 +161,79 @@ Index: b/acetoneiso/sources/burn_iso_2_cd.cpp
  {
  
      setupUi(this);
-Index: b/acetoneiso/sources/burn_iso_2_cd.h
-===================================================================
+@@ -403,8 +403,8 @@
+     //connection to update the display
+     QDir bin("/usr/bin");
+     QDir::setCurrent( bin.absolutePath() );
+-    QString cuecommand = "cue2toc \"" +  imageToBurn + "." + realSuffix + "\" -o \"" +  imageToBurn + ".toc\"";  
+-    cue2tocP->start(cuecommand );
++    //QString cuecommand = "cue2toc \"" +  imageToBurn + "." + realSuffix + "\" -o \"" +  imageToBurn + ".toc\"";
++    cue2tocP->start("cue2toc", QStringList() << imageToBurn + "." + realSuffix << "-o" << imageToBurn + ".toc" );
+     cue2tocP->waitForFinished();
+     QFile newTocFile(imageToBurn + ".toc");
+     if (!newTocFile.exists()) {
+@@ -504,36 +504,38 @@
+   current_speed = ( current_speed.split("x"))[0]  ;
+ 
+ 
+-  QString wodim = "";
++  QString wodimCmd = "";
++  QStringList wodimArgs;
+ 
+   //realize if it must burn an ISO or TOC
+   if (imageType == "toc") {
+     //image is TOC
++	wodimCmd = "cdrdao";
+     if (simulation_checkbox->isChecked()) {
+-      wodim = "cdrdao simulate "; 
++      wodimArgs << "simulate";
+     }
+     else {
+-       wodim = "cdrdao write "; 
++      wodimArgs << "write";
+     }
+     if (eject->isChecked()) {
+-      wodim = wodim.append(" --eject "); 
++      wodimArgs << "--eject";
+     }
+-    wodim = wodim.append(" --speed " + current_speed  + " --device " +  (dev.split("="))[1]  + " --driver generic-mmc " + "  \"" + imageToBurn + "." + realSuffix + "\"" );
++    wodimArgs << "--speed" << current_speed << "--device" << (dev.split("="))[1] << "--driver" << "generic-mmc" << imageToBurn + "." + realSuffix;
+   }
+   else {
+   //image is ISO
+-    wodim = "wodim -v -dao " + dev + " -speed=" + current_speed ;
++    wodimCmd = "wodim";
++	wodimArgs << "-v" << "-dao" << dev << "-speed=" + current_speed;
+     if (simulation_checkbox->isChecked()) {
+-      wodim = wodim.append(" -dummy"); 
++      wodimArgs << "-dummy";
+     }
+     if (eject->isChecked()) {
+-      wodim = wodim.append(" -eject");   
++      wodimArgs << "-eject";
+     }
+-  
+-    wodim = wodim.append("  \"" + imageToBurn + "\"" ); 
++    wodimArgs << imageToBurn;
+   }
+   
+- // qDebug() << wodim;
++ // qDebug() << wodimCmd << wodimArgs;
+   
+   erase = new QProcess();
+   erase->setReadChannel(QProcess::StandardOutput);
+@@ -545,7 +547,7 @@
+   QDir::setCurrent( bin.absolutePath() );
+   is_erasing = true;
+ 
+-  erase->start(wodim );
++  erase->start(wodimCmd, wodimArgs );
+ 
+ 
+ }
 --- a/acetoneiso/sources/burn_iso_2_cd.h
 +++ b/acetoneiso/sources/burn_iso_2_cd.h
-@@ -29,7 +29,7 @@ class burniso2cd : public QDialog, publi
+@@ -29,7 +29,7 @@
  {
  Q_OBJECT
  public:
@@ -167,8 +242,6 @@ Index: b/acetoneiso/sources/burn_iso_2_cd.h
  	QStringList device_path;
  	QStringList id_device;
  	QByteArray erase_output;
-Index: b/acetoneiso/sources/burn_iso_2_dvd.cpp
-===================================================================
 --- a/acetoneiso/sources/burn_iso_2_dvd.cpp
 +++ b/acetoneiso/sources/burn_iso_2_dvd.cpp
 @@ -13,7 +13,7 @@
@@ -191,11 +264,22 @@ Index: b/acetoneiso/sources/burn_iso_2_dvd.cpp
  {
  
      setupUi(this);
-Index: b/acetoneiso/sources/burn_iso_2_dvd.h
-===================================================================
+@@ -488,10 +488,10 @@
+   QString current_speed = combo_speed->currentText();
+   current_speed = ( current_speed.split("x"))[0];
+   dev = dev.append("=\"" + imageToBurn + "\"");
+-  QString grow = "growisofs -dvd-compat -speed=" + current_speed + "  -Z " + dev;
++  //QString grow = "growisofs -dvd-compat -speed=" + current_speed + "  -Z " + dev;
+ 
+   //qDebug() << grow;
+-  erase->start(grow );
++  erase->start("growisofs", QStringList() << "-dvd-compat" << "-speed=" + current_speed << "-Z" << dev);
+ 
+   
+   
 --- a/acetoneiso/sources/burn_iso_2_dvd.h
 +++ b/acetoneiso/sources/burn_iso_2_dvd.h
-@@ -28,7 +28,7 @@ class burniso2dvd : public QDialog, publ
+@@ -28,7 +28,7 @@
  {
  Q_OBJECT
  public:
@@ -204,8 +288,6 @@ Index: b/acetoneiso/sources/burn_iso_2_dvd.h
  	QStringList device_path;
  	QStringList id_device;
  	QByteArray erase_output;
-Index: b/acetoneiso/sources/erase_cd.cpp
-===================================================================
 --- a/acetoneiso/sources/erase_cd.cpp
 +++ b/acetoneiso/sources/erase_cd.cpp
 @@ -14,7 +14,7 @@
@@ -217,7 +299,7 @@ Index: b/acetoneiso/sources/erase_cd.cpp
  #include <QCoreApplication>
  #include <QByteArray>
  #include <QProcess>
-@@ -31,8 +31,8 @@ dice il tipo di media inserito: hal-get-
+@@ -31,8 +31,8 @@
  */
  
  //
@@ -228,11 +310,63 @@ Index: b/acetoneiso/sources/erase_cd.cpp
  {
  
      setupUi(this);
-Index: b/acetoneiso/sources/erase_cd.h
-===================================================================
+@@ -56,7 +56,7 @@
+   QDir bin("/usr/bin");
+   QDir::setCurrent( bin.absolutePath() );
+   Devices_Burn = "";
+-  scan_devices_process->start("xorriso -devices" );
++  scan_devices_process->start( "xorriso", QStringList() << "-devices" );
+   scan_devices_process->waitForFinished();
+   QString stream_Devices_Burn = Devices_Burn;
+   Devices_Burn.clear();
+@@ -100,7 +100,7 @@
+ 
+   //Devices_Burn = "~ 0  -dev '/dev/sr0' rwrw-- :  'TSSTcorp' 'CDDVDW SE-S084F' ~ 1  -dev '/dev/sr1' rwrw-- :  'ASUS' 'CDDVDW' ";
+   
+-  QStringList split_devices = Devices_Burn.split("~",QString::SkipEmptyParts);
++  QStringList split_devices = Devices_Burn.split("~",Qt::SkipEmptyParts);
+   int count = split_devices.count();
+   //qDebug() << count;
+   int cc = 0;
+@@ -109,7 +109,7 @@
+   while (cc < count) {
+     Properties_Device = "";
+     //controllare se device supporta masterizzare su cd-r cd-rw, in caso contrario ripartire ciclo:  xorriso -outdev /dev/sr0 -list_profiles
+-    QString device_current = split_devices[cc].split("'", QString::SkipEmptyParts)[1];
++    QString device_current = split_devices[cc].split("'", Qt::SkipEmptyParts)[1];
+     scan_device_properties_process = new QProcess();
+     scan_device_properties_process->setReadChannel(QProcess::StandardOutput);
+     scan_device_properties_process->setProcessChannelMode(QProcess::MergedChannels);		
+@@ -117,7 +117,7 @@
+     connect(scan_device_properties_process, SIGNAL(readyReadStandardOutput()), SLOT(updateScanDevicesProperties() )); 
+     QDir bin("/usr/bin");
+     QDir::setCurrent( bin.absolutePath() );
+-    scan_device_properties_process->start("xorriso -outdev " + device_current + " -list_profiles" );
++    scan_device_properties_process->start("xorriso", QStringList() << "-outdev " + device_current << "-list_profiles" );
+     scan_device_properties_process->waitForFinished(); 
+     if (!Properties_Device.contains("cd-rw", Qt::CaseInsensitive) ) {
+       qDebug() << "Removed:" << Properties_Device;
+@@ -183,7 +183,7 @@
+ 
+   Properties_Device = "";
+   //controllo se ce un cd inserito ed è di tipo CD-RW :  xorriso -outdev /dev/sr0 -list_profiles
+-  QString device_current = id.split("'", QString::SkipEmptyParts)[1];
++  QString device_current = id.split("'", Qt::SkipEmptyParts)[1];
+   //qDebug() << device_current;
+   scan_device_properties_process = new QProcess();
+   scan_device_properties_process->setReadChannel(QProcess::StandardOutput);
+@@ -193,7 +193,7 @@
+   connect( scan_device_properties_process, SIGNAL(finished(int, QProcess::ExitStatus)), this, SLOT(scan_device_properties_process_Finished(int, QProcess::ExitStatus)));
+   QDir bin("/usr/bin");
+   QDir::setCurrent( bin.absolutePath() );
+-  scan_device_properties_process->start("xorriso -outdev " + device_current + " -list_profiles" );
++  scan_device_properties_process->start("xorriso", QStringList() << "-outdev " + device_current << "-list_profiles" );
+   //qDebug() << Properties_Device;
+ }
+ 
 --- a/acetoneiso/sources/erase_cd.h
 +++ b/acetoneiso/sources/erase_cd.h
-@@ -28,7 +28,7 @@ class erasecd : public QDialog, public U
+@@ -28,7 +28,7 @@
  {
  Q_OBJECT
  public:
@@ -241,8 +375,6 @@ Index: b/acetoneiso/sources/erase_cd.h
  	QStringList device_path;
  	QStringList id_device;
  	QByteArray erase_output;
-Index: b/acetoneiso/sources/erase_dvd.cpp
-===================================================================
 --- a/acetoneiso/sources/erase_dvd.cpp
 +++ b/acetoneiso/sources/erase_dvd.cpp
 @@ -13,7 +13,7 @@
@@ -254,7 +386,7 @@ Index: b/acetoneiso/sources/erase_dvd.cpp
  #include <QByteArray>
  #include <QProcess>
  #include <QDBusConnection>
-@@ -33,8 +33,8 @@ dice il tipo di media inserito: hal-get-
+@@ -33,8 +33,8 @@
  */
  
  //
@@ -265,11 +397,9 @@ Index: b/acetoneiso/sources/erase_dvd.cpp
  {
  
      setupUi(this);
-Index: b/acetoneiso/sources/erase_dvd.h
-===================================================================
 --- a/acetoneiso/sources/erase_dvd.h
 +++ b/acetoneiso/sources/erase_dvd.h
-@@ -27,7 +27,7 @@ class erasedvd : public QDialog, public
+@@ -27,7 +27,7 @@
  {
  Q_OBJECT
  public:
@@ -278,11 +408,9 @@ Index: b/acetoneiso/sources/erase_dvd.h
  	QStringList device_path;
  	QStringList id_device;
  	QByteArray erase_output;
-Index: b/acetoneiso/sources/formatcd.h
-===================================================================
 --- a/acetoneiso/sources/formatcd.h
 +++ b/acetoneiso/sources/formatcd.h
-@@ -87,7 +87,7 @@ msgBox.exec();
+@@ -87,7 +87,7 @@
  if (msgBox.clickedButton() == connectButton) {
     umountcheck();
     bool ok;
@@ -291,11 +419,9 @@ Index: b/acetoneiso/sources/formatcd.h
  	if (!ok) {
  	   }
  	else {
-Index: b/acetoneiso/sources/isocd.h
-===================================================================
 --- a/acetoneiso/sources/isocd.h
 +++ b/acetoneiso/sources/isocd.h
-@@ -20,7 +20,7 @@ QString text = QInputDialog::getText(thi
+@@ -20,7 +20,7 @@
                                            "/dev/cdrom", &ok);
  if (ok && !text.isEmpty()) {
     bool ok2;
@@ -304,8 +430,6 @@ Index: b/acetoneiso/sources/isocd.h
     if (!ok2) {
        return;
       }
-Index: b/acetoneiso/sources/manual.cpp
-===================================================================
 --- a/acetoneiso/sources/manual.cpp
 +++ b/acetoneiso/sources/manual.cpp
 @@ -15,8 +15,8 @@
@@ -319,11 +443,9 @@ Index: b/acetoneiso/sources/manual.cpp
  {
  	setupUi(this);
  
-Index: b/acetoneiso/sources/manual.h
-===================================================================
 --- a/acetoneiso/sources/manual.h
 +++ b/acetoneiso/sources/manual.h
-@@ -23,7 +23,7 @@ class manualDiag : public QDialog, publi
+@@ -23,7 +23,7 @@
  {
  Q_OBJECT
  public:
@@ -332,8 +454,6 @@ Index: b/acetoneiso/sources/manual.h
  
  };
  #endif
-Index: b/acetoneiso/sources/options.cpp
-===================================================================
 --- a/acetoneiso/sources/options.cpp
 +++ b/acetoneiso/sources/options.cpp
 @@ -15,8 +15,8 @@
@@ -347,11 +467,9 @@ Index: b/acetoneiso/sources/options.cpp
  {
  
      setupUi(this);
-Index: b/acetoneiso/sources/options.h
-===================================================================
 --- a/acetoneiso/sources/options.h
 +++ b/acetoneiso/sources/options.h
-@@ -22,7 +22,7 @@ class optionsDiag : public QDialog, publ
+@@ -22,7 +22,7 @@
  {
  Q_OBJECT
  public:
@@ -360,8 +478,6 @@ Index: b/acetoneiso/sources/options.h
  private slots:
     void optionss();
     void update_options();
-Index: b/acetoneiso/sources/progress.cpp
-===================================================================
 --- a/acetoneiso/sources/progress.cpp
 +++ b/acetoneiso/sources/progress.cpp
 @@ -15,8 +15,8 @@
@@ -375,11 +491,9 @@ Index: b/acetoneiso/sources/progress.cpp
  {
  	setupUi(this);
  }
-Index: b/acetoneiso/sources/progress.h
-===================================================================
 --- a/acetoneiso/sources/progress.h
 +++ b/acetoneiso/sources/progress.h
-@@ -23,7 +23,7 @@ class progressDiag : public QDialog, pub
+@@ -23,7 +23,7 @@
  {
  Q_OBJECT
  public:
@@ -388,11 +502,9 @@ Index: b/acetoneiso/sources/progress.h
  
  };
  #endif
-Index: b/acetoneiso/sources/split.h
-===================================================================
 --- a/acetoneiso/sources/split.h
 +++ b/acetoneiso/sources/split.h
-@@ -33,7 +33,7 @@ void acetoneiso::split()
+@@ -33,7 +33,7 @@
    }
  
    bool ok;
@@ -401,11 +513,18 @@ Index: b/acetoneiso/sources/split.h
    if (!ok) {
      return;
    }
-Index: b/acetoneiso/sources/vidgen.h
-===================================================================
+@@ -41,7 +41,7 @@
+   QString file;
+   file = QString::number(i).append("m");
+   file.prepend("-v");
+-  bin = split_folder;
++  bin.setPath(split_folder);
+   QDir::setCurrent( bin.path() );
+   disable_all_button_processes();
+   SPlit.start("7z",QStringList()  << "a" << "-y" << "-t7z" << "-m0=lzma" << "-mx=0" << "-mfb=8" << "-md=2m" << "-ms=on" << file << split_folder << fileName);
 --- a/acetoneiso/sources/vidgen.h
 +++ b/acetoneiso/sources/vidgen.h
-@@ -32,7 +32,7 @@ if ( !open.isNull() ) {
+@@ -32,7 +32,7 @@
  								       tr("Video (*.avi)"));
     if ( !fileName.isNull() ) {
        bool ok;
@@ -414,7 +533,7 @@ Index: b/acetoneiso/sources/vidgen.h
        if (!ok) {
           return;
          }
-@@ -145,7 +145,7 @@ int valore_uscita = RIp->exitCode();
+@@ -145,7 +145,7 @@
  if(valore_uscita == 0) {
     QMessageBox::information(this, "AcetoneISO",tr("Encoding Pass 1 has succesfully finished.\nPass 2 will be done now. Please choose the bitrate in the next dialog and then choose where to save the video."));
     bool ok;
@@ -423,11 +542,9 @@ Index: b/acetoneiso/sources/vidgen.h
     if (!ok) {
        return;
       }
-Index: b/acetoneiso/sources/acetoneiso.h
-===================================================================
 --- a/acetoneiso/sources/acetoneiso.h
 +++ b/acetoneiso/sources/acetoneiso.h
-@@ -141,10 +141,10 @@ private slots:
+@@ -141,10 +141,10 @@
      void mergeMSG(int, QProcess::ExitStatus);
      void Monta( QString &image, QString &destination );
      void openBrowser( QString &destination, QString onlyfile, float divide, QString &temporary, QString image_with_path );
@@ -441,11 +558,9 @@ Index: b/acetoneiso/sources/acetoneiso.h
      void printOutvidgen(int, QProcess::ExitStatus);
      void printOutflv(int, QProcess::ExitStatus);
      void printOututube(int, QProcess::ExitStatus);
-Index: b/acetoneiso/sources/global_functions.h
-===================================================================
 --- a/acetoneiso/sources/global_functions.h
 +++ b/acetoneiso/sources/global_functions.h
-@@ -216,9 +216,9 @@ void acetoneiso::remove_virtual_drives()
+@@ -216,9 +216,9 @@
  //carico tray icon
  void acetoneiso::load_trayicon() {
      AboutAction = new QAction(tr("About AcetoneISO"), this);
@@ -457,11 +572,9 @@ Index: b/acetoneiso/sources/global_functions.h
      
      MountAction = new QAction(tr("Mount Image"), this);
      connect(MountAction, SIGNAL(triggered()), this, SLOT(mount()));
-Index: b/README
-===================================================================
 --- a/README
 +++ b/README
-@@ -17,13 +17,13 @@ This software is brought to you from | r
+@@ -17,13 +17,13 @@
  SYSTEM REQUIREMENTS:
  - fuseiso
  - fuse-utils
@@ -477,7 +590,7 @@ Index: b/README
  - ffmpeg
  - mencoder
  - cdparanoia
-@@ -34,12 +34,12 @@ Note for 64bit users: the package "ia32-
+@@ -34,12 +34,12 @@
  #############################   INSTALL  #############################################
  
  
@@ -491,4 +604,70 @@ Index: b/README
 +   qmake-qt5 (if it gives errors simply type "qmake" instead)
     make
     make install (must be run as root user)
+ 
+--- a/acetoneiso/sources/torrent.h
++++ b/acetoneiso/sources/torrent.h
+@@ -130,7 +130,7 @@
+   connect(aria2cTorrentName, SIGNAL(finished(int, QProcess::ExitStatus)), this, SLOT(ariaGotName(int, QProcess::ExitStatus)));
+   //connection to update the display
+   connect(aria2cTorrentName, SIGNAL(readyReadStandardOutput()), SLOT(AriaName() ));
+-  aria2cTorrentName->start("aria2c --show-files \"" + torrent + "\"" );  
++  aria2cTorrentName->start("aria2c", QStringList() << "--show-files" << torrent);
+    
+ }
+ //realtime reads process that gets torrent name
+@@ -214,7 +214,7 @@
+   aria2c->setProcessChannelMode(QProcess::MergedChannels);	
+   //connection to update the display
+   connect(aria2c, SIGNAL(readyReadStandardOutput()), SLOT(AriaDisplay() ));
+-  aria2c->start("aria2c --allow-overwrite=true --log-level=info --check-certificate=false --summary-interval=0 -d /home/bulletxt \"" + file + "\"");  
++  aria2c->start("aria2c", QStringList() << "--allow-overwrite=true" << "--log-level=info" << "--check-certificate=false" << "--summary-interval=0" << "-d" << "/home/bulletxt" << file);
+   
+   //store process object in array
+   process_list.append(aria2c);
+@@ -366,7 +366,7 @@
+   //ETA
+   QString containsETA = aria2_output;
+   if (containsETA.contains("ETA",Qt::CaseInsensitive ) ) {
+-    QStringList splitEta = containsETA.split("ETA",QString::SkipEmptyParts) ;
++    QStringList splitEta = containsETA.split("ETA",Qt::SkipEmptyParts) ;
+     containsETA = (splitEta[splitEta.count() - 1]).split(":")[1].split("]")[0]    ;
+     item_list[conta]->setText(4, containsETA );
+   }
+@@ -398,13 +398,3 @@
+   } 
+   
+ }
+- 
+-
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+\ No newline at end of file
+--- a/acetoneiso/sources/database.h
++++ b/acetoneiso/sources/database.h
+@@ -244,7 +244,7 @@
+ 
+ 
+ QStringList database_list = list.split("\n");
+-database_list = database_list[3].split("=",QString::SkipEmptyParts);
++database_list = database_list[3].split("=",Qt::SkipEmptyParts);
+ //qDebug() << database_list[1];
+ 
+ //label_database->setText(database_list[1]); may cause segfault if conf file doesn't have at least "DB =" string
+--- a/acetoneiso/sources/history.h
++++ b/acetoneiso/sources/history.h
+@@ -72,7 +72,7 @@
+ 
+ 	
+ 	QString history_line = history_out.readAll();  
+-	QStringList list = history_line.split("\n",QString::SkipEmptyParts);
++	QStringList list = history_line.split("\n",Qt::SkipEmptyParts);
+ 	int size = list.size();
+ 	int read_i = 0;
  

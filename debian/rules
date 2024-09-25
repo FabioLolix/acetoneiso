@@ -1,19 +1,13 @@
 #!/usr/bin/make -f
 	
+# Uncomment this to turn on verbose mode.
+export DH_VERBOSE=1
+
 export DEB_BUILD_MAINT_OPTIONS = hardening=+all
-export QT_SELECT = 5
 
-include /usr/share/cdbs/1/rules/debhelper.mk
-include /usr/share/cdbs/1/class/qmake.mk
+%:
+	dh $@ --sourcedirectory=acetoneiso
 
-export QMAKE
-
-DEB_BUILDDIR = acetoneiso
-DEB_INSTALL_CHANGELOGS_ALL = CHANGELOG
-DEB_INSTALL_MANPAGES_acetoneiso = acetoneiso/manual/acetoneiso.1
-
-update-config::
-	lrelease ${DEB_BUILDDIR}/acetoneiso.pro
-
-install/acetoneiso::
-	rm -f ${DEB_BUILDDIR}/locale/*.qm
+override_dh_auto_configure:
+	lrelease acetoneiso/acetoneiso.pro
+	dh_auto_configure

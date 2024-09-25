@@ -1,6 +1,8 @@
-Include a manpage for the command line usage of the program.
-
+Description: Include a manpage for the command line usage of the program.
 Author: Nick Andrik <nick.andrik@gmail.com>
+Forwarded: not-needed
+Last-Update: 2024-09-20
+
 Index: b/acetoneiso/manual/acetoneiso.1
 ===================================================================
 --- /dev/null

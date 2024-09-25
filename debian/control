@@ -1,20 +1,39 @@
 Source: acetoneiso
 Section: otherosfs
 Priority: optional
-Maintainer: Debian QA Group <packages@qa.debian.org>
-Build-Depends: cdbs, debhelper (>= 9),
-  qttools5-dev-tools, libqt5webkit5-dev, libphonon4qt5-dev
-Standards-Version: 4.1.1
+Maintainer: Sven Geuer <sge@debian.org>
+Build-Depends: debhelper-compat (= 13),
+               libphonon4qt5-dev,
+               libqt5webkit5-dev,
+               qttools5-dev-tools,
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: https://sourceforge.net/projects/acetoneiso/
+Vcs-Git: https://salsa.debian.org/debian/acetoneiso.git
+Vcs-Browser: https://salsa.debian.org/debian/acetoneiso
 
 Package: acetoneiso
 Architecture: linux-any
-Depends: ${shlibs:Depends}, ${misc:Depends}
-Recommends: fuseiso,
-  genisoimage, wodim, growisofs, cdrdao, cue2toc,
-  gnupg2, gpg-agent
-Suggests: mencoder, ffmpeg,
-  nautilus | konqueror | thunar | dolphin,
-  p7zip-full, unrar, yt-dlp, aria, ciso
+Depends: ${misc:Depends},
+         ${shlibs:Depends},
+Recommends: cdrdao,
+            cue2toc,
+            fuseiso,
+            genisoimage,
+            gnupg,
+            gpg-agent,
+            growisofs,
+            wodim,
+            xorriso,
+Suggests: 7zip,
+          7zip-rar,
+          aria2,
+          ciso,
+          ffmpeg,
+          mencoder,
+          nautilus | konqueror | thunar | dolphin,
+          unrar,
+          yt-dlp,
 Description: feature-rich application to mount and manage CD and DVD images
  AcetoneISO makes it possible to easily use various kinds of CD and
  DVD images on your computer as if they were burned to real CDs. You can use

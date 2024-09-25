@@ -1,19 +1,20 @@
-Format: http://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: AcetoneISO
-Upstream-Contact: Fabrizio Di Marco and Marco Di Antonio <acetoneiso@gmail.com>
-# Source: http://www.acetoneteam.org/viewpage.php?page_id=7
+Upstream-Contact: Fabrizio Di Marco + Marco Di Antonio <acetoneiso@gmail.com>
 
 Files: *
-Copyright: 2006-2011, Fabrizio Di Marco and Marco Di Antonio <acetoneiso@gmail.com>
+Copyright: 2006-2013 Fabrizio Di Marco + Marco Di Antonio <acetoneiso@gmail.com>
 License: GPL-3+
 
-Files: */manual/manual.html
-Copyright: 2006-2011, Fabrizio Di Marco and Marco Di Antonio <acetoneiso@gmail.com>
+Files: acetoneiso/manual/*.html
+Copyright: 2006-2013 Fabrizio Di Marco + Marco Di Antonio <acetoneiso@gmail.com>
 License: GFDL-NIV-1.3+
 
 Files: debian/*
-Copyright:	2008-2009, Joao Pinto <joao.pinto@getdeb.net>
-			2010-2013, Nick Andrik <nick.andrik@gmail.com>
+Copyright: 2008-2009 Joao Pinto <joao.pinto@getdeb.net>
+           2010-2017 Nick Andrik <nick.andrik@gmail.com>
+           2023      Bastian Germann <bage@debian.org
+           2024      Sven Geuer <sge@debian.org>
 License: GPL-3+
 
 License: GFDL-NIV-1.3+

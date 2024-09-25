@@ -1,6 +1,8 @@
-Update translatable parts for UI forms
-
+Description: Update translatable parts for UI forms
 Author: Nick Andrik <nick.andrik@gmail.com>
+Forwarded: not-needed
+Last-Update: 2024-09-20
+
 Index: b/acetoneiso/ui/about.ui
 ===================================================================
 --- a/acetoneiso/ui/about.ui

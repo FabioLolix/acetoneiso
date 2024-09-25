@@ -1,6 +1,8 @@
-Correct some spelling errors in the upstream files
-
+Description: Correct some spelling errors in the upstream files
 Author: Nick Andrik <nick.andrik@gmail.com>
+Forwarded: not-needed
+Last-Update: 2024-09-20
+
 Index: b/CHANGELOG
 ===================================================================
 --- a/CHANGELOG
