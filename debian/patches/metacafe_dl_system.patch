@@ -1,7 +1,8 @@
 Description: Neutralize the MetaCafe download
 Author: Bastian Germann <bage@debian.org>
 Bug-Debian: https://bugs.debian.org/1028567
----
+Forwarded: not-needed
+Last-Update: 2024-09-20
 --- acetoneiso-2.4.orig/acetoneiso/sources/utube.h
 +++ acetoneiso-2.4/acetoneiso/sources/utube.h
 @@ -132,16 +132,13 @@ QDir Homeutube = QDir::home();

@@ -1,6 +1,8 @@
-Use system-wide install of youtube-dl instead of local one
-
+Description: Use system-wide install of youtube-dl instead of local one
 Author: Nick Andrik <nick.andrik@gmail.com>
+Forwarded: not-needed
+Last-Update: 2024-09-20
+
 Index: b/acetoneiso/sources/acetoneiso.h
 ===================================================================
 --- a/acetoneiso/sources/acetoneiso.h

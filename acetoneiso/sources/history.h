@@ -72,7 +72,7 @@ void acetoneiso::remove_non_images_history(int boot) {
 
 	
 	QString history_line = history_out.readAll();  
-	QStringList list = history_line.split("\n",QString::SkipEmptyParts);
+	QStringList list = history_line.split("\n",Qt::SkipEmptyParts);
 	int size = list.size();
 	int read_i = 0;
 

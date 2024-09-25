@@ -1,11 +1,2 @@
-# No official tarball is available online any more
-debian-watch-may-check-gpg-signature
-
-# No way to replace lp: with https://
-vcs-field-uses-insecure-uri
-
-# Upstream site is expired
-no-homepage-field
-
-# No testsuite available
-testsuite-autopkgtest-missing
+# No source available
+source-is-missing

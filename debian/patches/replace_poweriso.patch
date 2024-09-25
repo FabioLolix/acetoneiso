@@ -1,6 +1,8 @@
-Remove automatic download and installation of PowerISO
-
+Description: Remove automatic download and installation of PowerISO
 Author: Nick Andrik <nick.andrik@gmail.com>
+Forwarded: not-needed
+Last-Update: 2024-09-20
+
 Index: b/acetoneiso/sources/converter.h
 ===================================================================
 --- a/acetoneiso/sources/converter.h

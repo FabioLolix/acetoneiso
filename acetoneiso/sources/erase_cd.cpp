@@ -56,7 +56,7 @@ void erasecd::scan_devices_burn() {
   QDir bin("/usr/bin");
   QDir::setCurrent( bin.absolutePath() );
   Devices_Burn = "";
-  scan_devices_process->start("xorriso -devices" );
+  scan_devices_process->start( "xorriso", QStringList() << "-devices" );
   scan_devices_process->waitForFinished();
   QString stream_Devices_Burn = Devices_Burn;
   Devices_Burn.clear();
@@ -100,7 +100,7 @@ void erasecd::device_scan() {
 
   //Devices_Burn = "~ 0  -dev '/dev/sr0' rwrw-- :  'TSSTcorp' 'CDDVDW SE-S084F' ~ 1  -dev '/dev/sr1' rwrw-- :  'ASUS' 'CDDVDW' ";
   
-  QStringList split_devices = Devices_Burn.split("~",QString::SkipEmptyParts);
+  QStringList split_devices = Devices_Burn.split("~",Qt::SkipEmptyParts);
   int count = split_devices.count();
   //qDebug() << count;
   int cc = 0;
@@ -109,7 +109,7 @@ void erasecd::device_scan() {
   while (cc < count) {
     Properties_Device = "";
     //controllare se device supporta masterizzare su cd-r cd-rw, in caso contrario ripartire ciclo:  xorriso -outdev /dev/sr0 -list_profiles
-    QString device_current = split_devices[cc].split("'", QString::SkipEmptyParts)[1];
+    QString device_current = split_devices[cc].split("'", Qt::SkipEmptyParts)[1];
     scan_device_properties_process = new QProcess();
     scan_device_properties_process->setReadChannel(QProcess::StandardOutput);
     scan_device_properties_process->setProcessChannelMode(QProcess::MergedChannels);		
@@ -117,7 +117,7 @@ void erasecd::device_scan() {
     connect(scan_device_properties_process, SIGNAL(readyReadStandardOutput()), SLOT(updateScanDevicesProperties() )); 
     QDir bin("/usr/bin");
     QDir::setCurrent( bin.absolutePath() );
-    scan_device_properties_process->start("xorriso -outdev " + device_current + " -list_profiles" );
+    scan_device_properties_process->start("xorriso", QStringList() << "-outdev " + device_current << "-list_profiles" );
     scan_device_properties_process->waitForFinished(); 
     if (!Properties_Device.contains("cd-rw", Qt::CaseInsensitive) ) {
       qDebug() << "Removed:" << Properties_Device;
@@ -183,7 +183,7 @@ void erasecd::media_available() {
 
   Properties_Device = "";
   //controllo se ce un cd inserito ed è di tipo CD-RW :  xorriso -outdev /dev/sr0 -list_profiles
-  QString device_current = id.split("'", QString::SkipEmptyParts)[1];
+  QString device_current = id.split("'", Qt::SkipEmptyParts)[1];
   //qDebug() << device_current;
   scan_device_properties_process = new QProcess();
   scan_device_properties_process->setReadChannel(QProcess::StandardOutput);
@@ -193,7 +193,7 @@ void erasecd::media_available() {
   connect( scan_device_properties_process, SIGNAL(finished(int, QProcess::ExitStatus)), this, SLOT(scan_device_properties_process_Finished(int, QProcess::ExitStatus)));
   QDir bin("/usr/bin");
   QDir::setCurrent( bin.absolutePath() );
-  scan_device_properties_process->start("xorriso -outdev " + device_current + " -list_profiles" );
+  scan_device_properties_process->start("xorriso", QStringList() << "-outdev " + device_current << "-list_profiles" );
   //qDebug() << Properties_Device;
 }
 

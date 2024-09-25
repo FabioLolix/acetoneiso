@@ -80,6 +80,8 @@ TRANSLATIONS = locale/acetoneiso_ca.ts \
 		locale/acetoneiso_en_GB.ts \
 		locale/acetoneiso_es.ts \
 		locale/acetoneiso_eu.ts \
+		locale/acetoneiso_fi.ts \
+		locale/acetoneiso_fit.ts \
 		locale/acetoneiso_fr.ts \
 		locale/acetoneiso_he.ts \
 		locale/acetoneiso_hu.ts \

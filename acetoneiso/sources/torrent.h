@@ -130,7 +130,7 @@ void acetoneiso::handleTorrentName(QString torrent) {
   connect(aria2cTorrentName, SIGNAL(finished(int, QProcess::ExitStatus)), this, SLOT(ariaGotName(int, QProcess::ExitStatus)));
   //connection to update the display
   connect(aria2cTorrentName, SIGNAL(readyReadStandardOutput()), SLOT(AriaName() ));
-  aria2cTorrentName->start("aria2c --show-files \"" + torrent + "\"" );  
+  aria2cTorrentName->start("aria2c", QStringList() << "--show-files" << torrent);
    
 }
 //realtime reads process that gets torrent name
@@ -214,7 +214,7 @@ void acetoneiso::runTorrent(QString torrent, QString file) {
   aria2c->setProcessChannelMode(QProcess::MergedChannels);	
   //connection to update the display
   connect(aria2c, SIGNAL(readyReadStandardOutput()), SLOT(AriaDisplay() ));
-  aria2c->start("aria2c --allow-overwrite=true --log-level=info --check-certificate=false --summary-interval=0 -d /home/bulletxt \"" + file + "\"");  
+  aria2c->start("aria2c", QStringList() << "--allow-overwrite=true" << "--log-level=info" << "--check-certificate=false" << "--summary-interval=0" << "-d" << "/home/bulletxt" << file);
   
   //store process object in array
   process_list.append(aria2c);
@@ -366,7 +366,7 @@ void acetoneiso::AriaDisplay() {
   //ETA
   QString containsETA = aria2_output;
   if (containsETA.contains("ETA",Qt::CaseInsensitive ) ) {
-    QStringList splitEta = containsETA.split("ETA",QString::SkipEmptyParts) ;
+    QStringList splitEta = containsETA.split("ETA",Qt::SkipEmptyParts) ;
     containsETA = (splitEta[splitEta.count() - 1]).split(":")[1].split("]")[0]    ;
     item_list[conta]->setText(4, containsETA );
   }
@@ -398,13 +398,3 @@ void acetoneiso:: closeAllTorrents() {
   } 
   
 }
- 
-
- 
- 
- 
- 
- 
- 
- 
- 
