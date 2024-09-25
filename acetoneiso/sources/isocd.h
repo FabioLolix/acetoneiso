@@ -15,7 +15,7 @@
  void acetoneiso::isocd()
 {
 bool ok;
-QString text = QInputDialog::getText(this, tr("AcetoneISO::Inser cd/dvd device"),
+QString text = QInputDialog::getText(this, tr("AcetoneISO::Insert cd/dvd device"),
                                           tr("Please specify your CD/DVD device. If you aren't sure just leave default.\nTypical devices are:\n/dev/cdrom or /dev/cdrom0 or /dev/cdrom1 or /dev/dvd and follow this symbolism."), QLineEdit::Normal,
                                           "/dev/cdrom", &ok);
 if (ok && !text.isEmpty()) {
