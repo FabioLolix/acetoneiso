@@ -244,7 +244,7 @@ QString list = QString::fromUtf8(listb);
 
 
 QStringList database_list = list.split("\n");
-database_list = database_list[3].split("=",QString::SkipEmptyParts);
+database_list = database_list[3].split("=",Qt::SkipEmptyParts);
 //qDebug() << database_list[1];
 
 //label_database->setText(database_list[1]); may cause segfault if conf file doesn't have at least "DB =" string

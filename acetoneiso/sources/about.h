@@ -22,7 +22,7 @@ class aboutDiag : public QDialog, public Ui::about
 {
 Q_OBJECT
 public:
-	aboutDiag( QWidget * parent = 0, Qt::WFlags f = 0 );
+	aboutDiag( QWidget * parent = 0 );
 };
 #endif
 
