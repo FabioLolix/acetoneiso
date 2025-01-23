@@ -17,7 +17,6 @@
 #include <QtWidgets>
 #include <QTabWidget>
 #include <QThread>
-#include <QWebView>
 #include "acetoneiso.h"
 #include "connections.h"
 #include <fcntl.h>

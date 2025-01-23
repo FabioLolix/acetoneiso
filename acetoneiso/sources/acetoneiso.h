@@ -21,8 +21,6 @@
 #include <QListWidget>
 #include <QTabWidget>
 #include <QDebug>
-#include <QtWebKit>
-#include <QWebView>
 #include <QProcess>
 #include <QThread>
 #include"progress.h"
