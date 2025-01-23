@@ -1,8 +1,8 @@
 CONFIG += qt
 TEMPLATE = app
-TARGET = 
+TARGET = acetoneiso
 DEPENDPATH += .
-INCLUDEPATH += .
+INCLUDEPATH += . /usr/include/phonon4qt5/KDE
 
 # Input
 HEADERS += sources/acetoneiso.h \
@@ -57,10 +57,10 @@ SOURCES += sources/acetoneiso.cpp sources/main.cpp sources/options.cpp sources/a
 
 RESOURCES = acetoneiso.qrc
 
-#QT += phonon
+#LIBS += -lphonon4qt5
 QT += dbus
 #QT += svg
-QT += webkit
+QT += widgets
 
 #install#
     target.path = /usr/bin

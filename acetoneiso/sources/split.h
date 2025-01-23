@@ -33,7 +33,7 @@ void acetoneiso::split()
   }
 
   bool ok;
-  int i = QInputDialog::getInteger(this, tr("AcetoneISO::Split number"),tr("Please insert the volume number in MegaByte:"), 99, 1, 100000, 1, &ok);
+  int i = QInputDialog::getInt(this, tr("AcetoneISO::Split number"),tr("Please insert the volume number in MegaByte:"), 99, 1, 100000, 1, &ok);
   if (!ok) {
     return;
   }
@@ -41,7 +41,7 @@ void acetoneiso::split()
   QString file;
   file = QString::number(i).append("m");
   file.prepend("-v");
-  bin = split_folder;
+  bin.setPath(split_folder);
   QDir::setCurrent( bin.path() );
   disable_all_button_processes();
   SPlit.start("7z",QStringList()  << "a" << "-y" << "-t7z" << "-m0=lzma" << "-mx=0" << "-mfb=8" << "-md=2m" << "-ms=on" << file << split_folder << fileName);

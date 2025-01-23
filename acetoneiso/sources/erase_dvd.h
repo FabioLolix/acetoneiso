@@ -27,7 +27,7 @@ class erasedvd : public QDialog, public Ui::erasedvd
 {
 Q_OBJECT
 public:
-	erasedvd( QWidget * parent = 0, Qt::WFlags f = 0 );
+	erasedvd( QWidget * parent = 0 );
 	QStringList device_path;
 	QStringList id_device;
 	QByteArray erase_output;

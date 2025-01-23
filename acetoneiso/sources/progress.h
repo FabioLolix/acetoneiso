@@ -23,7 +23,7 @@ class progressDiag : public QDialog, public Ui::progress
 {
 Q_OBJECT
 public:
-	progressDiag( QWidget * parent = 0, Qt::WFlags f = 0 );
+	progressDiag( QWidget * parent = 0 );
 
 };
 #endif

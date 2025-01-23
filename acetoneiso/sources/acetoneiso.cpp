@@ -14,7 +14,7 @@
 //    You should have received a copy of the GNU General Public License
 //    along with AcetoneISO.  If not, see <http://www.gnu.org/licenses/>.
 
-#include <QtGui>
+#include <QtWidgets>
 #include <QTabWidget>
 #include <QThread>
 #include <QWebView>
@@ -117,10 +117,10 @@ splash->finish(this);
   //set torrent widge coloum spaces
   QHeaderView *header = torrentWidget->header();
   QFontMetrics fm = fontMetrics();
-  header->resizeSection(0, fm.width("typical-name-for-a-torrent.torrent_helloWorld_"));
-  header->resizeSection(1, fm.width("Progress_100"));
-  header->resizeSection(2, fm.width("999.9MiB/999.9Mib_999.9"));//size
-  header->resizeSection(3, fm.width("999.9KiBs_999.9"));//speed
+  header->resizeSection(0, fm.horizontalAdvance("typical-name-for-a-torrent.torrent_helloWorld_"));
+  header->resizeSection(1, fm.horizontalAdvance("Progress_100"));
+  header->resizeSection(2, fm.horizontalAdvance("999.9MiB/999.9Mib_999.9"));//size
+  header->resizeSection(3, fm.horizontalAdvance("999.9KiBs_999.9"));//speed
   //load torrents
   readTorrentList() ;
 
@@ -243,7 +243,7 @@ void acetoneiso::closeProg()
 prog.close();
 }
 
-void acetoneiso::on_options_nda_activated()
+void acetoneiso::on_options_nda_triggered()
 {
 QMainWindow::showNormal();
 optionsDiag *opt=new optionsDiag;
@@ -260,7 +260,7 @@ void acetoneiso::call_database_options() {
       QTextStream out_adv(&advanced);
       out_adv << ( "must call option directly in database settings\n" );
       advanced.close();
-on_options_nda_activated();  
+on_options_nda_triggered();
 }
 
 
@@ -295,20 +295,20 @@ if( !file.exists() ) {
    file.close();
  advanced.remove();
 QMessageBox::warning(this, "AcetoneISO::First Launch",tr("This is the first time you launch AcetoneISO software.\nIn the next dialog you can set your default file manager, set database and some other things.\nHappy AcetoneISO usage from the team:)"));
-on_options_nda_activated();
+on_options_nda_triggered();
    }
 
 }
 
 
-void acetoneiso::on_actionAbout_activated()
+void acetoneiso::on_actionAbout_triggered()
 {
 QMainWindow::showNormal();
 aboutDiag *abt=new aboutDiag;
 abt->exec();
 }
 
-void acetoneiso::on_actionManual_activated()
+void acetoneiso::on_actionManual_triggered()
 {
 manualDiag *man=new manualDiag;
 man->exec();

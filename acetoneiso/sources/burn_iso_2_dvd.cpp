@@ -13,7 +13,7 @@
 //
 //    You should have received a copy of the GNU General Public License
 //    along with AcetoneISO.  If not, see <http://www.gnu.org/licenses/>.
-#include <QtGui>
+#include <QtWidgets>
 #include <QByteArray>
 #include <QProcess>
 #include <QDBusConnection>
@@ -29,8 +29,8 @@
 
 
 //
-burniso2dvd::burniso2dvd( QWidget * parent, Qt::WFlags f) 
-	: QDialog(parent, f)
+burniso2dvd::burniso2dvd( QWidget * parent )
+	: QDialog(parent)
 {
 
     setupUi(this);
@@ -488,10 +488,10 @@ void burniso2dvd::start_erase() {
   QString current_speed = combo_speed->currentText();
   current_speed = ( current_speed.split("x"))[0];
   dev = dev.append("=\"" + imageToBurn + "\"");
-  QString grow = "growisofs -dvd-compat -speed=" + current_speed + "  -Z " + dev;
+  //QString grow = "growisofs -dvd-compat -speed=" + current_speed + "  -Z " + dev;
 
   //qDebug() << grow;
-  erase->start(grow );
+  erase->start("growisofs", QStringList() << "-dvd-compat" << "-speed=" + current_speed << "-Z" << dev);
 
   
   
