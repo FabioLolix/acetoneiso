@@ -151,7 +151,7 @@
         <string>Click here to browse and choose what image to burn to your optical medium</string>
        </property>
        <property name="text">
-        <string/>
+        <string notr="true"/>
        </property>
        <property name="icon">
         <iconset resource="../acetoneiso.qrc">
@@ -170,7 +170,7 @@
    <item row="4" column="0">
     <widget class="QLabel" name="label_info">
      <property name="text">
-      <string/>
+      <string notr="true"/>
      </property>
     </widget>
    </item>
@@ -180,7 +180,7 @@
       <bool>true</bool>
      </property>
      <property name="text">
-      <string/>
+      <string notr="true"/>
      </property>
     </widget>
    </item>
