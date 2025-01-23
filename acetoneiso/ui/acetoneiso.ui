@@ -270,7 +270,7 @@ selection-color: rgb(82, 1, 93);</string>
           <item>
            <widget class="QPushButton" name="removeHistoryButton">
             <property name="toolTip">
-             <string>Removes all non-existant images from History</string>
+             <string>Removes all non-existent images from History</string>
             </property>
             <property name="text">
              <string>Remove</string>
@@ -955,7 +955,7 @@ selection-background-color: rgb(85, 0, 255);</string>
        <normaloff>:/images/xvid.png</normaloff>:/images/xvid.png</iconset>
      </property>
      <addaction name="actionSplit"/>
-     <addaction name="actionMerge_Splitted_Image"/>
+     <addaction name="actionMerge_Split_Image"/>
     </widget>
     <widget class="QMenu" name="menuCompress_Image_2">
      <property name="title">
@@ -1447,7 +1447,7 @@ selection-background-color: rgb(147, 255, 151);</string>
      <normaloff>:/images/amerge.png</normaloff>:/images/amerge.png</iconset>
    </property>
    <property name="text">
-    <string>Merge Splitted Image</string>
+    <string>Merge Split Image</string>
    </property>
   </action>
   <action name="pushButton_Encrypt_2">
@@ -1856,13 +1856,13 @@ selection-background-color: rgb(147, 255, 151);</string>
     <string>Split</string>
    </property>
   </action>
-  <action name="actionMerge_Splitted_Image">
+  <action name="actionMerge_Split_Image">
    <property name="icon">
     <iconset resource="../acetoneiso.qrc">
      <normaloff>:/images/amerge.png</normaloff>:/images/amerge.png</iconset>
    </property>
    <property name="text">
-    <string>&amp;Merge Splitted Image</string>
+    <string>&amp;Merge Split Image</string>
    </property>
   </action>
   <action name="actionSplit">

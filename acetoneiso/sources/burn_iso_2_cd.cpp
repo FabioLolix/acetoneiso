@@ -306,7 +306,7 @@ if (!disc_blank) {
   }
   
 
-  label_info->setText(disc_real_type + " " +  tr("succesfully found in device."));
+  label_info->setText(disc_real_type + " " +  tr("successfully found in device."));
   push_select_image->setEnabled(true);
   label_4->setEnabled(true);
   iso_to_burn_label->setEnabled(true);
@@ -564,7 +564,7 @@ void burniso2cd::printOutErase(int, QProcess::ExitStatus) {
   is_erasing = false;
   int valore_uscita = erase->exitCode();
 if(valore_uscita == 0) {
-  QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
+  QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
   QWidget::close ();
 }
 else {
