@@ -5,10 +5,13 @@ Description: Port code to Qt 5
  http://sophie.zarb.org/rpms/ccf75da2539311195750bf02728b3e2c/files/8
  [ Sven Geuer ]
  Fix several deprecation warnings to comply with Qt 5.15 LTS.
+ [ Bastian Germann ]
+ Drop WebKit references
 Author: Nick Andrik <nick.andrik@gmail.com>
 Author: Sven Geuer <sge@debian.org>
+Author: Bastian Germann <bage@debian.org>
 Forwarded: not-needed
-Last-Update: 2024-09-23
+Last-Update: 2025-01-23
 
 --- a/acetoneiso/acetoneiso.pro
 +++ b/acetoneiso/acetoneiso.pro
@@ -32,7 +35,7 @@ Last-Update: 2024-09-23
  QT += dbus
  #QT += svg
 -QT += webkit
-+QT += webkitwidgets
++QT += widgets
  
  #install#
      target.path = /usr/bin
@@ -579,7 +582,7 @@ Last-Update: 2024-09-23
  - fuseiso
  - fuse-utils
 -- libqt4-gui 4.5 and libqtwebkit 4.5 or later
-+- libqt5gui5 and ibqt5webkit5
++- libqt5gui5
  - genisoimage (may be part of cdrkit package)
  - cdrdao
  - p7zip-full

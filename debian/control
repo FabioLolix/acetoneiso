@@ -4,7 +4,7 @@ Priority: optional
 Maintainer: Sven Geuer <sge@debian.org>
 Build-Depends: debhelper-compat (= 13),
                libphonon4qt5-dev,
-               libqt5webkit5-dev,
+               qtdeclarative5-dev,
                qttools5-dev-tools,
 Standards-Version: 4.7.0
 Rules-Requires-Root: no

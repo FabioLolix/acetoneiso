@@ -17,7 +17,7 @@ This software is brought to you from | read AUTHORS file |
 SYSTEM REQUIREMENTS:
 - fuseiso
 - fuse-utils
-- libqt5gui5 and ibqt5webkit5
+- libqt5gui5
 - genisoimage (may be part of cdrkit package)
 - cdrdao
 - p7zip-full

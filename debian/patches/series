@@ -8,3 +8,4 @@ update_forms.patch
 correct-spelling-errors.patch
 translate.patch
 metacafe_dl_system.patch
+drop-webkit-references.patch

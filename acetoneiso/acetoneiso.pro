@@ -60,7 +60,7 @@ RESOURCES = acetoneiso.qrc
 #LIBS += -lphonon4qt5
 QT += dbus
 #QT += svg
-QT += webkitwidgets
+QT += widgets
 
 #install#
     target.path = /usr/bin

@@ -1,3 +1,17 @@
+acetoneiso (2.4-6) unstable; urgency=medium
+
+  [ Bastian Germann ]
+  Remove libqt5webkit5-dev build dependency (Closes: #1093872).
+  * d/control: Drop libqt5webkit5-dev from Build-Depends.
+  * d/p/*: Add one patch and alter another to drop WebKit references.
+
+  [ Sven Geuer ]
+  * d/p/qt5_port.patch: Update header.
+  * d/p/drop-webkit-references.patch: Rework header to comply with DEP-3.
+  * d/copyright: Update copyright years.
+
+ -- Sven Geuer <sge@debian.org>  Thu, 23 Jan 2025 22:29:15 +0100
+
 acetoneiso (2.4-5) unstable; urgency=medium
 
   * d/control:
