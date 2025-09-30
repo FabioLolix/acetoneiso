@@ -1,7 +1,5 @@
-version=4
-opts=\
-	mode=svn,\
-    uversionmangle=s/0.0~/2.4+/;s/\+svn1121// \
-svn://svn.code.sf.net/p/acetoneiso/code/ \
-HEAD
-#https://qa.debian.org/watch/sf.php/acetoneiso acetoneiso_(.+)\.tar\.gz
+Version:5
+Mode: svn
+Uversion-Mangle: s/0.0~/2.4+/;s/\+svn1121//
+Source: svn://svn.code.sf.net/p/acetoneiso/code/
+Matching-Pattern: HEAD
