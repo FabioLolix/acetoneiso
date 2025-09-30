@@ -115,7 +115,7 @@ void acetoneiso::printOutburniso(int, QProcess::ExitStatus)
 	{
 	int valore_uscita = BIso.exitCode();
 	if(valore_uscita == 0)
-	QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
+	QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
 	else
 	QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) + tr("\nPlease see the log file in   ") + QDir::home().path() + ("/.acetoneiso/acetoneiso.log") );
 	}
