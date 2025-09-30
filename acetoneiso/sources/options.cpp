@@ -15,8 +15,8 @@
 #include "options.h"
 #include"a_options.h"
 //
-optionsDiag::optionsDiag( QWidget * parent, Qt::WFlags f) 
-	: QDialog(parent, f)
+optionsDiag::optionsDiag( QWidget * parent )
+	: QDialog(parent)
 {
 
     setupUi(this);

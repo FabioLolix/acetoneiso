@@ -15,8 +15,8 @@
 #include "manual.h"
 
 //
-manualDiag::manualDiag( QWidget * parent, Qt::WFlags f) 
-	: QDialog(parent, f)
+manualDiag::manualDiag( QWidget * parent )
+	: QDialog(parent)
 {
 	setupUi(this);
 

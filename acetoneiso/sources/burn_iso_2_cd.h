@@ -29,7 +29,7 @@ class burniso2cd : public QDialog, public Ui::burniso2cd
 {
 Q_OBJECT
 public:
-	burniso2cd( QWidget * parent = 0, Qt::WFlags f = 0 );
+	burniso2cd( QWidget * parent = 0 );
 	QStringList device_path;
 	QStringList id_device;
 	QByteArray erase_output;

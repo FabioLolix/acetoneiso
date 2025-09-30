@@ -28,7 +28,7 @@ class burniso2dvd : public QDialog, public Ui::burniso2dvd
 {
 Q_OBJECT
 public:
-	burniso2dvd( QWidget * parent = 0, Qt::WFlags f = 0 );
+	burniso2dvd( QWidget * parent = 0 );
 	QStringList device_path;
 	QStringList id_device;
 	QByteArray erase_output;

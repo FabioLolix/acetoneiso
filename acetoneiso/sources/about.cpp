@@ -15,8 +15,8 @@
 #include "about.h"
 
 //
-aboutDiag::aboutDiag( QWidget * parent, Qt::WFlags f) 
-	: QDialog(parent, f)
+aboutDiag::aboutDiag( QWidget * parent )
+	: QDialog(parent)
 {
 	setupUi(this);
 }

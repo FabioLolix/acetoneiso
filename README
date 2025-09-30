@@ -17,13 +17,13 @@ This software is brought to you from | read AUTHORS file |
 SYSTEM REQUIREMENTS:
 - fuseiso
 - fuse-utils
-- libqt4-gui 4.5 and libqtwebkit 4.5 or later
+- libqt5gui5
 - genisoimage (may be part of cdrkit package)
 - cdrdao
 - p7zip-full
 - gnupg-agent
 - gnupg2
-- pinentry-qt4
+- pinentry-qt
 - ffmpeg
 - mencoder
 - cdparanoia
@@ -34,12 +34,12 @@ Note for 64bit users: the package "ia32-libs" is also required(read QUICK NOTES 
 #############################   INSTALL  #############################################
 
 
-a) You must have libqt4-dev 4.5 and libphonon-dev or later and the standard gcc compiler (gcc,g++,make) installed.
+a) You must have qttools5-dev-tools, libqt5webkit5-dev, and libphonon4qt5-dev and the standard gcc compiler (gcc,g++,make) installed.
 
 
 b) open a terminal inside acetoneiso folder and type:
 
-   qmake-qt4 (if it gives errors simply type "qmake" instead)
+   qmake-qt5 (if it gives errors simply type "qmake" instead)
    make
    make install (must be run as root user)
 
