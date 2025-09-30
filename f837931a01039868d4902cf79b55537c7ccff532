@@ -1,0 +1,7 @@
+  * d/control:
+    - Fix FTCBFS by adding Build-Depends qt5-qmake:native (Closes: #1112638).
+      Thanks to Helmut Grohne for providing a patch.
+    - Drop 'Rules-Requires-Root: no', it's the standard now.
+    - Bump Standards-Version to 4.7.2.
+  * d/copyright: Replace FSF postal address by URL.
+  * d/watch: Update watch file for version 5 format.
