@@ -225,7 +225,7 @@ private slots:
     void quitto();
     void mountdisplayClicked();
     void burniso2_cd();
-    int utubedownload();
+    bool has_youtube_dl();
     void removeHistory();
     
     //torrent
