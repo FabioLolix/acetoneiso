@@ -304,9 +304,8 @@ if( !search_history_lineedit->text().isEmpty() ) {  //se la lineEdit non è vuot
       position = position +1;
       }
    QList<QListWidgetItem *> found(history->findItems( search_history_lineedit->text(), Qt::MatchContains )); //cerca gli elementi che contengono la stringa nel lineEdit
-   QListWidgetItem*  item;
 //in questo ciclo pongo come visibili solo gli elementi che contengono nel proprio nome la stringa che cerco.
-   foreach (item, found ) {
+   for (QListWidgetItem* item : found) {
         item->setHidden(false);
 	}
    }

@@ -16,6 +16,7 @@
 #ifndef MYQTAPP_H 
 #define MYQTAPP_H
 #include <QProcess>
+#include <QRegularExpression>
 #include "../build/ui_acetoneiso.h"
 #include <QProgressBar>
 #include <QListWidget>

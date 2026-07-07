@@ -36,7 +36,7 @@ QDBusMessage msg = hal.call( "FindDeviceByCapability", "storage.cdrom");
 
 QList<QVariant> devices = msg.arguments(); 
 /*per ogni udi (dispositivo cdrom) che trovo, ricavo vendor, model, velocità e path*/
-foreach (QVariant name, devices) 
+for (const QVariant &name : devices)
 		{ 
 		  QString cdrom = name.toStringList()[0]; 
 		  qDebug() << "Found device: " << cdrom; 
@@ -144,7 +144,7 @@ foreach (QVariant name, devices)
 			QVariant var4 = msg.arguments()[0]; 
 			QStringList speeds = var4.toStringList();
 			QStringList speedsXlist;
-			foreach( QString str, speeds )
+			for (const QString &str : speeds)
 			{	
 				int velocita = str.toInt();
 				int velocitaX = velocita / 1385; //per il dvd 1385=1x
@@ -168,7 +168,7 @@ foreach (QVariant name, devices)
 			   QVariant var4 = msg.arguments()[0]; 
 			   QStringList speeds = var4.toStringList();
 			   QStringList speedsXlist;
-			   foreach( QString str, speeds )
+			   for (const QString &str : speeds)
 			   {	
 				int velocita = str.toInt();
 				int velocitaX = velocita / 1385; //per il dvd 1385=1x
@@ -192,7 +192,7 @@ foreach (QVariant name, devices)
 			   QVariant var4 = msg.arguments()[0]; 
 			   QStringList speeds = var4.toStringList();
 			   QStringList speedsXlist;
-			   foreach( QString str, speeds )
+			   for (const QString &str : speeds)
 			   {	
 				int velocita = str.toInt();
 				int velocitaX = velocita / 1385; //per il dvd 1385=1x

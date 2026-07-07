@@ -2,7 +2,7 @@ CONFIG += qt
 TEMPLATE = app
 TARGET = acetoneiso
 DEPENDPATH += .
-INCLUDEPATH += . /usr/include/phonon4qt5/KDE
+INCLUDEPATH += .
 
 # Input
 HEADERS += sources/acetoneiso.h \
