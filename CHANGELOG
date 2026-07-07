@@ -263,7 +263,7 @@ Version 6.5.1 Nano 06/11/2006
   Version 6.5 Nano 30/10/2006
   - Total rewrite of AcetoneISO
   - GUI has been totally changed, now it's faster and better
-  - All convertion tools have now their own progress bar accurate 100%, removed annoying messages
+  - All conversion tools have now their own progress bar accurate 100%, removed annoying messages
   - When creating an ISO from folder, the user will now see it's progress bar, both in the GUI and Service Menu
   - In the Play ISO tab, to add more security there has been inserted a real-time msg that lets the user know 
    if there is an ISO mounted

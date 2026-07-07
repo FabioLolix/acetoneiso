@@ -290,7 +290,7 @@ void acetoneiso::mountdisplayClicked() {
   pushButton_2->setEnabled(true); 
   actionUnmount_Image->setEnabled(true);
   QString testo(listWidget_2->selectedItems()[0]->text()) ;
-  QStringList smonta = testo.split(QRegExp("\\s+"));
+  QStringList smonta = testo.split(QRegularExpression("\\s+"));
   //gestisce lo spazio nel nome altrimenti lo taglia
   int strl = smonta.size();
   smonta.removeAt(strl - 1);

@@ -139,7 +139,7 @@ QAction *deleteActionm = userListMenum->addAction( delete_icon,  tr("unmount") )
        int row = listWidget_2->currentRow() + 1;
        immagine_con_percorso = QString::number( row ) ;
        
-       QStringList smonta = listWidget_2->item(t.row())->text().split(QRegExp("\\s+"));
+       QStringList smonta = listWidget_2->item(t.row())->text().split(QRegularExpression("\\s+"));
        
        //gestisce lo spazio nel nome altrimenti lo taglia
        int strl = smonta.size();

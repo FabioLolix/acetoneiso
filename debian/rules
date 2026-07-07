@@ -6,8 +6,8 @@ export DH_VERBOSE=1
 export DEB_BUILD_MAINT_OPTIONS = hardening=+all
 
 %:
-	dh $@ --sourcedirectory=acetoneiso
+	dh $@ --sourcedirectory=acetoneiso --buildsystem=qmake6
 
 override_dh_auto_configure:
-	lrelease acetoneiso/acetoneiso.pro
+	/usr/lib/qt6/bin/lrelease acetoneiso/acetoneiso.pro
 	dh_auto_configure

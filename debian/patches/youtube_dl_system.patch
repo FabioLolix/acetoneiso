@@ -3,11 +3,9 @@ Author: Nick Andrik <nick.andrik@gmail.com>
 Forwarded: not-needed
 Last-Update: 2024-09-20
 
-Index: b/acetoneiso/sources/acetoneiso.h
-===================================================================
 --- a/acetoneiso/sources/acetoneiso.h
 +++ b/acetoneiso/sources/acetoneiso.h
-@@ -224,7 +224,7 @@ private slots:
+@@ -225,7 +225,7 @@
      void quitto();
      void mountdisplayClicked();
      void burniso2_cd();
@@ -16,8 +14,6 @@ Index: b/acetoneiso/sources/acetoneiso.h
      void removeHistory();
      
      //torrent
-Index: b/acetoneiso/sources/utube.h
-===================================================================
 --- a/acetoneiso/sources/utube.h
 +++ b/acetoneiso/sources/utube.h
 @@ -13,35 +13,20 @@
@@ -65,7 +61,7 @@ Index: b/acetoneiso/sources/utube.h
  
  QDir Homeutube = QDir::home();
  
-@@ -84,10 +69,8 @@ return;
+@@ -84,10 +69,8 @@
  
  void acetoneiso::utubeuser()
  {

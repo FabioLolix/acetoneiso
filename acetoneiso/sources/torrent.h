@@ -259,7 +259,7 @@ void acetoneiso::AriaDisplay() {
   QString remove_spaces_from_complete_string;
   remove_spaces_from_complete_string = aria2_output;
   QStringList list;
-  list = remove_spaces_from_complete_string.split(QRegExp("\\s+"));
+  list = remove_spaces_from_complete_string.split(QRegularExpression("\\s+"));
 
   
 
@@ -342,7 +342,7 @@ void acetoneiso::AriaDisplay() {
   QString speed;
   speed = list[4];
   QStringList speed_list;
-  speed_list = speed.split(QRegExp(":"));
+  speed_list = speed.split(QChar(':'));
   speed = speed_list[1].remove("]");
   item_list[conta]->setText(3, speed);
 	
@@ -360,7 +360,7 @@ void acetoneiso::AriaDisplay() {
   QString no_percentage;
   no_percentage = progress_list[0]; //contiene tutto size: senza (n%)
   QStringList size_list;
-  size_list = no_percentage.split(QRegExp(":"));
+  size_list = no_percentage.split(QChar(':'));
   item_list[conta]->setText(2, size_list[1]);
 
   //ETA

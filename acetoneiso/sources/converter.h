@@ -22,9 +22,11 @@ QFile & acetoneiso::find_poweriso_exec() {
 
 		QMessageBox dlBox;
 		dlBox.setTextFormat(Qt::RichText);
-		dlBox.setText(tr("Unable to find") + " poweriso " + tr("in ~/.acetoneiso/.\nPlease download it from: ")
-			+ "<a href='https://www.poweriso.com/poweriso-1.3.tar.gz'>https://www.poweriso.com/poweriso-1.3.tar.gz</a>"
-			+ tr(" and extract it to ~/.acetoneiso/ folder.")
+		dlBox.setText(tr("Unable to find") + " poweriso " + tr("in ~/.acetoneiso/.\nPlease download it from ")
+			+ "<a href='https://www.poweriso.com/poweriso-1.6.tar.gz'>https://www.poweriso.com/poweriso-1.6.tar.gz</a> "
+			+ tr("or")
+			+ " <a href='https://www.poweriso.com/poweriso-x64-1.6.tar.gz'>https://www.poweriso.com/poweriso-x64-1.6.tar.gz</a>"
+			+ tr(" and extract it to ~/.acetoneiso/ folder, possibly renaming") + " poweriso-64."
 		);
 		dlBox.exec();
 	}
