@@ -28,7 +28,7 @@ class erasecd : public QDialog, public Ui::erasecd
 {
 Q_OBJECT
 public:
-	erasecd( QWidget * parent = 0, Qt::WFlags f = 0 );
+	erasecd( QWidget * parent = 0 );
 	QStringList device_path;
 	QStringList id_device;
 	QByteArray erase_output;

@@ -216,9 +216,9 @@ void acetoneiso::remove_virtual_drives() {
 //carico tray icon
 void acetoneiso::load_trayicon() {
     AboutAction = new QAction(tr("About AcetoneISO"), this);
-    connect(AboutAction, SIGNAL(triggered()), this, SLOT(on_actionAbout_activated() ));
+    connect(AboutAction, SIGNAL(triggered()), this, SLOT(on_actionAbout_triggered() ));
     OptionsAction = new QAction(tr("Options"), this);
-    connect(OptionsAction, SIGNAL(triggered()), this, SLOT(on_options_nda_activated() ));
+    connect(OptionsAction, SIGNAL(triggered()), this, SLOT(on_options_nda_triggered() ));
     
     MountAction = new QAction(tr("Mount Image"), this);
     connect(MountAction, SIGNAL(triggered()), this, SLOT(mount()));

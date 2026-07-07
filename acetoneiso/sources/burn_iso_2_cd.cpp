@@ -13,7 +13,7 @@
 //
 //    You should have received a copy of the GNU General Public License
 //    along with AcetoneISO.  If not, see <http://www.gnu.org/licenses/>.
-#include <QtGui>
+#include <QtWidgets>
 #include <QFileDialog>
 #include <QCoreApplication>
 #include <QByteArray>
@@ -38,8 +38,8 @@ dice il tipo di media inserito: hal-get-property "--key volume.disc.type --udi $
 */
 
 //
-burniso2cd::burniso2cd( QWidget * parent, Qt::WFlags f) 
-	: QDialog(parent, f)
+burniso2cd::burniso2cd( QWidget * parent )
+	: QDialog(parent)
 {
 
     setupUi(this);
@@ -403,8 +403,8 @@ void burniso2cd::select_image() {
     //connection to update the display
     QDir bin("/usr/bin");
     QDir::setCurrent( bin.absolutePath() );
-    QString cuecommand = "cue2toc \"" +  imageToBurn + "." + realSuffix + "\" -o \"" +  imageToBurn + ".toc\"";  
-    cue2tocP->start(cuecommand );
+    //QString cuecommand = "cue2toc \"" +  imageToBurn + "." + realSuffix + "\" -o \"" +  imageToBurn + ".toc\"";
+    cue2tocP->start("cue2toc", QStringList() << imageToBurn + "." + realSuffix << "-o" << imageToBurn + ".toc" );
     cue2tocP->waitForFinished();
     QFile newTocFile(imageToBurn + ".toc");
     if (!newTocFile.exists()) {
@@ -504,36 +504,38 @@ void burniso2cd::start_erase() {
   current_speed = ( current_speed.split("x"))[0]  ;
 
 
-  QString wodim = "";
+  QString wodimCmd = "";
+  QStringList wodimArgs;
 
   //realize if it must burn an ISO or TOC
   if (imageType == "toc") {
     //image is TOC
+	wodimCmd = "cdrdao";
     if (simulation_checkbox->isChecked()) {
-      wodim = "cdrdao simulate "; 
+      wodimArgs << "simulate";
     }
     else {
-       wodim = "cdrdao write "; 
+      wodimArgs << "write";
     }
     if (eject->isChecked()) {
-      wodim = wodim.append(" --eject "); 
+      wodimArgs << "--eject";
     }
-    wodim = wodim.append(" --speed " + current_speed  + " --device " +  (dev.split("="))[1]  + " --driver generic-mmc " + "  \"" + imageToBurn + "." + realSuffix + "\"" );
+    wodimArgs << "--speed" << current_speed << "--device" << (dev.split("="))[1] << "--driver" << "generic-mmc" << imageToBurn + "." + realSuffix;
   }
   else {
   //image is ISO
-    wodim = "wodim -v -dao " + dev + " -speed=" + current_speed ;
+    wodimCmd = "wodim";
+	wodimArgs << "-v" << "-dao" << dev << "-speed=" + current_speed;
     if (simulation_checkbox->isChecked()) {
-      wodim = wodim.append(" -dummy"); 
+      wodimArgs << "-dummy";
     }
     if (eject->isChecked()) {
-      wodim = wodim.append(" -eject");   
+      wodimArgs << "-eject";
     }
-  
-    wodim = wodim.append("  \"" + imageToBurn + "\"" ); 
+    wodimArgs << imageToBurn;
   }
   
- // qDebug() << wodim;
+ // qDebug() << wodimCmd << wodimArgs;
   
   erase = new QProcess();
   erase->setReadChannel(QProcess::StandardOutput);
@@ -545,7 +547,7 @@ void burniso2cd::start_erase() {
   QDir::setCurrent( bin.absolutePath() );
   is_erasing = true;
 
-  erase->start(wodim );
+  erase->start(wodimCmd, wodimArgs );
 
 
 }
