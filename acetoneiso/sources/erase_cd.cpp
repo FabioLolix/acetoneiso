@@ -279,7 +279,7 @@ void erasecd::scan_device_properties_process_Finished(int, QProcess::ExitStatus)
     return;
   }
 
-  label_info->setText(tr("CD-RW succesfully found in device."));
+  label_info->setText(tr("CD-RW successfully found in device."));
   start->setEnabled(true);
 }
 
@@ -289,7 +289,7 @@ void erasecd::printOutErase(int, QProcess::ExitStatus) {
   is_erasing = false;
   int valore_uscita = erase->exitCode();
   if(valore_uscita == 0) {
-    QMessageBox::information(this, "AcetoneISO",tr("Process Succesfully Finished!"));
+    QMessageBox::information(this, "AcetoneISO",tr("Process Successfully Finished!"));
   }
   else {
   QMessageBox::critical(this, "AcetoneISO","Process Error Code: " + QString::number(valore_uscita) );
