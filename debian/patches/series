@@ -2,6 +2,7 @@ add_manpage.patch
 add_desktop_entries.patch
 remove_defunct_homepage.patch
 qt5_port.patch
+qt6_port.patch
 youtube_dl_system.patch
 replace_poweriso.patch
 update_forms.patch
@@ -9,3 +10,4 @@ correct-spelling-errors.patch
 translate.patch
 metacafe_dl_system.patch
 drop-webkit-references.patch
+update-manual-regarding-downloading-poweriso.patch

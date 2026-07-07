@@ -1,0 +1,157 @@
+Author: Bastian Germann <bage@debian.org>
+Description: Port code to Qt 6
+Forwarded: not-needed
+Last-Update: 2026-03-02
+---
+diff --git a/acetoneiso/acetoneiso.pro b/acetoneiso/acetoneiso.pro
+index 0ac9033..97cc2d3 100644
+--- a/acetoneiso/acetoneiso.pro
++++ b/acetoneiso/acetoneiso.pro
+@@ -2,7 +2,7 @@ CONFIG += qt
+ TEMPLATE = app
+ TARGET = acetoneiso
+ DEPENDPATH += .
+-INCLUDEPATH += . /usr/include/phonon4qt5/KDE
++INCLUDEPATH += .
+ 
+ # Input
+ HEADERS += sources/acetoneiso.h \
+diff --git a/acetoneiso/sources/acetoneiso.h b/acetoneiso/sources/acetoneiso.h
+index 578e29c..118d265 100644
+--- a/acetoneiso/sources/acetoneiso.h
++++ b/acetoneiso/sources/acetoneiso.h
+@@ -16,6 +16,7 @@
+ #ifndef MYQTAPP_H 
+ #define MYQTAPP_H
+ #include <QProcess>
++#include <QRegularExpression>
+ #include "../build/ui_acetoneiso.h"
+ #include <QProgressBar>
+ #include <QListWidget>
+diff --git a/acetoneiso/sources/database.h b/acetoneiso/sources/database.h
+index a6ae2b6..a632b89 100644
+--- a/acetoneiso/sources/database.h
++++ b/acetoneiso/sources/database.h
+@@ -221,9 +221,8 @@ if( !lineEdit->text().isEmpty() ) {  //se la lineEdit non è vuota
+       position = position +1;
+       }
+    QList<QListWidgetItem *> found(listWidget->findItems( lineEdit->text(), Qt::MatchContains )); //cerca gli elementi che contengono la stringa nel lineEdit
+-   QListWidgetItem*  item;
+ //in questo ciclo pongo come visibili solo gli elementi che contengono nel proprio nome la stringa che cerco.
+-   foreach (item, found ) {
++   for (QListWidgetItem* item : found) {
+         item->setHidden(false);
+ 	}
+    }
+diff --git a/acetoneiso/sources/devices.h b/acetoneiso/sources/devices.h
+index 2ada6dc..8cb2cf0 100644
+--- a/acetoneiso/sources/devices.h
++++ b/acetoneiso/sources/devices.h
+@@ -36,7 +36,7 @@ QDBusMessage msg = hal.call( "FindDeviceByCapability", "storage.cdrom");
+ 
+ QList<QVariant> devices = msg.arguments(); 
+ /*per ogni udi (dispositivo cdrom) che trovo, ricavo vendor, model, velocità e path*/
+-foreach (QVariant name, devices) 
++for (const QVariant &name : devices)
+ 		{ 
+ 		  QString cdrom = name.toStringList()[0]; 
+ 		  qDebug() << "Found device: " << cdrom; 
+@@ -144,7 +144,7 @@ foreach (QVariant name, devices)
+ 			QVariant var4 = msg.arguments()[0]; 
+ 			QStringList speeds = var4.toStringList();
+ 			QStringList speedsXlist;
+-			foreach( QString str, speeds )
++			for (const QString &str : speeds)
+ 			{	
+ 				int velocita = str.toInt();
+ 				int velocitaX = velocita / 1385; //per il dvd 1385=1x
+@@ -168,7 +168,7 @@ foreach (QVariant name, devices)
+ 			   QVariant var4 = msg.arguments()[0]; 
+ 			   QStringList speeds = var4.toStringList();
+ 			   QStringList speedsXlist;
+-			   foreach( QString str, speeds )
++			   for (const QString &str : speeds)
+ 			   {	
+ 				int velocita = str.toInt();
+ 				int velocitaX = velocita / 1385; //per il dvd 1385=1x
+@@ -192,7 +192,7 @@ foreach (QVariant name, devices)
+ 			   QVariant var4 = msg.arguments()[0]; 
+ 			   QStringList speeds = var4.toStringList();
+ 			   QStringList speedsXlist;
+-			   foreach( QString str, speeds )
++			   for (const QString &str : speeds)
+ 			   {	
+ 				int velocita = str.toInt();
+ 				int velocitaX = velocita / 1385; //per il dvd 1385=1x
+diff --git a/acetoneiso/sources/global_functions.h b/acetoneiso/sources/global_functions.h
+index cf0fd46..68b29cc 100755
+--- a/acetoneiso/sources/global_functions.h
++++ b/acetoneiso/sources/global_functions.h
+@@ -290,7 +290,7 @@ void acetoneiso::mountdisplayClicked() {
+   pushButton_2->setEnabled(true); 
+   actionUnmount_Image->setEnabled(true);
+   QString testo(listWidget_2->selectedItems()[0]->text()) ;
+-  QStringList smonta = testo.split(QRegExp("\\s+"));
++  QStringList smonta = testo.split(QRegularExpression("\\s+"));
+   //gestisce lo spazio nel nome altrimenti lo taglia
+   int strl = smonta.size();
+   smonta.removeAt(strl - 1);
+diff --git a/acetoneiso/sources/history.h b/acetoneiso/sources/history.h
+index 1b7c550..6506c7b 100755
+--- a/acetoneiso/sources/history.h
++++ b/acetoneiso/sources/history.h
+@@ -304,9 +304,8 @@ if( !search_history_lineedit->text().isEmpty() ) {  //se la lineEdit non è vuot
+       position = position +1;
+       }
+    QList<QListWidgetItem *> found(history->findItems( search_history_lineedit->text(), Qt::MatchContains )); //cerca gli elementi che contengono la stringa nel lineEdit
+-   QListWidgetItem*  item;
+ //in questo ciclo pongo come visibili solo gli elementi che contengono nel proprio nome la stringa che cerco.
+-   foreach (item, found ) {
++   for (QListWidgetItem* item : found) {
+         item->setHidden(false);
+ 	}
+    }
+diff --git a/acetoneiso/sources/mount.h b/acetoneiso/sources/mount.h
+index ac6efa3..1ce3efc 100644
+--- a/acetoneiso/sources/mount.h
++++ b/acetoneiso/sources/mount.h
+@@ -139,7 +139,7 @@ QAction *deleteActionm = userListMenum->addAction( delete_icon,  tr("unmount") )
+        int row = listWidget_2->currentRow() + 1;
+        immagine_con_percorso = QString::number( row ) ;
+        
+-       QStringList smonta = listWidget_2->item(t.row())->text().split(QRegExp("\\s+"));
++       QStringList smonta = listWidget_2->item(t.row())->text().split(QRegularExpression("\\s+"));
+        
+        //gestisce lo spazio nel nome altrimenti lo taglia
+        int strl = smonta.size();
+diff --git a/acetoneiso/sources/torrent.h b/acetoneiso/sources/torrent.h
+index 78646a7..f7c0f8a 100644
+--- a/acetoneiso/sources/torrent.h
++++ b/acetoneiso/sources/torrent.h
+@@ -259,7 +259,7 @@ void acetoneiso::AriaDisplay() {
+   QString remove_spaces_from_complete_string;
+   remove_spaces_from_complete_string = aria2_output;
+   QStringList list;
+-  list = remove_spaces_from_complete_string.split(QRegExp("\\s+"));
++  list = remove_spaces_from_complete_string.split(QRegularExpression("\\s+"));
+ 
+   
+ 
+@@ -342,7 +342,7 @@ void acetoneiso::AriaDisplay() {
+   QString speed;
+   speed = list[4];
+   QStringList speed_list;
+-  speed_list = speed.split(QRegExp(":"));
++  speed_list = speed.split(QChar(':'));
+   speed = speed_list[1].remove("]");
+   item_list[conta]->setText(3, speed);
+ 	
+@@ -360,7 +360,7 @@ void acetoneiso::AriaDisplay() {
+   QString no_percentage;
+   no_percentage = progress_list[0]; //contiene tutto size: senza (n%)
+   QStringList size_list;
+-  size_list = no_percentage.split(QRegExp(":"));
++  size_list = no_percentage.split(QChar(':'));
+   item_list[conta]->setText(2, size_list[1]);
+ 
+   //ETA

@@ -1,13 +1,11 @@
 Source: acetoneiso
 Section: otherosfs
-Priority: optional
 Maintainer: Sven Geuer <sge@debian.org>
-Build-Depends: debhelper-compat (= 13),
-               libphonon4qt5-dev,
-               qt5-qmake:native,
-               qtdeclarative5-dev,
-               qttools5-dev-tools,
-Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 14),
+               qmake6:native,
+               qt6-base-dev,
+               qt6-tools-dev-tools,
+Standards-Version: 4.7.4
 Homepage: https://sourceforge.net/projects/acetoneiso/
 Vcs-Git: https://salsa.debian.org/debian/acetoneiso.git
 Vcs-Browser: https://salsa.debian.org/debian/acetoneiso
