@@ -1,0 +1,15 @@
+  [ Bastian Germann ]
+  * Port to Qt6
+    - d/p/*: Add qt6_port.patch.
+    - d/control: Adapt Build-Depends.
+    - d/rules: Make use of qmake6 and Qt6's lrelease.
+  [ Sven Geuer ]
+  * d/p/*:
+    - Add further corrections to correct-spelling-errors.patch.
+    - In replace_poweriso.patch, update hint to download poweriso.
+    - Add patch to update manual regarding downloading poweriso.
+  * d/control:
+    - Drop 'Priority: optional'.
+    - Bump debhelper-compat to 14.
+    - Bump Standards-Version to 4.7.4.
+  * d/copyright: Bump packaging copyright years.
