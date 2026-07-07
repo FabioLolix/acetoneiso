@@ -134,6 +134,7 @@ private slots:
     void open_mounted(QListWidgetItem *item);
     void status_mounted();
     void get_poweriso();
+    QFile & find_poweriso_exec();
     void extract_poweriso();
     void messaggio_poweriso();
     void message_extract_finish();

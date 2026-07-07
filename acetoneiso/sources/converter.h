@@ -14,17 +14,32 @@
 //    You should have received a copy of the GNU General Public License
 //    along with AcetoneISO.  If not, see <http://www.gnu.org/licenses/>.
 
+QFile & acetoneiso::find_poweriso_exec() {
+	static QFile poweriso_file( QDir::homePath() + "/.acetoneiso/poweriso");
+	if(!poweriso_file.exists()) {
+		// XXX: Do not try to download poweriso automatically since this is a violation of Debian policy
+		//get_poweriso();
+
+		QMessageBox dlBox;
+		dlBox.setTextFormat(Qt::RichText);
+		dlBox.setText(tr("Unable to find") + " poweriso " + tr("in ~/.acetoneiso/.\nPlease download it from ")
+			+ "<a href='https://www.poweriso.com/poweriso-1.6.tar.gz'>https://www.poweriso.com/poweriso-1.6.tar.gz</a> "
+			+ tr("or")
+			+ " <a href='https://www.poweriso.com/poweriso-x64-1.6.tar.gz'>https://www.poweriso.com/poweriso-x64-1.6.tar.gz</a>"
+			+ tr(" and extract it to ~/.acetoneiso/ folder, possibly renaming") + " poweriso-64."
+		);
+		dlBox.exec();
+	}
+	return poweriso_file;
+}
+
 void acetoneiso::converter()
 {
 
-QMessageBox::warning(this, "AcetoneISO",tr("Note:\nISO-9660 filesystem does not support multisector images, this means you will loose all sectors above first sector. Generally speaking, the first sector holds data file.\nIf it's a video game image in MDF/IMG/CCD format, you will probably loose sectors that hold copyprotection files."));
-QDir acetone_bin = QDir::home();
-acetone_bin.cd(".acetoneiso");
-QFile poweriso_file( acetone_bin.path() + "/poweriso");
-	if(!poweriso_file.exists()) {
-	get_poweriso();
-	return;
-	}
+	QMessageBox::warning(this, "AcetoneISO",tr("Note:\nISO-9660 filesystem does not support multisector images, this means you will loose all sectors above first sector. Generally speaking, the first sector holds data file.\nIf it's a video game image in MDF/IMG/CCD format, you will probably loose sectors that hold copyprotection files."));
+	QFile & poweriso_file = find_poweriso_exec();
+	if(!poweriso_file.exists())
+		return;
 	
 	//estrazione qui
 	QDir Home = QDir::home();
@@ -69,12 +84,8 @@ msgBox.exec();
     extract();
    }
  else if  (msgBox.clickedButton() == connectButton2) {
-    QDir acetone_bin = QDir::home();
-    acetone_bin.cd(".acetoneiso");
-    QFile poweriso_file( acetone_bin.path() + "/poweriso");
-    if(!poweriso_file.exists())
-       get_poweriso();
-    else{
+    QFile & poweriso_file = find_poweriso_exec();
+    if(poweriso_file.exists()) {
 //estrazione qui
        QDir Home = QDir::home();
        QString isodaconvertire;
@@ -109,12 +120,8 @@ msgBox.exec();
 
 void acetoneiso::extract()
 {
-QDir acetone_bin = QDir::home();
-acetone_bin.cd(".acetoneiso");
-QFile poweriso_file( acetone_bin.path() + "/poweriso");
-if(!poweriso_file.exists())
-   get_poweriso();
-else {
+QFile & poweriso_file = find_poweriso_exec();
+if(poweriso_file.exists()){
 //estrazione qui
    QDir Home = QDir::home();
    QString isodaestrarre;
@@ -193,12 +200,8 @@ QMessageBox::information(this, "AcetoneISO",tr("Poweriso downloaded and extracte
 
 void acetoneiso::contextExtract()
 {
-QDir acetone_bin = QDir::home();
-acetone_bin.cd(".acetoneiso");
-QFile poweriso_file( acetone_bin.path() + "/poweriso");
-if(!poweriso_file.exists())
-   get_poweriso();
-else {
+QFile & poweriso_file = find_poweriso_exec();
+if(poweriso_file.exists()){
 //estrazione qui
 QDir Home = QDir::home();
 QFile file(Home.path() + "/.acetoneiso/acetoneiso.conf");
