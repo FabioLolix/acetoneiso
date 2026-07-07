@@ -29,7 +29,7 @@
       </sizepolicy>
      </property>
      <property name="text" >
-      <string/>
+      <string notr="true"/>
      </property>
      <property name="pixmap" >
       <pixmap resource="../acetoneiso.qrc" >:/images/Acetino2.png</pixmap>
@@ -70,7 +70,7 @@
       <bool>false</bool>
      </property>
      <property name="styleSheet" >
-      <string notr="true" />
+      <string notr="true"/>
      </property>
      <property name="maximum" >
       <number>0</number>
