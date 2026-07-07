@@ -132,16 +132,13 @@ QDir Homeutube = QDir::home();
 QFile yutubbodl(Homeutube.path() + "/.acetoneiso/metacafe-dl");
 yutubbodl.remove();
 //system ("rm $HOME/.acetoneiso/metacafe-dl > /dev/null 2>&1");
-if (system ("cd $HOME/.acetoneiso/;wget http://www.arrakis.es/~rggi3/metacafe-dl/metacafe-dl > /dev/null 2>&1")) {
-}
 //system ("chmod 755 $HOME/.acetoneiso/metacafe-dl > /dev/null 2>&1");
-yutubbodl.setPermissions(QFile::ReadOwner | QFile::WriteOwner | QFile::ExeOwner | QFile::ExeGroup | QFile::ReadGroup | QFile::ReadOther | QFile::ExeOther);
 
 bool ok;
 QString text = QInputDialog::getText(this, tr("AcetoneISO::MetaCafe"),
-                                          tr("Insert MetaCafe's URL:\n"), QLineEdit::Normal,
+                                          tr("Unavailable function!\n"), QLineEdit::Normal,
                                           "http://www.metacafe.com/", &ok);
-if (ok && !text.isEmpty()) {
+if (false) {
    QDir Home = QDir::home();
    QString fileName = QFileDialog::getSaveFileName(this, tr("AcetoneISO::Save Video file"),
 						       Home.path() + "/AcetoneISO_MetaCafe",
